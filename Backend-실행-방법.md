@@ -61,7 +61,7 @@ docker-compose -f ./EnvSetting/docker-compose.yml --env-file ./EnvSetting/.env.d
 #### MariaDB test/production 환경 설정
 개발 이외의 환경 설정을 원하는 경우 [예시 파일](./EnvSetting/.env.example)과 EnvSetting 폴더 구조, [공식 문서](https://github.com/docker-library/docs/tree/master/mariadb#environment-variables)를 참고해서 환경설정 파일을 작성하고, 다음 명령어로 작성한 .env파일을 적용시킨 MariaDB을 실행할 수 있습니다.
 <details>
-<summary>EnvSetting 구조</summary>
+<summary>EnvSetting 폴더 구조</summary>
 
 ```
 EnvSetting
