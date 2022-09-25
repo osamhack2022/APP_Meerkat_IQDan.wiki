@@ -59,7 +59,27 @@ docker-compose -f ./EnvSetting/docker-compose.yml --env-file ./EnvSetting/.env.d
 ```
 
 #### MariaDB test/production 환경 설정
-개발 이외의 환경 설정을 원하는 경우 [예시 파일](./EnvSetting/.env.example)과 [EnvSetting 폴더 구조](./EnvSetting/README.md), [공식 문서](https://github.com/docker-library/docs/tree/master/mariadb#environment-variables)를 참고해서 환경설정 파일을 작성하고, 다음 명령어로 작성한 .env파일을 적용시킨 MariaDB을 실행할 수 있습니다.
+개발 이외의 환경 설정을 원하는 경우 [예시 파일](./EnvSetting/.env.example)과 EnvSetting 폴더 구조, [공식 문서](https://github.com/docker-library/docs/tree/master/mariadb#environment-variables)를 참고해서 환경설정 파일을 작성하고, 다음 명령어로 작성한 .env파일을 적용시킨 MariaDB을 실행할 수 있습니다.
+<details>
+<summary>EnvSetting 구조</summary>
+
+```
+EnvSetting
+├── docker-compose.yml                              # MariaDB 구성을 위한 docker-compose 파일
+├── .env.development.local                          # local 개발환경에서 사용할 DB 접속 계정 정보
+├── .env.example                                    # .env파일 예시
+├── mariadb
+│   ├── conf.d
+│   │   └── my.cnf                                  # DB에서 사용할 config 파일     
+│   ├── data
+│   └── initdb.d                                    # DB가 시작될 때 실행 될 SQL들
+│       ├── allow_external_connection.sql       
+│       └── create_databases.sql
+└── README.md
+```
+</div>
+</details>
+
 ```
 # ENV_FILE_NAME에는 작성한 환경 설정 파일 경로를 입력합니다.
 docker-compose -f ./EnvSetting/docker-compose.yml --env-file ./EnvSetting/[ENV_FILE_NAME] up -d
