@@ -1,5 +1,7 @@
-[공식 문서](https://mermaid-js.github.io/mermaid/#/entityRelationshipDiagram)에서 mermaid.js를 이용해 마크다운 diagram 문법을 확인할 수 있으며, [Live Editor](https://mermaid-js.github.io/mermaid-live-editor)에서 렌더링 결과를 바로바로 확인할 수 있습니다.
-```
+해당 문서는 mermaid.js를 이용해 작성되었습니다.
+
+[공식 문서](https://mermaid-js.github.io/mermaid/#/entityRelationshipDiagram)에서 mermaid.js 문법을 확인할 수 있으며, [Live Editor](https://mermaid-js.github.io/mermaid-live-editor)에서 렌더링 결과를 바로바로 확인할 수 있습니다.
+```mermaid
 erDiagram
     users{
         bigint id PK
