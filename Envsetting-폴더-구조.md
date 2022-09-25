@@ -5,9 +5,9 @@ EnvSetting
 ├── .env.example                                    # .env파일 예시
 ├── mariadb
 │   ├── conf.d
-│   │   └── my.cnf                                # DB에서 사용할 config 파일     
+│   │   └── my.cnf                                  # DB에서 사용할 config 파일     
 │   ├── data
-│   └── initdb.d                                   # DB가 시작될 때 실행 될 SQL들
+│   └── initdb.d                                    # DB가 시작될 때 실행 될 SQL들
 │       ├── allow_external_connection.sql       
 │       └── create_databases.sql
 └── README.md
