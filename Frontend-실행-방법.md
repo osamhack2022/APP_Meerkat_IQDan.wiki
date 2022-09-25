@@ -17,7 +17,7 @@ export SEHOFEDIR=/workspaces/APP_Meerkat_IQDan/'APP\(Android\)'/meerkat_fe # 자
 
 #### Android License 수락
 ```
-cd /workspaces #혹은 적절한 위치로 이동.
+cd /lib/android-sdk #혹은 적절한 위치로 이동.
 sudo wget https://dl.google.com/android/repository/commandlinetools-linux-8512546_latest.zip
 sudo unzip commandlinetools-linux-8512546_latest.zip
 cd cmdline-tools/tools/bin
