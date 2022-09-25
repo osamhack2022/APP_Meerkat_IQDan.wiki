@@ -20,7 +20,7 @@ export SEHOFEDIR=/workspaces/APP_Meerkat_IQDan/'APP\(Android\)'/meerkat_fe # 자
 cd /lib/android-sdk #혹은 적절한 위치로 이동.
 sudo wget https://dl.google.com/android/repository/commandlinetools-linux-8512546_latest.zip
 sudo unzip commandlinetools-linux-8512546_latest.zip
-cd cmdline-tools/tools/bin
+cd cmdline-tools/bin
 sudo sdkmanager --sdk_root=$ANDROID_HOME --licenses # 들어가서 모두 y로 수락하면 끝임.
 ```
 위에 수락안하면 아래 build가 안됨.
