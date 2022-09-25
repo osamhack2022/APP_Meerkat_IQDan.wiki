@@ -1,0 +1,54 @@
+[공식 문서](https://mermaid-js.github.io/mermaid/#/entityRelationshipDiagram)에서 mermaid.js를 이용해 마크다운 diagram 문법을 확인할 수 있으며, [Live Editor](https://mermaid-js.github.io/mermaid-live-editor)에서 렌더링 결과를 바로바로 확인할 수 있습니다.
+```
+erDiagram
+    users{
+        bigint id PK
+        string uid "사용자 입력 ID"
+        string password "비밀번호"
+        string name "이름"
+        string service_number "군번"
+        string affiliated_unit "소속"
+        string military_rank "계급"
+        string image "프로필 이미지"
+    }
+    friends{
+        bigint user_id FK "master 사용자 ID"
+        bigint friend_id FK "slave 사용자 ID"
+    }
+    participants {
+        bigint user_id FK "사용자 PK"
+        bigint chatroom_id FK "채팅방 PK"
+    }
+    chatrooms{
+        bigint id PK
+        bigint creator_id FK "채팅방 생성 사용자 ID"
+        string name "채팅방 이름"
+        int type "채팅방 종류(비밀/기밀)"
+        datetime create_date "채팅방 생성 날짜"
+        datetime update_date "채팅방 수정 날짜"
+    }
+    notices{
+        bigint id PK
+        bigint chatroom_id FK "채팅방 ID"
+        string title "제목"
+        string content "내용"
+        datetime start_date "시작날짜"
+        datetime end_date "종료날짜"
+        json_field category "카테고리"
+    }
+    messages{
+        bigint id PK
+        bigint chatroom_id FK "채팅방 ID"
+        bigint user_id FK "보낸 사용자 ID"
+        int type "메시지 타입"
+        string content "메시지 내용"
+        datetime send_time "보낸 시간"
+    }
+    users ||--o{ friends : "has"
+    users |o--o{ participants : "joins"
+    participants }o--o| chatrooms : "has"
+    chatrooms |o--o{ notices : "has"
+    chatrooms |o--o{ messages : "has"
+    users |o--o{ messages : "sends"
+```
+
