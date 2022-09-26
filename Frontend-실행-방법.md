@@ -1,6 +1,14 @@
 ## Production용 빌드하는 법
 --
-## Dev용 expo-dev-client 빌드 하는 법
+
+## Dev용 expo go 빌드하는 법
+```
+npm i 
+npx expo start --tunnel
+```
+위 커맨드 입력후 url을 Expo Go앱에 입력.
+
+## Dev용 expo-dev-client 빌드하는 법 (현재 미사용중)
 
 #### Android SDK와 JDK 인스톨
 ```
