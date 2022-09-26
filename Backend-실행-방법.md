@@ -55,6 +55,7 @@ EnvSetting/docker-compose.yml 파일이 개발용 local MariaDB를 올리기 위
 아래 명령어로 개발용 local MariaDB을 실행시킵니다.
 ```
 # local 개발용 MariaDB 환경 설정
+sudo chmod 755 ./EnvSetting/mariadb/conf.d/my.cnf
 docker-compose -f ./EnvSetting/docker-compose.yml --env-file ./EnvSetting/.env.development.local up -d
 ```
 
