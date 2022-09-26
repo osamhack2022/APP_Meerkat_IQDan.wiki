@@ -9,9 +9,9 @@ erDiagram
         string password "비밀번호"
         string name "이름"
         string service_number "군번"
-        string affiliated_unit "소속"
-        string military_rank "계급"
-        string image "프로필 이미지"
+        string affiliated_unit? "소속"
+        string military_rank? "계급"
+        string image? "프로필 이미지"
     }
     friends{
         bigint user_id FK "master 사용자 ID"
@@ -24,26 +24,26 @@ erDiagram
     chatrooms{
         bigint id PK
         bigint creator_id FK "채팅방 생성 사용자 ID"
-        string name "채팅방 이름"
-        int type "채팅방 종류(비밀/기밀)"
-        datetime create_date "채팅방 생성 날짜"
-        datetime update_date "채팅방 수정 날짜"
+        string name? "채팅방 이름"
+        int type "채팅방 종류(비밀/기밀) default 비밀"
+        datetime create_date "채팅방 생성 날짜 default now"
+        datetime update_date? "채팅방 수정 날짜"
     }
     notices{
         bigint id PK
         bigint chatroom_id FK "채팅방 ID"
         string title "제목"
         string content "내용"
-        datetime start_date "시작날짜"
-        datetime end_date "종료날짜"
-        string category "카테고리"
+        datetime start_date "시작날짜 default now"
+        datetime end_date? "종료날짜"
+        string category? "카테고리"
     }
     messages{
         bigint id PK
         bigint chatroom_id FK "채팅방 ID"
         bigint user_id FK "보낸 사용자 ID"
         string content "메시지 내용"
-        datetime send_time "보낸 시간"
+        datetime send_time "보낸 시간 default now"
     }
     users ||--o{ friends : "has"
     users |o--o{ participants : "joins"
