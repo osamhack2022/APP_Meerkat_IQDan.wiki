@@ -4,7 +4,7 @@
 ```mermaid
 erDiagram
     users{
-        bigint id PK
+        bigint user_id PK
         string uid "사용자 입력 ID"
         string password "비밀번호"
         string name "이름"
@@ -23,7 +23,7 @@ erDiagram
         bigint chatroom_id FK "채팅방 PK"
     }
     chatrooms{
-        bigint id PK
+        bigint chatroom_id PK
         bigint creator_id FK "채팅방 생성 사용자 ID"
         string name "채팅방 이름 nullable"
         int type "채팅방 종류(비밀/기밀) default 비밀"
@@ -31,7 +31,7 @@ erDiagram
         datetime update_date "채팅방 수정 날짜 nullable"
     }
     notices{
-        bigint id PK
+        bigint notice_id PK
         bigint chatroom_id FK "채팅방 ID"
         string title "제목"
         string content "내용"
@@ -40,7 +40,7 @@ erDiagram
         string category "카테고리 nullable"
     }
     messages{
-        bigint id PK
+        bigint message_id PK
         bigint chatroom_id FK "채팅방 ID"
         bigint user_id FK "보낸 사용자 ID"
         string content "메시지 내용"
