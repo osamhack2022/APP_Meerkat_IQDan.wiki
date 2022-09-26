@@ -45,8 +45,7 @@ erDiagram
         string content "메시지 내용"
         datetime send_time "보낸 시간 default now"
     }
-    users ||--o{ friends : "has"
-    users ||--o{ friends : "have"
+    users }o--o{ friends : "has"
     users |o--o{ participants : "joins"
     participants }o--o| chatrooms : "has"
     chatrooms |o--o{ notices : "has"
