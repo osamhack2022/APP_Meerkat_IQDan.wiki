@@ -9,6 +9,7 @@ erDiagram
         string password "비밀번호"
         string name "이름"
         string service_number "군번"
+        Date enlistment_date "입대일"
         string affiliated_unit "소속 nullable"
         string military_rank "계급 nullable"
         string image "프로필 이미지 nullable"
