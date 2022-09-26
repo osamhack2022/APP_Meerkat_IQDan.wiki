@@ -36,7 +36,7 @@ erDiagram
         string content "내용"
         datetime start_date "시작날짜"
         datetime end_date "종료날짜"
-        json_field category "카테고리"
+        string category "카테고리"
     }
     messages{
         bigint id PK
