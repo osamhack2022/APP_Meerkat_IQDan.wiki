@@ -42,7 +42,6 @@ erDiagram
         bigint id PK
         bigint chatroom_id FK "채팅방 ID"
         bigint user_id FK "보낸 사용자 ID"
-        int type "메시지 타입"
         string content "메시지 내용"
         datetime send_time "보낸 시간"
     }
