@@ -17,7 +17,7 @@ erDiagram
         bigint user_id FK "master 사용자 ID"
         bigint friend_id FK "slave 사용자 ID"
     }
-    participants {
+    usersonchatrooms {
         bigint user_id FK "사용자 PK"
         bigint chatroom_id FK "채팅방 PK"
     }
