@@ -101,6 +101,11 @@ npm run prisma:migrate:dev       # mariadb dev schema에 반영
 npm run prisma:migrate:prod      # mariadb prod schema에 반영
 npm run prisma:migrate:test      # mariadb test schema에 반영
 ```
+###prisma client 적용
+prisma 스키마 변경사항을 클라이언트에 적용하여 코드단에서 접근할 수 있도록 합니다. prisma generate 명령어를 통해 실행합니다
+```
+npx prisma generate
+```
 
 ### 서버 실행
 해당 폴더에서 아래 명령어로 서버를 실행시킬 수 있습니다. 좀 더 자세한 명령어는 package.json의 scripts를 확인하면 됩니다.
