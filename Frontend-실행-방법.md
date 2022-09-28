@@ -16,6 +16,8 @@ export ANDROID_HOME=/lib/android-sdk # 자신의 설치 경로 맞는지 확인�
 export PATH=$PATH:$ANDROID_HOME/tools/:$ANDROID_HOME/platform-tools/
 ```
 
+이후 VS Code의 ngrok extension을 추가하고, 'npx expo start --tunnel'을 이용해 실행했다면 ngrok을 이용해 배포해서 웹으로 접속 가능하다.
+
 ## Dev용 expo-dev-client 빌드하는 법 (현재 미사용중)
 
 #### Android SDK와 JDK 인스톨
