@@ -8,6 +8,14 @@ npx expo start --tunnel
 ```
 위 커맨드 입력후 url을 Expo Go앱에 입력.
 
+SDK 깔라고 나오면
+```
+sudo apt update && sudo apt install android-sdk
+# 아래 두 줄 .bashrc에 추가 후 터미널 재시작.
+export ANDROID_HOME=/lib/android-sdk # 자신의 설치 경로 맞는지 확인할 것.
+export PATH=$PATH:$ANDROID_HOME/tools/:$ANDROID_HOME/platform-tools/
+```
+
 ## Dev용 expo-dev-client 빌드하는 법 (현재 미사용중)
 
 #### Android SDK와 JDK 인스톨
