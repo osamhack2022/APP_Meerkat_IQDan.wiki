@@ -30,6 +30,25 @@ $ node -v
 v16.17.0
 ```
 
+### SSL 인증서 발급
+https를 적용하기 위해 SSL 인증서를 발급해야 합니다. 아래 명령어를 ssl 폴더에서 실행키고 .env 파일에 ssl 폴더 경로를 기입합니다.
+```
+# openssl 설치
+apt-get install openssl
+
+mkdir meerkat_ssl
+cd meerkat_ssl
+
+# Certificate Authority key 파일 생성
+openssl ecparam -out [CA_NAME].key -name prime256v1 -genkey
+
+# Certificate Signing Request 파일 생성
+$ openssl req -new -sha256 -key [CA_NAME].key -out [CSR_NAME].csr
+
+# SSL 인증서 파일 생성
+openssl x509 -req -sha256 -days 999999 -in [CSR_NAME].csr -signkey [CA_NAME].key -out [SSL_NAME].crt
+```
+
 ### 개발용 local MariaDB 설치
 #### docker와 docker-compose 설치
 codespace에는 docker와 docker-compose도 설치되어 있습니다만, docker나 docker-compose가 없다면 아래 명령어로 docker, docker-compose를 설치합니다.
