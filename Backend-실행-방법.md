@@ -30,8 +30,9 @@ $ node -v
 v16.17.0
 ```
 
-### SSL 인증서 발급
+### SSL 인증서 발급 및 적용
 https를 적용하기 위해 SSL 인증서를 발급해야 합니다. 아래 명령어를 ssl 폴더에서 실행키고 .env 파일에 ssl 폴더 경로를 기입합니다.
+현재 HTTP는 8081, HTTPS는 8090으로 배포되며 nginx에서 8082 -> 8081로 SSL을 적용해 redirection하고 있습니다. 포트 번호, SSL의 경로를 잘 확인해 주세요.
 ```
 # openssl 설치
 apt-get install openssl
