@@ -129,9 +129,9 @@ npx prisma generate
 
 ### prisma studio 실행
 prisma studio를 통해 데이터베이스에 접속하여 데이터를 조회하거나 수정할 수 있습니다. 
-code.seholee.com:8090으로 접속하거나 아래의 명령어를 통해 실행시킬 수 있습니다.
+code.seholee.com:8092으로 접속하거나 아래의 명령어를 통해 실행시킬 수 있습니다.
 ```
-npx prisma studio -p 8090
+npx prisma studio -p 8092
 ```
 
 ### 서버 실행
