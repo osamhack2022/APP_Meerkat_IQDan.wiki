@@ -139,11 +139,6 @@ npx prisma studio -p 8092
 ```
 npm run dev                      # node로 dev 환경 실행
 npm run deploy:dev               # pm2로 dev 환경 실행
-
-npm run deploy:prod              # pm2로 prod 환경 실행
-
-# pm2 배포의 경우 ecosystem.js를 이용
-npx pm2 start ecosystem.config.js --only dev
 ```
 
 ## 동작 방식
