@@ -1,6 +1,13 @@
 # Meerkat backend
 해당 프로젝트는 [typescript-express-starter](https://www.npmjs.com/package/typescript-express-starter)로 구성되었으며, template는 prisma를 선택했습니다. [git 링크](https://github.com/ljlm0402/typescript-express-starter)
 
+### 서버 실행
+해당 폴더에서 아래 명령어로 서버를 실행시킬 수 있습니다. 좀 더 자세한 명령어는 package.json의 scripts를 확인하면 됩니다.
+```
+npm run dev                      # node로 dev 환경 실행
+npm run deploy:dev               # pm2로 dev 환경 실행
+```
+
 ## 초기 환경 구성
 ### NVM
 #### NVM 설치
