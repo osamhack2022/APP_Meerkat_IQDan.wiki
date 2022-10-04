@@ -48,14 +48,14 @@ Operational description
   </details>
 
 </details>
-</br>
+<br>
 
 
 
 
 
 
-# friends
+## friends
 > **POST**  code.seholee.com:8082/**friends**
 <details markdown="1">
 <summary>친구 추가</summary>
@@ -137,7 +137,7 @@ Operational description
   </details>
 
 </details>
-</br>
+<br>
 
 
 
@@ -228,7 +228,7 @@ Operational description
   </details>
 
 </details>
-</br>
+<br>
 
 
 
@@ -311,4 +311,4 @@ Operational description
   </details>
 
 </details>
-</br>
+<br>
