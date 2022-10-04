@@ -2,6 +2,7 @@
 > **GET**  code.seholee.com:8082/**example**
 <details markdown="1">
 <summary>Operational Summary</summary>
+
 Operational description
 
 ### Parameters
@@ -26,8 +27,8 @@ Operational description
 |id|type|parameter description(optional)|Optional or Required|
 
 ### Response
-<details markdown="1">
-<summary>200 OK : description</summary>
+  <details markdown="1">
+  <summary>200 OK : description</summary>
 
   ```
   {
@@ -35,165 +36,275 @@ Operational description
   }
   ```
   </details>
-<details markdown="1">
-<summary>201 Created: description</summary>
 
-```
-{
-    // Response
-}
-```
+  <details markdown="1">
+  <summary>201 Created: description</summary>
+
+  ```
+  {
+      // Response
+  }
+  ```
+  </details>
+
 </details>
 
 
 
-</details>
+
 
 
 # friends
-**친구 생성**
-----
+> **POST**  code.seholee.com:8082/**friends**
+<details markdown="1">
+<summary>친구 추가</summary>
 
-* **URL**
+현 사용자의 친구를 추가하는 기능
 
-  /friends
+### Parameters
+#### Headers
+|name|type|description|required|
+|-|-|-|-|
+|Authorization|Bearer [TOKEN] 형식의 string|사용자 인증 정보가 들어있는 토큰|**Required**|
 
-* **Method:**
+#### Body
+|name|type|description|required|
+|-|-|-|-|
+|followingId|integer|친구 추가 할 사용자의 userId|**Required**|
 
-  `POST`
-  
-*  **URL Params**
-  None
+### Response
+  <details markdown="1">
+  <summary>201 Created : 성공적으로 친구 추가 된 경우</summary>
 
-* **Data Params**
+  ```
+  {
+      "data" : {
+          "followerId": "number",
+          "followingId": "number"
+      },
+      "message" : "created"
+  }
+  ```
+  </details>
 
-    **Required:**
- 
-   `followingId:[integer]`
+  <details markdown="1">
+  <summary>400 Bad Request: followingId가 없는 경우</summary>
 
+  ```
+  {
+      "message" : "friendData is empty"
+  }
+  ValidationError
+  ```
+  </details>
 
-* **Success Response:**
+  <details markdown="1">
+  <summary>401 Unauthorized: 인증 토큰이 잘못된 경우</summary>
 
-  * **Code:** 201 <br />
-    **Content:** `{ data:{followerId: number,followingId: number}, message : "created" }`
- 
-* **Error Response:**
+  ```
+  {
+      "message" : "Wrong authentication token"
+  }
+  ```
+  </details>
 
-  * **Code:** 404 NOT FOUND <br />
-    **Content:** `{ message : "Authentication token missing" }`
+  <details markdown="1">
+  <summary>404 Not Found: 인증 토큰이 없는 경우</summary>
 
-  OR
+  ```
+  {
+      "message" : "Authentication token missing"
+  }
+  ```
+  </details>
 
-  * **Code:** 401 UNAUTHORIZED <br />
-    **Content:** `{ message : "Wrong authentication token" }`
+  <details markdown="1">
+  <summary>409 Conflict: 친구 id가 존재하지 않거나, 이미 친구 관계인 경우</summary>
 
-  OR
+  - 친구 id가 존재하지 않는 경우
+  ```
+  {
+      "message" : "This follower id ${friendData.followerId} not exists"
+  }
+  ```
+  - 이미 친구관계인 경우
+  ```
+  {
+      "message" : "This friend follwer-${friendData.followerId} and followind-${friendData.followerId} already exists"
+  }
+  ```
+  </details>
 
-  * **Code:** 400 BAD REQUEST <br />
-    **Content:** `{ message : "friendData is empty" }` OR `ValidationError`
-
-  OR
-
-  * **Code:** 409 CONFLICT <br />
-    **Content:** `{ message : "This follower id ${friendData.followerId} not exists" }` OR `{ message : "This friend follwer-${friendData.followerId} and followind-${friendData.followerId} already exists" }`
-
-**친구 조회**
-----
-
-* **URL**
-
-  /friends
-
-* **Method:**
-
-  `GET`
-  
-*  **URL Params**
-  None
-
-* **Data Params**
-
-   **Required:**
- 
-   `followingId:[integer]`
-
-
-* **Success Response:**
-
-  * **Code:** 200 <br />
-    **Content:** `{ data:[{
-  userId: number,
-  uid: string,
-  name: string,
-  serviceNumber: string,
-  affiliatedUnit: string | null,
-  militaryRank: string | null,
-  image: string | null,
-  enlistmentDate: Date | null
-}...], message : "findFriends by userid ${userId}" }`
- 
-* **Error Response:**
-
-  * **Code:** 404 NOT FOUND <br />
-    **Content:** `{ message : "Authentication token missing" }`
-
-  OR
-
-  * **Code:** 401 UNAUTHORIZED <br />
-    **Content:** `{ message : "Wrong authentication token" }`
-
-  OR
-
-  * **Code:** 400 BAD REQUEST <br />
-    **Content:** `{ message : "UserId is empty" }` OR `ValidationError`
-
-  OR
-
-  * **Code:** 409 CONFLICT <br />
-    **Content:** `{ message : "User doesn't exist" }`
-
-**친구 삭제**
-----
-
-* **URL**
-
-  /friends
-
-* **Method:**
-
-  `DELETE`
-  
-*  **URL Params**
-  None
-
-* **Data Params**
-
-    **Required:**
- 
-   `followingId:[integer]`
+</details>
 
 
-* **Success Response:**
 
-  * **Code:** 201 <br />
-    **Content:** `{ data:{count:1}, message : "deleted" }`
- 
-* **Error Response:**
 
-  * **Code:** 404 NOT FOUND <br />
-    **Content:** `{ message : "Authentication token missing" }`
 
-  OR
+> **GET**  code.seholee.com:8082/**friends**
+<details markdown="1">
+<summary>친구 조회</summary>
 
-  * **Code:** 401 UNAUTHORIZED <br />
-    **Content:** `{ message : "Wrong authentication token" }`
+현 사용자의 친구를 조회하는 기능
 
-  OR
+### Parameters
+#### Headers
+|name|type|description|required|
+|-|-|-|-|
+|Authorization|Bearer [TOKEN] 형식의 string|사용자 인증 정보가 들어있는 토큰|**Required**|
 
-  * **Code:** 400 BAD REQUEST <br />
-    **Content:** `{ message : "friendData is empty" }` OR `ValidationError`
+#### Body
+|name|type|description|required|
+|-|-|-|-|
+|followingId|integer|친구 추가 할 사용자의 userId|**Required**|
 
-  OR
+### Response
+  <details markdown="1">
+  <summary>200 Ok : 성공적으로 친구를 조회한 경우</summary>
 
-  * **Code:** 409 CONFLICT <br />
-    **Content:** `{ message : "Friends doesn't exist" }` OR `{ message : "User doesn't existId" }`
+  ```
+  {
+      "data" : {
+          [
+              {
+                  userId: number,
+                  uid: string,
+                  name: string,
+                  serviceNumber: string,
+                  affiliatedUnit: string | null,
+                  militaryRank: string | null,
+                  image: string | null,
+                  enlistmentDate: Date | null
+              },
+              ...
+          ]
+      },
+      "message" : "findFriends by userid ${userId}"
+  }
+  ```
+  </details>
+
+  <details markdown="1">
+  <summary>400 Bad Request: 사용자 정보가 없는 경우</summary>
+
+  ```
+  {
+      "message" : "UserId is empty"
+  }
+  ValidationError
+  ```
+  </details>
+
+  <details markdown="1">
+  <summary>401 Unauthorized: 인증 토큰이 잘못된 경우</summary>
+
+  ```
+  {
+      "message" : "Wrong authentication token"
+  }
+  ```
+  </details>
+
+  <details markdown="1">
+  <summary>404 Not Found: 인증 토큰이 없는 경우</summary>
+
+  ```
+  {
+      "message" : "Authentication token missing"
+  }
+  ```
+  </details>
+
+  <details markdown="1">
+  <summary>409 Conflict: 사용자가 존재하지 않는 경우</summary>
+
+  ```
+  {
+      "message" : "User doesn't exist"
+  }
+  ```
+  </details>
+
+</details>
+
+
+
+
+
+> **DELETE**  code.seholee.com:8082/**friends**
+<details markdown="1">
+<summary>친구 삭제</summary>
+
+현 사용자의 친구를 삭제하는 기능
+
+### Parameters
+#### Headers
+|name|type|description|required|
+|-|-|-|-|
+|Authorization|Bearer [TOKEN] 형식의 string|사용자 인증 정보가 들어있는 토큰|**Required**|
+
+#### Body
+|name|type|description|required|
+|-|-|-|-|
+|followingId|integer|친구 추가 할 사용자의 userId|**Required**|
+
+### Response
+  <details markdown="1">
+  <summary>200 Ok : 성공적으로 친구를 삭제한 경우</summary>
+
+  ```
+  {
+      "data" : {
+          "count": 1
+      },
+      "message" : "deleted"
+  }
+  ```
+  </details>
+
+  <details markdown="1">
+  <summary>400 Bad Request: 요청에서 followingId가 없는 경우</summary>
+
+  ```
+  {
+      "message" : "friendData is empty"
+  }
+  ValidationError
+  ```
+  </details>
+
+  <details markdown="1">
+  <summary>401 Unauthorized: 인증 토큰이 잘못된 경우</summary>
+
+  ```
+  {
+      "message" : "Wrong authentication token"
+  }
+  ```
+  </details>
+
+  <details markdown="1">
+  <summary>404 Not Found: 인증 토큰이 없는 경우</summary>
+  ```
+  {
+      "message" : "Authentication token missing"
+  }
+  ```
+  </details>
+
+  <details markdown="1">
+  <summary>409 Conflict: 사용자가 존재하지 않는 경우</summary>
+  - 친구가 존재하지 않는 경우
+  ```
+  {
+      "message" : "Friends doesn't exist"
+  }
+  - 사용자 id가 존재하지 않는 경우
+  ```
+  {
+      "message" : "User doesn't existId"
+  }
+  ```
+  </details>
+
+</details>
