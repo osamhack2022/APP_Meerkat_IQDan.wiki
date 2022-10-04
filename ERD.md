@@ -26,7 +26,7 @@ erDiagram
         int chatroom_id PK
         int creator_id FK "채팅방 생성 사용자 ID"
         string name "채팅방 이름 nullable"
-        enum type "채팅방 종류(비밀SECRET/기밀AIRTIGHT) default 비밀"
+        enum type "채팅방 종류(SINGLE/MULTI) default SINGLE"
         datetime create_date "채팅방 생성 날짜 default now"
         datetime update_date "채팅방 수정 날짜 nullable"
     }
