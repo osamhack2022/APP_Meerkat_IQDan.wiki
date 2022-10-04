@@ -155,11 +155,6 @@ Operational description
 |-|-|-|-|
 |Authorization|Bearer [TOKEN] 형식의 string|사용자 인증 정보가 들어있는 토큰|**Required**|
 
-#### Body
-|name|type|description|required|
-|-|-|-|-|
-|followingId|integer|친구 추가 할 사용자의 userId|**Required**|
-
 ### Response
   <details markdown="1">
   <summary>200 Ok : 성공적으로 친구를 조회한 경우</summary>
