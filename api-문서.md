@@ -1,3 +1,55 @@
+# template
+> **GET**  code.seholee.com:8082/**example**
+<details markdown="1">
+<summary>Operational Summary</summary>
+Operational description
+
+### Parameters
+#### Path
+|name|type|description|required|
+|-|-|-|-|
+|id|type|parameter description(optional)|Optional or Required|
+
+#### Headers
+|name|type|description|required|
+|-|-|-|-|
+|id|type|parameter description(optional)|Optional or Required|
+
+#### Cookies
+|name|type|description|required|
+|-|-|-|-|
+|id|type|parameter description(optional)|Optional or Required|
+
+#### Body
+|name|type|description|required|
+|-|-|-|-|
+|id|type|parameter description(optional)|Optional or Required|
+
+### Response
+<details markdown="1">
+<summary>200 OK : description</summary>
+
+  ```
+  {
+      // Response
+  }
+  ```
+  </details>
+<details markdown="1">
+<summary>201 Created: description</summary>
+
+```
+{
+    // Response
+}
+```
+</details>
+
+
+
+</details>
+
+
 # friends
 **친구 생성**
 ----
