@@ -54,6 +54,42 @@ Operational description
 
 
 
+## auth
+> **POST**  code.seholee.com:8082/**auth/login**
+<details markdown="1">
+<summary>로그인</summary>
+
+로그인 기능
+
+### Parameters
+#### Body
+|name|type|description|required|
+|-|-|-|-|
+|uid|string|로그인 할 사용자의 아이디|**Required**|
+|password|string|로그인 할 사용자의 비밀번호|**Required**|
+
+### Response
+  <details markdown="1">
+  <summary>200 Ok : 성공적으로 친구 추가 된 경우</summary>
+
+  ```
+  {
+      "data" : {
+          "expiresIn": 3600,
+          "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MTEsIm5hbWUiOiLsnbTshLjtmLjrobHsnbQiLCJzZXJ2aWNlTnVtYmVyIjoiMjItNzYwMDEwMTEiLCJpYXQiOjE2NjQ5NTUxNDgsImV4cCI6MTY2NDk1ODc0OH0.Ay5K2VE7Fu2okskO-9UCBatZcrZjS3f1FFBFgQwpXGY"
+      },
+      "message" : "login"
+  }
+  ```
+  </details>
+  이외의 에러코드 작성 바람
+
+</details>
+<br>
+
+
+
+
 
 ## friends
 > **POST**  code.seholee.com:8082/**friends**
