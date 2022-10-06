@@ -4,6 +4,7 @@
 ### 서버 실행
 해당 폴더에서 아래 명령어로 서버를 실행시킬 수 있습니다. 좀 더 자세한 명령어는 package.json의 scripts를 확인하면 됩니다.
 ```
+npm run prisma:migrate:dev       # schema.prisma 변경 사항 반영
 npm run dev                      # node로 dev 환경 실행
 npm run deploy:dev               # pm2로 dev 환경 실행
 ```
