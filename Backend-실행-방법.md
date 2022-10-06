@@ -12,7 +12,7 @@ npm run deploy:dev               # pm2로 dev 환경 실행
 ## 초기 환경 구성
 ### NVM
 #### NVM 설치
-codespace에는 기본적으로 NVM이 설치되어 있습니다만, NVM이 설치되어 있지 않다면 다음과 같이 NVM을 설치합니다. NVM 버전은 공식 github에서 버전을 확인할 수 있습니다. [NVM 공식 github](https://github.com/nvm-sh/nvm/#install--update-script)
+codespace에는 기본적으로 NVM이 설치되어 있습니다만, NVM이 설치되어 있지 않다면 다음과 같이 NVM을 설치합니다. NVM 버전은 [공식 github]((https://github.com/nvm-sh/nvm/#install--update-script))에서 버전을 확인할 수 있습니다.
 
 ```
 # vx.xx.x부분의 버전은 공식 git에서 확인 한 후 변경
