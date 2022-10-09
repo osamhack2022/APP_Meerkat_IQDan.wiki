@@ -343,3 +343,6 @@ Operational description
 
 </details>
 <br>
+
+## socketio
+token 문제로 연결되지 않는 경우, connect_error에 invalid라면 Wrong authentication token, 없다면 Authentication token missing를 리턴.
