@@ -18,6 +18,8 @@ export PATH=$PATH:$ANDROID_HOME/tools/:$ANDROID_HOME/platform-tools/
 
 이후 VS Code의 ngrok extension을 추가하고, 'npx expo start --tunnel'을 이용해 실행했다면 ngrok을 이용해 배포해서 웹으로 접속 가능하다.
 
+참고로 `sample.env.json`과 같은 형식으로 `env.json`을 만들어주어야 실행이 가능함.
+
 ## Dev용 expo-dev-client 빌드하는 법 (현재 미사용중)
 
 #### Android SDK와 JDK 인스톨
