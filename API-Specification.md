@@ -462,7 +462,7 @@ path parameter로 받은 메시지 id에 해당하는 allclear 응답 전체를 
         }
       }
     ],
-    "message": "get all clear reponses"
+    "message": "get whole all clear reponses"
   }
   ```
   </details>
@@ -525,7 +525,7 @@ user가 path parameter로 받은 메시지 id의 allclear에 작성한 내용을
       "allClearId": 1,
       "userId": 5
     },
-    "message": "get all clear reponses"
+    "message": "get all clear reponse"
   }
   ```
   </details>
