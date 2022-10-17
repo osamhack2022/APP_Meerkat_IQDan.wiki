@@ -371,16 +371,6 @@ parameter로 받은 메시지를 [이상무 보고allclear]로 만들어줌.
 
 ### Response
   <details markdown="1">
-  <summary>200 OK : description</summary>
-
-  ```
-  {
-      // Response
-  }
-  ```
-  </details>
-
-  <details markdown="1">
   <summary>201 Created: message를 allclear로 만드는 데 성공한 경우</summary>
 
   ```
@@ -473,6 +463,107 @@ path parameter로 받은 메시지 id에 해당하는 allclear를 사용자와 �
 
   <details markdown="1">
   <summary>404 Not Found: path parameter로 받은 message id가 allclear가 아닌 경우</summary>
+
+  ```
+  {
+    "message": "All clear does not exist."
+  }
+  ```
+  </details>
+
+</details>
+<br>
+
+
+
+
+
+> **GET**  code.seholee.com:8082/**allclear/response/{messageId}**
+<details markdown="1">
+<summary>작성한 이상무 조회</summary>
+
+user가 path parameter로 받은 메시지 id의 allclear 내용을 리턴함.
+
+### Parameters
+#### Headers
+|name|type|description|required|
+|-|-|-|-|
+|Authorization|Bearer [TOKEN] 형식의 string|사용자 인증 정보가 들어있는 토큰|**Required**|
+
+#### path parameter
+|name|type|description|required|
+|-|-|-|-|
+|messageId|integer|allclear를 조회할 message id|**Required**|
+
+### Response
+  <details markdown="1">
+  <summary>200 Ok: user가 작성한 message id에 해당하는 allclear를 조회하는 데 성공한 경우</summary>
+
+  ```
+  {
+    "data": {
+      "allClearResponseId": 1,
+      "type": "PROBLEM",
+      "content": "cleartest",
+      "allClearId": 1,
+      "userId": 5
+    },
+    "message": "get all clear reponses"
+  }
+  ```
+  </details>
+
+  <details markdown="1">
+  <summary>404 Not Found: path parameter로 받은 message id가 allclear가 아닌 경우</summary>
+
+  ```
+  {
+    "message": "All clear does not exist."
+  }
+  ```
+  </details>
+
+</details>
+<br>
+
+
+
+
+
+> **GET**  code.seholee.com:8082/**allclear/response/create**
+<details markdown="1">
+<summary>이상무 작성</summary>
+
+parameter로 받은 message id의 allclear에 내용을 작성함.
+
+### Parameters
+#### Headers
+|name|type|description|required|
+|-|-|-|-|
+|Authorization|Bearer [TOKEN] 형식의 string|사용자 인증 정보가 들어있는 토큰|**Required**|
+
+#### Body
+|name|type|description|required|
+|-|-|-|-|
+|messageId|integer|[작성할 allclear에 해당하는 message id|**Required**|
+|messageId|integer|[allclear로 만들 message id|**Required**|
+|allClearResponseType|enum('PROBLEM', 'CLEAR')|응답 종류|**Required**|
+|content|string|응답 내용|**Required**|
+
+
+### Response
+  <details markdown="1">
+  <summary>200 Ok: user가 작성한 message id에 해당하는 allclear를 조회하는 데 성공한 경우</summary>
+
+  ```
+  {
+    "message": "success"
+  }
+  ```
+  </details>
+
+  <details markdown="1">
+  <summary>404 Not Found: parameter로 받은 message id가 allclear가 아닌 경우</summary>
 
   ```
   {
