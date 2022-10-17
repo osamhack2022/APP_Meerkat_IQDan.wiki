@@ -346,3 +346,59 @@ Operational description
 
 ## socketio
 token 문제로 연결되지 않는 경우, connect_error에 invalid라면 Wrong authentication token, 없다면 Authentication token missing를 리턴.
+
+
+
+
+
+## allclear (이상무)
+> **GET**  code.seholee.com:8082/**allclear/create**
+<details markdown="1">
+<summary>이상무 생성</summary>
+
+parameter로 받은 메시지를 [이상무 보고]로 만들어줌.
+
+### Parameters
+#### Headers
+|name|type|description|required|
+|-|-|-|-|
+|Authorization|Bearer [TOKEN] 형식의 string|사용자 인증 정보가 들어있는 토큰|**Required**|
+
+#### Body
+|name|type|description|required|
+|-|-|-|-|
+|messageId|integer|이상무 보고로 만들 message id|**Required**|
+
+### Response
+  <details markdown="1">
+  <summary>200 OK : description</summary>
+
+  ```
+  {
+      // Response
+  }
+  ```
+  </details>
+
+  <details markdown="1">
+  <summary>201 Created: message를 allclear로 만드는 데 성공한 경우</summary>
+
+  ```
+  {
+    "message": "success"
+  }
+  ```
+  </details>
+
+  <details markdown="1">
+  <summary>409 Conflict: 이미 allclear가 만들어진 message를 또 allclear로 만들려고 시도하는 경우</summary>
+
+  ```
+  {
+    "message": "All clear already exist."
+  }
+  ```
+  </details>
+
+</details>
+<br>
