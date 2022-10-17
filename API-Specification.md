@@ -352,11 +352,11 @@ token 문제로 연결되지 않는 경우, connect_error에 invalid라면 Wrong
 
 
 ## allclear (이상무)
-> **GET**  code.seholee.com:8082/**allclear/create**
+> **POST**  code.seholee.com:8082/**allclear/create**
 <details markdown="1">
 <summary>이상무 생성</summary>
 
-parameter로 받은 메시지를 [이상무 보고]로 만들어줌.
+parameter로 받은 메시지를 [이상무 보고allclear]로 만들어줌.
 
 ### Parameters
 #### Headers
@@ -367,7 +367,7 @@ parameter로 받은 메시지를 [이상무 보고]로 만들어줌.
 #### Body
 |name|type|description|required|
 |-|-|-|-|
-|messageId|integer|이상무 보고로 만들 message id|**Required**|
+|messageId|integer|[allclear로 만들 message id|**Required**|
 
 ### Response
   <details markdown="1">
@@ -396,6 +396,87 @@ parameter로 받은 메시지를 [이상무 보고]로 만들어줌.
   ```
   {
     "message": "All clear already exist."
+  }
+  ```
+  </details>
+
+</details>
+<br>
+
+
+
+
+
+> **GET**  code.seholee.com:8082/**allclear/response/all/{messageId}**
+<details markdown="1">
+<summary>이상무 전체 조회</summary>
+
+path parameter로 받은 메시지 id에 해당하는 allclear를 사용자와 함께 리턴함.
+
+### Parameters
+#### Headers
+|name|type|description|required|
+|-|-|-|-|
+|Authorization|Bearer [TOKEN] 형식의 string|사용자 인증 정보가 들어있는 토큰|**Required**|
+
+#### path parameter
+|name|type|description|required|
+|-|-|-|-|
+|messageId|integer|allclear를 조회할 message id|**Required**|
+
+### Response
+  <details markdown="1">
+  <summary>200 Ok: message id에 해당하는 allclear를 조회하는 데 성공한 경우</summary>
+
+  ```
+  {
+    "data": [
+      {
+        "allClearResponseId": 1,
+        "type": "PROBLEM",
+        "content": "cleartest",
+        "allClearId": 1,
+        "userId": 5,
+        "user": {
+          "userId": 5,
+          "uid": "tester1",
+          "name": "1번로그인예제1",
+          "serviceNumber": "11111111",
+          "affiliatedUnit": null,
+          "militaryRank": null,
+          "image": null,
+          "enlistmentDate": null
+        }
+      },
+      {
+        "allClearResponseId": 2,
+        "type": "PROBLEM",
+        "content": "cleartest",
+        "allClearId": 1,
+        "userId": 6,
+        "user": {
+          "userId": 6,
+          "uid": "tester2",
+          "name": "2번로그인예제2",
+          "serviceNumber": "22222222",
+          "affiliatedUnit": null,
+          "militaryRank": null,
+          "image": null,
+          "enlistmentDate": null
+        }
+      }
+    ],
+    "message": "get all clear reponses"
+  }
+  ```
+  </details>
+
+  <details markdown="1">
+  <summary>404 Not Found: path parameter로 받은 message id가 allclear가 아닌 경우</summary>
+
+  ```
+  {
+    "message": "All clear does not exist."
   }
   ```
   </details>
