@@ -415,7 +415,7 @@ path parameter로 받은 메시지 id에 해당하는 allclear 응답 전체를 
 |-|-|-|-|
 |Authorization|Bearer [TOKEN] 형식의 string|사용자 인증 정보가 들어있는 토큰|**Required**|
 
-#### path parameter
+#### Path
 |name|type|description|required|
 |-|-|-|-|
 |messageId|integer|allclear를 조회할 message id|**Required**|
@@ -507,7 +507,7 @@ user가 path parameter로 받은 메시지 id에 해당하는 allclear에 작성
 |-|-|-|-|
 |Authorization|Bearer [TOKEN] 형식의 string|사용자 인증 정보가 들어있는 토큰|**Required**|
 
-#### path parameter
+#### Path
 |name|type|description|required|
 |-|-|-|-|
 |messageId|integer|allclear를 조회할 message id|**Required**|
