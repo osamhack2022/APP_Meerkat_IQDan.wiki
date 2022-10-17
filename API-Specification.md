@@ -468,6 +468,16 @@ path parameter로 받은 메시지 id에 해당하는 allclear 응답 전체를 
   </details>
 
   <details markdown="1">
+  <summary>403 Forbidden: allclear 개설자가 아닌데 해당 API에 접근한 경우</summary>
+
+  ```
+  {
+    "message": "You are not permitted to access this resource"
+  }
+  ```
+  </details>
+
+  <details markdown="1">
   <summary>404 Not Found: path parameter로 받은 message id가 allclear가 아닌 경우</summary>
 
   ```
