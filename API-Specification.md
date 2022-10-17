@@ -92,10 +92,11 @@ Operational description
 
 
 
-## friends
+# friends
+## 친구 추가
 > **POST**  code.seholee.com:8082/**friends**
 <details markdown="1">
-<summary>친구 추가</summary>
+<summary>detail</summary>
 
 현 사용자의 친구를 추가하는 기능
 
@@ -180,9 +181,10 @@ Operational description
 
 
 
+## 친구 조회
 > **GET**  code.seholee.com:8082/**friends**
 <details markdown="1">
-<summary>친구 조회</summary>
+<summary>detail</summary>
 
 현 사용자의 친구를 조회하는 기능
 
@@ -266,9 +268,10 @@ Operational description
 
 
 
+## 친구 삭제
 > **DELETE**  code.seholee.com:8082/**friends**
 <details markdown="1">
-<summary>친구 삭제</summary>
+<summary>detail</summary>
 
 현 사용자의 친구를 삭제하는 기능
 
@@ -345,17 +348,18 @@ Operational description
 </details>
 <br>
 
-## socketio
+# socketio
 token 문제로 연결되지 않는 경우, connect_error에 invalid라면 Wrong authentication token, 없다면 Authentication token missing를 리턴.
 
 
 
 
 
-## allclear (이상무)
+# allclear (이상무)
+## 이상무 생성
 > **POST**  code.seholee.com:8082/**allclear/create**
 <details markdown="1">
-<summary>이상무 생성</summary>
+<summary>detail</summary>
 
 parameter로 받은 메시지를 [이상무 보고allclear]로 만들어줌.
 
@@ -398,11 +402,12 @@ parameter로 받은 메시지를 [이상무 보고allclear]로 만들어줌.
 
 
 
+## 이상무 응답 전체 조회
 > **GET**  code.seholee.com:8082/**allclear/response/all/{messageId}**
 <details markdown="1">
-<summary>이상무 전체 조회</summary>
+<summary>detail</summary>
 
-path parameter로 받은 메시지 id에 해당하는 allclear를 사용자와 함께 리턴함.
+path parameter로 받은 메시지 id에 해당하는 allclear 응답 전체를 사용자와 함께 리턴함.
 
 ### Parameters
 #### Headers
@@ -479,11 +484,12 @@ path parameter로 받은 메시지 id에 해당하는 allclear를 사용자와 �
 
 
 
+## 작성한 이상무 응답 조회
 > **GET**  code.seholee.com:8082/**allclear/response/{messageId}**
 <details markdown="1">
-<summary>작성한 이상무 조회</summary>
+<summary>detail</summary>
 
-user가 path parameter로 받은 메시지 id의 allclear 내용을 리턴함.
+user가 path parameter로 받은 메시지 id의 allclear에 작성한 내용을 리턴함.
 
 ### Parameters
 #### Headers
@@ -531,9 +537,10 @@ user가 path parameter로 받은 메시지 id의 allclear 내용을 리턴함.
 
 
 
+## 이상무 작성
 > **GET**  code.seholee.com:8082/**allclear/response/create**
 <details markdown="1">
-<summary>이상무 작성</summary>
+<summary>detail</summary>
 
 parameter로 받은 message id의 allclear에 내용을 작성함.
 
