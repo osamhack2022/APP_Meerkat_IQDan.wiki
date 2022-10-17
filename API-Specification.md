@@ -58,7 +58,7 @@ Operational description
 ## 로그인
 > **POST**  code.seholee.com:8082/**auth/login**
 <details markdown="1">
-<summary>로그인</summary>
+<summary>detail</summary>
 
 로그인 기능
 
