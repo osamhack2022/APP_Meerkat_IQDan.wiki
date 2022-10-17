@@ -367,7 +367,7 @@ parameter로 받은 메시지를 [이상무 보고allclear]로 만들어줌.
 #### Body
 |name|type|description|required|
 |-|-|-|-|
-|messageId|integer|[allclear로 만들 message id|**Required**|
+|messageId|integer|allclear로 만들 message id|**Required**|
 
 ### Response
   <details markdown="1">
