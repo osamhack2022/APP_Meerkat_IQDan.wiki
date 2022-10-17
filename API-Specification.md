@@ -538,7 +538,7 @@ user가 path parameter로 받은 메시지 id의 allclear에 작성한 내용을
 
 
 ## 이상무 작성
-> **GET**  code.seholee.com:8082/**allclear/response/create**
+> **POST**  code.seholee.com:8082/**allclear/response/create**
 <details markdown="1">
 <summary>detail</summary>
 
