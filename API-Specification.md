@@ -356,7 +356,7 @@ token 문제로 연결되지 않는 경우, connect_error에 invalid라면 Wrong
 
 
 # allclear (이상무)
-## 이상무 생성
+## allclear 생성
 > **POST**  code.seholee.com:8082/**allclear/create**
 <details markdown="1">
 <summary>detail</summary>
@@ -402,7 +402,7 @@ parameter로 받은 메시지를 [이상무 보고allclear]로 만들어줌.
 
 
 
-## 이상무 응답 전체 조회
+## allclear 응답 전체 조회
 > **GET**  code.seholee.com:8082/**allclear/response/all/{messageId}**
 <details markdown="1">
 <summary>detail</summary>
@@ -494,12 +494,12 @@ path parameter로 받은 메시지 id에 해당하는 allclear 응답 전체를 
 
 
 
-## 작성한 이상무 응답 조회
+## 작성한 allclear 응답 조회
 > **GET**  code.seholee.com:8082/**allclear/response/{messageId}**
 <details markdown="1">
 <summary>detail</summary>
 
-user가 path parameter로 받은 메시지 id의 allclear에 작성한 내용을 리턴함.
+user가 path parameter로 받은 메시지 id에 해당하는 allclear에 작성한 내용을 리턴함.
 
 ### Parameters
 #### Headers
@@ -547,7 +547,7 @@ user가 path parameter로 받은 메시지 id의 allclear에 작성한 내용을
 
 
 
-## 이상무 작성
+## allclear 응답 작성
 > **POST**  code.seholee.com:8082/**allclear/response/create**
 <details markdown="1">
 <summary>detail</summary>
