@@ -564,7 +564,6 @@ parameter로 받은 message id의 allclear에 내용을 작성함.
 |name|type|description|required|
 |-|-|-|-|
 |messageId|integer|[작성할 allclear에 해당하는 message id|**Required**|
-|messageId|integer|[allclear로 만들 message id|**Required**|
 |allClearResponseType|enum('PROBLEM', 'CLEAR')|응답 종류|**Required**|
 |content|string|응답 내용|**Required**|
 
