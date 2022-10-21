@@ -36,6 +36,7 @@ erDiagram
         enum type "채팅방 종류(enum SINGLE/MULTI) default SINGLE"
         datetime createDate "채팅방 생성 날짜 default NOW()"
         datetime updateDate "채팅방 수정 날짜 nullable"
+        datetime lastMessageDate "마지막 메시지 발송 날짜"
         int msgExpTime "메시지 삭제 시간 default 2592000"
         bool removeAfterRead "읽은 후 메시지 삭제 default true"
         enum removeType "메시지 삭제 종류(enum FROMSERVER/FROMEARTH)"
