@@ -114,6 +114,133 @@ Operational description
 </details>
 <br>
 
+# messages
+## 읽지 않은 메시지 조회
+> **GET**  code.seholee.com:8082/**message/{id}**
+<details markdown="1">
+<summary>detail</summary>
+
+로그인 기능
+
+### Parameters
+#### Path
+|name|type|description|required|
+|-|-|-|-|
+|id|integer|채팅방 아이디|**Required**|
+
+### Response
+  <details markdown="1">
+  <summary>200 Ok : 성공적으로 조회된 경우</summary>
+
+  ```
+  {
+      "data" : [
+          {
+	        _id:  Int,	
+			text:  String,
+			sendTime:  DATE_TIME,
+			deleteTime:  DATE_TIME,
+			senderId:  Int,
+			belongChatroomId: Int,},
+...
+      ],
+      "message" : "get unread messages"
+  }
+  ```
+  </details>
+
+
+</details>
+<br>
+## 최근 읽은 메시지 갱신
+> **POST**  code.seholee.com:8082/**message/setRecentRead**
+<details markdown="1">
+<summary>detail</summary>
+
+
+### Parameters
+#### Body
+|name|type|description|required|
+|-|-|-|-|
+|chatroomId|integer|채팅방 아이디|**Required**|
+|recentMessageId|integer|최근 메시지 아이디|**Required**|
+
+### Response
+  <details markdown="1">
+  <summary>200 Ok : 성공적으로 조회된 경우</summary>
+
+  ```
+  {
+      "message" : "success"
+  }
+  ```
+  </details>
+
+
+</details>
+<br>
+## 읽지 않은 사용자 조회
+> **GET**  code.seholee.com:8082/**message/unread**
+<details markdown="1">
+<summary>detail</summary>
+
+로그인 기능
+
+### Parameters
+#### Body
+|name|type|description|required|
+|-|-|-|-|
+|chatroomId|integer|채팅방 아이디|**Required**|
+|recentMessageId|integer|최근 메시지 아이디|**Required**|
+
+### Response
+  <details markdown="1">
+  <summary>200 Ok : 성공적으로 조회된 경우</summary>
+
+  ```
+  {
+      "data" : [
+          <User>,...
+      ],
+      "message" : "get unread peoples"
+  }
+  ```
+  </details>
+</details>
+<br>
+
+
+## 읽은 사용자 조회
+> **GET**  code.seholee.com:8082/**read**
+<details markdown="1">
+<summary>detail</summary>
+
+### Parameters
+#### Path
+|name|type|description|required|
+|-|-|-|-|
+|chatroomId|integer|채팅방 아이디|**Required**|
+|recentMessageId|integer|최근 메시지 아이디|**Required**|
+
+### Response
+  <details markdown="1">
+  <summary>200 Ok : 성공적으로 조회된 경우</summary>
+
+  ```
+  {
+      "data" : [
+          <User>,...
+      ],
+      "message" : "get read peoples"
+  }
+  ```
+  </details>
+
+
+</details>
+<br>
+
+
 # users
 ## 사용자 생성
 > **POST**  code.seholee.com:8082/**users**
