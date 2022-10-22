@@ -127,7 +127,14 @@ Operational description
 #### Body
 |name|type|description|required|
 |-|-|-|-|
-|followingId|integer|친구 추가 할 사용자의 userId|**Required**|
+|uid|String|아이디|**Required**|
+|password|String|패스워드|**Required**|
+|name|String|성명|**Required**|
+|serviceNumber|String|군번|**Required**|
+|enlistmentDate|String|입대일|**Required**|
+|affiliatedUnit|String|전역일|**Required**|
+|militaryRank|String|계급|**Required**|
+|image|String|프로필 이미지 URL|**Not Required**|
 
 ### Response
   <details markdown="1">
@@ -135,21 +142,124 @@ Operational description
 
   ```
   {
-      "data" : {
-          "followerId": "number",
-          "followingId": "number"
-      },
       "message" : "created"
   }
   ```
   </details>
 
   <details markdown="1">
-  <summary>400 Bad Request: followingId가 없는 경우</summary>
+  <summary>400 Bad Request: 필수 필드가 없는 경우</summary>
 
   ```
   {
-      "message" : "friendData is empty"
+      "message" : "{JSON FEILD} is empty"
+  }
+  //ValidationError
+  ```
+  </details>
+
+
+  <details markdown="1">
+  <summary>409 Conflict: 이미 데이터가 존재할 경우 </summary>
+
+  - 친구 id가 존재하지 않는 경우
+  ```
+  {
+      "message" : "This uid ${userData.uid} already exists"
+  }
+  ```
+  </details>
+
+</details>
+<br>
+
+## 사용자 검색
+> **POST**  code.seholee.com:8082/**users**/**friends**
+<details markdown="1">
+<summary>detail</summary>
+
+### Parameters
+
+#### Body
+|name|type|description|required|
+|-|-|-|-|
+|name|String|성명|**Required**|
+|serviceNumber|String|군번|**Required**|
+
+### Response
+  <details markdown="1">
+  <summary>200 OK : 성공적으로 친구 추가 된 경우</summary>
+
+  ```
+  {
+      "data": <UserData>
+      "message" : "findOne"
+  }
+  ```
+  </details>
+
+  <details markdown="1">
+  <summary>400 Bad Request: 필수 필드가 없는 경우</summary>
+
+  ```
+  {
+      "message" : "{JSON FEILD} is empty"
+  }
+  //ValidationError
+  ```
+  </details>
+
+
+</details>
+<br>
+
+
+
+## 사용자 조회 by Id
+> **GET**  code.seholee.com:8082/**users/{id}**
+<details markdown="1">
+<summary>detail</summary>
+
+### Parameters
+#### Headers
+|name|type|description|required|
+|-|-|-|-|
+|Authorization|Bearer [TOKEN] 형식의 string|사용자 인증 정보가 들어있는 토큰|**Required**|
+
+#### Path
+|name|type|description|required|
+|-|-|-|-|
+|id|integer|조회할 사용자의 id|**Required**|
+
+### Response
+  <details markdown="1">
+  <summary>200 Ok : 성공적으로 사용자를 조회한 경우</summary>
+
+  ```
+  {
+      "data" : {
+              {
+                  userId: number,
+                  uid: string,
+                  name: string,
+                  serviceNumber: string,
+                  affiliatedUnit: string | null,
+                  militaryRank: string | null,
+                  image: string | null,
+                  enlistmentDate: Date | null
+              }
+      },
+      "message" : "findOne"
+  }
+  ```
+  </details>
+
+  <details markdown="1">
+  <summary>400 Bad Request: 필수 필드가 없는 경우</summary>
+
+  ```
+  {
+      "message" : "UserId is empty"
   }
   ValidationError
   ```
@@ -176,18 +286,11 @@ Operational description
   </details>
 
   <details markdown="1">
-  <summary>409 Conflict: 친구 id가 존재하지 않거나, 이미 친구 관계인 경우</summary>
+  <summary>409 Conflict: 사용자가 존재하지 않는 경우</summary>
 
-  - 친구 id가 존재하지 않는 경우
   ```
   {
-      "message" : "This follower id ${friendData.followerId} not exists"
-  }
-  ```
-  - 이미 친구관계인 경우
-  ```
-  {
-      "message" : "This friend follwer-${friendData.followerId} and followind-${friendData.followerId} already exists"
+      "message" : "User doesn't exist"
   }
   ```
   </details>
@@ -195,16 +298,10 @@ Operational description
 </details>
 <br>
 
-
-
-
-
-## 친구 조회
-> **GET**  code.seholee.com:8082/**friends**
+## 내 정보 조회 
+> **GET**  code.seholee.com:8082/**users/me**
 <details markdown="1">
 <summary>detail</summary>
-
-현 사용자의 친구를 조회하는 기능
 
 ### Parameters
 #### Headers
@@ -215,11 +312,9 @@ Operational description
 ### Response
   <details markdown="1">
   <summary>200 Ok : 성공적으로 친구를 조회한 경우</summary>
-
   ```
   {
       "data" : {
-          [
               {
                   userId: number,
                   uid: string,
@@ -229,11 +324,159 @@ Operational description
                   militaryRank: string | null,
                   image: string | null,
                   enlistmentDate: Date | null
-              },
-              ...
-          ]
+              }
       },
-      "message" : "findFriends by userid ${userId}"
+      "message" : "findOne"
+  }
+  ```
+  </details>
+
+  <details markdown="1">
+  <summary>400 Bad Request: 사용자 정보가 없는 경우</summary>
+
+  ```
+  {
+      "message" : "UserId is empty"
+  }
+  ValidationError
+  ```
+  </details>
+
+  <details markdown="1">
+  <summary>401 Unauthorized: 인증 토큰이 잘못된 경우</summary>
+
+  ```
+  {
+      "message" : "Wrong authentication token"
+  }
+  ```
+  </details>
+
+  <details markdown="1">
+  <summary>404 Not Found: 인증 토큰이 없는 경우</summary>
+
+  ```
+  {
+      "message" : "Authentication token missing"
+  }
+  ```
+  </details>
+
+  <details markdown="1">
+  <summary>409 Conflict: 사용자가 존재하지 않는 경우</summary>
+
+  ```
+  {
+      "message" : "User doesn't exist"
+  }
+  ```
+  </details>
+
+</details>
+<br>
+
+## 사용자 정보 수정 
+> **PUT**  code.seholee.com:8082/**users/updateUserInfo**
+<details markdown="1">
+<summary>detail</summary>
+
+### Parameters
+#### Headers
+|name|type|description|required|
+|-|-|-|-|
+|Authorization|Bearer [TOKEN] 형식의 string|사용자 인증 정보가 들어있는 토큰|**Required**|
+
+#### Body
+|name|type|description|required|
+|-|-|-|-|
+|userId|String|사용자 식별자|**Required**|
+|uid|String|아이디|**Not Required**|
+|password|String|패스워드|**Not Required**|
+|name|String|성명|**Not Required**|
+|serviceNumber|String|군번|**Not Required**|
+|enlistmentDate|String|입대일|**Not Required**|
+|affiliatedUnit|String|전역일|**Not Required**|
+|militaryRank|String|계급|**Not Required**|
+|image|String|프로필 이미지 URL|**Not Required**|
+
+### Response
+  <details markdown="1">
+  <summary>200 Ok : 성공적으로 업데이트한 경우</summary>
+  ```
+  {
+      "message" : "updated"
+  }
+  ```
+  </details>
+
+  <details markdown="1">
+  <summary>400 Bad Request: 사용자 정보가 없는 경우</summary>
+
+  ```
+  {
+      "message" : "UserId is empty"
+  }
+  ValidationError
+  ```
+  </details>
+
+  <details markdown="1">
+  <summary>401 Unauthorized: 인증 토큰이 잘못된 경우</summary>
+
+  ```
+  {
+      "message" : "Wrong authentication token"
+  }
+  ```
+  </details>
+
+  <details markdown="1">
+  <summary>404 Not Found: 인증 토큰이 없는 경우</summary>
+
+  ```
+  {
+      "message" : "Authentication token missing"
+  }
+  ```
+  </details>
+
+  <details markdown="1">
+  <summary>409 Conflict: 사용자가 존재하지 않는 경우</summary>
+
+  ```
+  {
+      "message" : "User doesn't exist"
+  }
+  ```
+  </details>
+
+</details>
+<br>
+
+## 사용자 비밀번호 수정 
+> **PUT**  code.seholee.com:8082/**users/updateUserPw**
+<details markdown="1">
+<summary>detail</summary>
+
+### Parameters
+#### Headers
+|name|type|description|required|
+|-|-|-|-|
+|Authorization|Bearer [TOKEN] 형식의 string|사용자 인증 정보가 들어있는 토큰|**Required**|
+
+#### Body
+|name|type|description|required|
+|-|-|-|-|
+|currentPassword|String|현재 비밀번호|**Required**|
+|password|String|수정된 비밀번호|**Required**|
+
+
+### Response
+  <details markdown="1">
+  <summary>200 Ok : 성공적으로 업데이트한 경우</summary>
+  ```
+  {
+      "message" : "updated"
   }
   ```
   </details>
@@ -283,15 +526,11 @@ Operational description
 <br>
 
 
-
-
-
-## 친구 삭제
-> **DELETE**  code.seholee.com:8082/**friends**
+## 사용자 삭제
+> **DELETE**  code.seholee.com:8082/**users/{id}**
 <details markdown="1">
 <summary>detail</summary>
 
-현 사용자의 친구를 삭제하는 기능
 
 ### Parameters
 #### Headers
@@ -299,10 +538,10 @@ Operational description
 |-|-|-|-|
 |Authorization|Bearer [TOKEN] 형식의 string|사용자 인증 정보가 들어있는 토큰|**Required**|
 
-#### Body
+#### Path
 |name|type|description|required|
 |-|-|-|-|
-|followingId|integer|친구 추가 할 사용자의 userId|**Required**|
+|id|integer|삭제할 사용자의 id|**Required**|
 
 ### Response
   <details markdown="1">
@@ -319,11 +558,137 @@ Operational description
   </details>
 
   <details markdown="1">
-  <summary>400 Bad Request: 요청에서 followingId가 없는 경우</summary>
+  <summary>400 Bad Request: 요청에서 id가 없는 경우</summary>
 
   ```
   {
-      "message" : "friendData is empty"
+      "message" : "userID is empty"
+  }
+  ValidationError
+  ```
+  </details>
+
+  <details markdown="1">
+  <summary>401 Unauthorized: 인증 토큰이 잘못된 경우</summary>
+
+  ```
+  {
+      "message" : "Wrong authentication token"
+  }
+  ```
+  
+  </details>
+
+  <details markdown="1">
+  <summary>404 Not Found: 인증 토큰이 없는 경우</summary>
+  
+  ```
+  {
+      "message" : "Authentication token missing"
+  }
+  ```
+  
+  </details>
+
+  <details markdown="1">
+  <summary>409 Conflict: 사용자가 존재하지 않는 경우</summary>
+ 
+  - 사용자 id가 존재하지 않는 경우
+  ```
+  {
+      "message" : "User doesn't existId"
+  }
+  ```
+  </details>
+</details>
+<br>
+
+## 퍼블릭 키 업데이트
+> **POST**  code.seholee.com:8082/**users**/**publicKey**
+<details markdown="1">
+<summary>detail</summary>
+
+### Parameters
+
+#### Body
+|name|type|description|required|
+|-|-|-|-|
+|publicKey|String|퍼블릭키|**Required**|
+
+
+### Response
+  <details markdown="1">
+  <summary>200 OK : 성공적으로 퍼블릭키 추가 된 경우</summary>
+
+  ```
+  {
+      "message" : "updated"
+  }
+  ```
+  </details>
+
+  <details markdown="1">
+  <summary>400 Bad Request: 필수 필드가 없는 경우</summary>
+
+  ```
+  {
+      "message" : "{JSON FEILD} is empty"
+  }
+  //ValidationError
+  ```
+  </details>
+  <details markdown="1">
+  <summary>409 Conflict: 사용자가 존재하지 않는 경우</summary>
+ 
+  - 사용자 id가 존재하지 않는 경우
+  ```
+  {
+      "message" : "User doesn't existId"
+  }
+  ```
+  </details>
+
+
+</details>
+<br>
+  
+
+## 퍼블릭키 조회
+> **GET**  code.seholee.com:8082/**publicKey**
+<details markdown="1">
+<summary>detail</summary>
+
+### Parameters
+#### Headers
+|name|type|description|required|
+|-|-|-|-|
+|Authorization|Bearer [TOKEN] 형식의 string|사용자 인증 정보가 들어있는 토큰|**Required**|
+
+#### Path
+|name|type|description|required|
+|-|-|-|-|
+|id|integer|조회할 사용자의 id|**Required**|
+
+### Response
+  <details markdown="1">
+  <summary>200 Ok : 성공적으로 퍼블릭키를 조회한 경우</summary>
+
+  ```
+  {
+      "data" : {
+              "key":<publicKey>
+      },
+      "message" : "updated"
+  }
+  ```
+  </details>
+
+  <details markdown="1">
+  <summary>400 Bad Request: 필수 필드가 없는 경우</summary>
+
+  ```
+  {
+      "message" : "UserId is empty"
   }
   ValidationError
   ```
@@ -341,20 +706,16 @@ Operational description
 
   <details markdown="1">
   <summary>404 Not Found: 인증 토큰이 없는 경우</summary>
+
   ```
   {
       "message" : "Authentication token missing"
   }
   ```
   </details>
-
   <details markdown="1">
   <summary>409 Conflict: 사용자가 존재하지 않는 경우</summary>
-  - 친구가 존재하지 않는 경우
-  ```
-  {
-      "message" : "Friends doesn't exist"
-  }
+ 
   - 사용자 id가 존재하지 않는 경우
   ```
   {
@@ -363,8 +724,10 @@ Operational description
   ```
   </details>
 
+
 </details>
 <br>
+
 
 
 # friends
