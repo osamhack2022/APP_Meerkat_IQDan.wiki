@@ -1,5 +1,8 @@
 ## Production용 빌드하는 법
---
+```
+# 먼저 .gitignore을 삭제 or env내용들을 string으로 채워주기.
+eas build --local --profile preview
+```
 
 ## Dev용 expo go 빌드하는 법
 ```
