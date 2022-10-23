@@ -8,3 +8,7 @@
 - [Server API](https://github.com/osamhack2022/APP_Meerkat_IQDan/wiki/API-Specification)
 - [Database ERD](https://github.com/osamhack2022/APP_Meerkat_IQDan/wiki/ERD)
 - [디자인 설계 (Figma)](https://www.figma.com/file/6TZdyhjzlWD3TgxJPuIjcI/%EB%AF%B8%EC%96%B4%EC%BA%A3?node-id=0%3A1)
+
+## 기술 상세
+- [WebSocket](https://github.com/osamhack2022/APP_Meerkat_IQDan/wiki/WebSocket-%EC%83%81%EC%84%B8)
+- [종단간 암호화](https://github.com/osamhack2022/APP_Meerkat_IQDan/wiki/%EC%A2%85%EB%8B%A8%EA%B0%84-%EC%95%94%ED%98%B8%ED%99%94-(End-to-end-Encryption)-%EC%83%81%EC%84%B8)
