@@ -1380,3 +1380,392 @@ parameter로 받은 message id의 allclear에 내용을 작성함.
 
 </details>
 <br>
+
+
+# chatRoom
+#### 소속 채팅방 정보 목록 조회
+> <img src="https://img.shields.io/static/v1?label=&message=GET&color=green" height=30> <br>
+> code.seholee.com:8082/**chatroom/my**
+<details markdown="1">
+<summary>detail</summary>
+
+#### Parameters
+###### Body
+|name|type|description|required|
+|-|-|-|-|
+|uid|string|로그인 할 사용자의 아이디|**Required**|
+|password|string|로그인 할 사용자의 비밀번호|**Required**|
+
+#### Response
+  <details markdown="1">
+  <summary>200 Ok : 성공적으로 로그인 된 경우</summary>
+
+  ```
+  {
+      "data" : {
+          "expiresIn": 3600,
+          "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MTEsIm5hbWUiOiLsnbTshLjtmLjrobHsnbQiLCJzZXJ2aWNlTnVtYmVyIjoiMjItNzYwMDEwMTEiLCJpYXQiOjE2NjQ5NTUxNDgsImV4cCI6MTY2NDk1ODc0OH0.Ay5K2VE7Fu2okskO-9UCBatZcrZjS3f1FFBFgQwpXGY"
+      },
+      "message" : "login"
+  }
+  ```
+  </details>
+  이외의 에러코드 작성 바람
+
+</details>
+<br>
+
+
+
+#### 소속 채팅방 정보 목록 및 읽지 않은 메시지 개수 조회
+> <img src="https://img.shields.io/static/v1?label=&message=GET&color=green" height=30> <br>
+> code.seholee.com:8082/**chatroom/myUnreads**
+<details markdown="1">
+<summary>detail</summary>
+
+#### Parameters
+###### Body
+|name|type|description|required|
+|-|-|-|-|
+|uid|string|로그인 할 사용자의 아이디|**Required**|
+|password|string|로그인 할 사용자의 비밀번호|**Required**|
+
+#### Response
+  <details markdown="1">
+  <summary>200 Ok : 성공적으로 로그인 된 경우</summary>
+
+  ```
+  {
+      "data" : {
+          "expiresIn": 3600,
+          "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MTEsIm5hbWUiOiLsnbTshLjtmLjrobHsnbQiLCJzZXJ2aWNlTnVtYmVyIjoiMjItNzYwMDEwMTEiLCJpYXQiOjE2NjQ5NTUxNDgsImV4cCI6MTY2NDk1ODc0OH0.Ay5K2VE7Fu2okskO-9UCBatZcrZjS3f1FFBFgQwpXGY"
+      },
+      "message" : "login"
+  }
+  ```
+  </details>
+  이외의 에러코드 작성 바람
+
+</details>
+<br>
+
+
+#### 채팅방 정보 조회 by id
+> <img src="https://img.shields.io/static/v1?label=&message=GET&color=green" height=30> <br>
+> code.seholee.com:8082/**chatroom/{id}**
+<details markdown="1">
+<summary>detail</summary>
+
+#### Parameters
+###### Body
+|name|type|description|required|
+|-|-|-|-|
+|uid|string|로그인 할 사용자의 아이디|**Required**|
+|password|string|로그인 할 사용자의 비밀번호|**Required**|
+
+#### Response
+  <details markdown="1">
+  <summary>200 Ok : 성공적으로 로그인 된 경우</summary>
+
+  ```
+  {
+      "data" : {
+          "expiresIn": 3600,
+          "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MTEsIm5hbWUiOiLsnbTshLjtmLjrobHsnbQiLCJzZXJ2aWNlTnVtYmVyIjoiMjItNzYwMDEwMTEiLCJpYXQiOjE2NjQ5NTUxNDgsImV4cCI6MTY2NDk1ODc0OH0.Ay5K2VE7Fu2okskO-9UCBatZcrZjS3f1FFBFgQwpXGY"
+      },
+      "message" : "login"
+  }
+  ```
+  </details>
+  이외의 에러코드 작성 바람
+
+</details>
+<br>
+
+#### 채팅방 사용자 조회 by id
+> <img src="https://img.shields.io/static/v1?label=&message=GET&color=green" height=30> <br>
+> code.seholee.com:8082/**chatroom/getAllUsersInfo/{id}**
+<details markdown="1">
+<summary>detail</summary>
+
+#### Parameters
+###### Body
+|name|type|description|required|
+|-|-|-|-|
+|uid|string|로그인 할 사용자의 아이디|**Required**|
+|password|string|로그인 할 사용자의 비밀번호|**Required**|
+
+#### Response
+  <details markdown="1">
+  <summary>200 Ok : 성공적으로 로그인 된 경우</summary>
+
+  ```
+  {
+      "data" : {
+          "expiresIn": 3600,
+          "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MTEsIm5hbWUiOiLsnbTshLjtmLjrobHsnbQiLCJzZXJ2aWNlTnVtYmVyIjoiMjItNzYwMDEwMTEiLCJpYXQiOjE2NjQ5NTUxNDgsImV4cCI6MTY2NDk1ODc0OH0.Ay5K2VE7Fu2okskO-9UCBatZcrZjS3f1FFBFgQwpXGY"
+      },
+      "message" : "login"
+  }
+  ```
+  </details>
+  이외의 에러코드 작성 바람
+
+</details>
+<br>
+
+#### 채팅방 사용자 추가
+> <img src="https://img.shields.io/static/v1?label=&message=POST&color=orange" height=30> <br>
+> code.seholee.com:8082/**chatroom/invite**
+<details markdown="1">
+<summary>detail</summary>
+
+#### Parameters
+###### Body
+|name|type|description|required|
+|-|-|-|-|
+|uid|string|로그인 할 사용자의 아이디|**Required**|
+|password|string|로그인 할 사용자의 비밀번호|**Required**|
+
+#### Response
+  <details markdown="1">
+  <summary>200 Ok : 성공적으로 로그인 된 경우</summary>
+
+  ```
+  {
+      "data" : {
+          "expiresIn": 3600,
+          "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MTEsIm5hbWUiOiLsnbTshLjtmLjrobHsnbQiLCJzZXJ2aWNlTnVtYmVyIjoiMjItNzYwMDEwMTEiLCJpYXQiOjE2NjQ5NTUxNDgsImV4cCI6MTY2NDk1ODc0OH0.Ay5K2VE7Fu2okskO-9UCBatZcrZjS3f1FFBFgQwpXGY"
+      },
+      "message" : "login"
+  }
+  ```
+  </details>
+  이외의 에러코드 작성 바람
+
+</details>
+<br>
+
+#### 모든 친구 호출
+> <img src="https://img.shields.io/static/v1?label=&message=GET&color=green" height=30> <br>
+> code.seholee.com:8082/**chatroom/getAllFriends**
+<details markdown="1">
+<summary>detail</summary>
+
+#### Parameters
+###### Body
+|name|type|description|required|
+|-|-|-|-|
+|uid|string|로그인 할 사용자의 아이디|**Required**|
+|password|string|로그인 할 사용자의 비밀번호|**Required**|
+
+#### Response
+  <details markdown="1">
+  <summary>200 Ok : 성공적으로 로그인 된 경우</summary>
+
+  ```
+  {
+      "data" : {
+          "expiresIn": 3600,
+          "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MTEsIm5hbWUiOiLsnbTshLjtmLjrobHsnbQiLCJzZXJ2aWNlTnVtYmVyIjoiMjItNzYwMDEwMTEiLCJpYXQiOjE2NjQ5NTUxNDgsImV4cCI6MTY2NDk1ODc0OH0.Ay5K2VE7Fu2okskO-9UCBatZcrZjS3f1FFBFgQwpXGY"
+      },
+      "message" : "login"
+  }
+  ```
+  </details>
+  이외의 에러코드 작성 바람
+
+</details>
+<br>
+
+#### 채팅방 생성
+> <img src="https://img.shields.io/static/v1?label=&message=POST&color=orange" height=30> <br>
+> code.seholee.com:8082/**chatroom/create**
+<details markdown="1">
+<summary>detail</summary>
+
+#### Parameters
+###### Body
+|name|type|description|required|
+|-|-|-|-|
+|uid|string|로그인 할 사용자의 아이디|**Required**|
+|password|string|로그인 할 사용자의 비밀번호|**Required**|
+
+#### Response
+  <details markdown="1">
+  <summary>200 Ok : 성공적으로 로그인 된 경우</summary>
+
+  ```
+  {
+      "data" : {
+          "expiresIn": 3600,
+          "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MTEsIm5hbWUiOiLsnbTshLjtmLjrobHsnbQiLCJzZXJ2aWNlTnVtYmVyIjoiMjItNzYwMDEwMTEiLCJpYXQiOjE2NjQ5NTUxNDgsImV4cCI6MTY2NDk1ODc0OH0.Ay5K2VE7Fu2okskO-9UCBatZcrZjS3f1FFBFgQwpXGY"
+      },
+      "message" : "login"
+  }
+  ```
+  </details>
+  이외의 에러코드 작성 바람
+
+</details>
+<br>
+
+#### 채팅방 정보 수정
+> <img src="https://img.shields.io/static/v1?label=&message=PUT&color=blue" height=30> <br>
+> code.seholee.com:8082/**chatroom/modify**
+<details markdown="1">
+<summary>detail</summary>
+
+#### Parameters
+###### Body
+|name|type|description|required|
+|-|-|-|-|
+|uid|string|로그인 할 사용자의 아이디|**Required**|
+|password|string|로그인 할 사용자의 비밀번호|**Required**|
+
+#### Response
+  <details markdown="1">
+  <summary>200 Ok : 성공적으로 로그인 된 경우</summary>
+
+  ```
+  {
+      "data" : {
+          "expiresIn": 3600,
+          "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MTEsIm5hbWUiOiLsnbTshLjtmLjrobHsnbQiLCJzZXJ2aWNlTnVtYmVyIjoiMjItNzYwMDEwMTEiLCJpYXQiOjE2NjQ5NTUxNDgsImV4cCI6MTY2NDk1ODc0OH0.Ay5K2VE7Fu2okskO-9UCBatZcrZjS3f1FFBFgQwpXGY"
+      },
+      "message" : "login"
+  }
+  ```
+  </details>
+  이외의 에러코드 작성 바람
+
+</details>
+<br>
+
+#### 암호화 된 채팅방 키 저장
+> <img src="https://img.shields.io/static/v1?label=&message=GET&color=green" height=30> <br>
+> code.seholee.com:8082/**chatroom/chatroomKey**
+<details markdown="1">
+<summary>detail</summary>
+
+#### Parameters
+###### Body
+|name|type|description|required|
+|-|-|-|-|
+|uid|string|로그인 할 사용자의 아이디|**Required**|
+|password|string|로그인 할 사용자의 비밀번호|**Required**|
+
+#### Response
+  <details markdown="1">
+  <summary>200 Ok : 성공적으로 로그인 된 경우</summary>
+
+  ```
+  {
+      "data" : {
+          "expiresIn": 3600,
+          "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MTEsIm5hbWUiOiLsnbTshLjtmLjrobHsnbQiLCJzZXJ2aWNlTnVtYmVyIjoiMjItNzYwMDEwMTEiLCJpYXQiOjE2NjQ5NTUxNDgsImV4cCI6MTY2NDk1ODc0OH0.Ay5K2VE7Fu2okskO-9UCBatZcrZjS3f1FFBFgQwpXGY"
+      },
+      "message" : "login"
+  }
+  ```
+  </details>
+  이외의 에러코드 작성 바람
+
+</details>
+<br>
+
+#### 채팅방 키 조회
+> <img src="https://img.shields.io/static/v1?label=&message=GET&color=green" height=30> <br>
+> code.seholee.com:8082/**chatroom/getChatroomKey/{id}**
+<details markdown="1">
+<summary>detail</summary>
+
+#### Parameters
+###### Body
+|name|type|description|required|
+|-|-|-|-|
+|uid|string|로그인 할 사용자의 아이디|**Required**|
+|password|string|로그인 할 사용자의 비밀번호|**Required**|
+
+#### Response
+  <details markdown="1">
+  <summary>200 Ok : 성공적으로 로그인 된 경우</summary>
+
+  ```
+  {
+      "data" : {
+          "expiresIn": 3600,
+          "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MTEsIm5hbWUiOiLsnbTshLjtmLjrobHsnbQiLCJzZXJ2aWNlTnVtYmVyIjoiMjItNzYwMDEwMTEiLCJpYXQiOjE2NjQ5NTUxNDgsImV4cCI6MTY2NDk1ODc0OH0.Ay5K2VE7Fu2okskO-9UCBatZcrZjS3f1FFBFgQwpXGY"
+      },
+      "message" : "login"
+  }
+  ```
+  </details>
+  이외의 에러코드 작성 바람
+
+</details>
+<br>
+
+#### 최상급자 ID 조회
+> <img src="https://img.shields.io/static/v1?label=&message=GET&color=green" height=30> <br>
+> code.seholee.com:8082/**chatroom/{id}**
+<details markdown="1">
+<summary>detail</summary>
+
+#### Parameters
+###### Body
+|name|type|description|required|
+|-|-|-|-|
+|uid|string|로그인 할 사용자의 아이디|**Required**|
+|password|string|로그인 할 사용자의 비밀번호|**Required**|
+
+#### Response
+  <details markdown="1">
+  <summary>200 Ok : 성공적으로 로그인 된 경우</summary>
+
+  ```
+  {
+      "data" : {
+          "expiresIn": 3600,
+          "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MTEsIm5hbWUiOiLsnbTshLjtmLjrobHsnbQiLCJzZXJ2aWNlTnVtYmVyIjoiMjItNzYwMDEwMTEiLCJpYXQiOjE2NjQ5NTUxNDgsImV4cCI6MTY2NDk1ODc0OH0.Ay5K2VE7Fu2okskO-9UCBatZcrZjS3f1FFBFgQwpXGY"
+      },
+      "message" : "login"
+  }
+  ```
+  </details>
+  이외의 에러코드 작성 바람
+
+</details>
+<br>
+
+#### 채팅방 삭제
+> <img src="https://img.shields.io/static/v1?label=&message=DELETE&color=red" height=30> <br>
+> code.seholee.com:8082/**chatroom/{id}**
+<details markdown="1">
+<summary>detail</summary>
+
+#### Parameters
+###### Body
+|name|type|description|required|
+|-|-|-|-|
+|uid|string|로그인 할 사용자의 아이디|**Required**|
+|password|string|로그인 할 사용자의 비밀번호|**Required**|
+
+#### Response
+  <details markdown="1">
+  <summary>200 Ok : 성공적으로 로그인 된 경우</summary>
+
+  ```
+  {
+      "data" : {
+          "expiresIn": 3600,
+          "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MTEsIm5hbWUiOiLsnbTshLjtmLjrobHsnbQiLCJzZXJ2aWNlTnVtYmVyIjoiMjItNzYwMDEwMTEiLCJpYXQiOjE2NjQ5NTUxNDgsImV4cCI6MTY2NDk1ODc0OH0.Ay5K2VE7Fu2okskO-9UCBatZcrZjS3f1FFBFgQwpXGY"
+      },
+      "message" : "login"
+  }
+  ```
+  </details>
+  이외의 에러코드 작성 바람
+
+</details>
+<br>
