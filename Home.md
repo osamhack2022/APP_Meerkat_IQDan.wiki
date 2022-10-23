@@ -7,4 +7,4 @@
 - [기술 스택](https://github.com/osamhack2022/APP_Meerkat_IQDan/wiki/%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D)
 - [Server API](https://github.com/osamhack2022/APP_Meerkat_IQDan/wiki/API-Specification)
 - [Database ERD](https://github.com/osamhack2022/APP_Meerkat_IQDan/wiki/ERD)
-- [디자인 설계(Figma)](https://www.figma.com/file/6TZdyhjzlWD3TgxJPuIjcI/%EB%AF%B8%EC%96%B4%EC%BA%A3?node-id=0%3A1)
+- [디자인 설계 (Figma)](https://www.figma.com/file/6TZdyhjzlWD3TgxJPuIjcI/%EB%AF%B8%EC%96%B4%EC%BA%A3?node-id=0%3A1)
