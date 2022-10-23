@@ -5,7 +5,8 @@
 <img src="https://img.shields.io/static/v1?label=&message=DELETE&color=red">
 
 # template
-> <img src="https://img.shields.io/static/v1?label=&message=GET&color=green" height=20> code.seholee.com:8082/**example**
+> <img src="https://img.shields.io/static/v1?label=&message=GET&color=green" height=20> <br>
+> code.seholee.com:8082/**example**
 <details markdown="1">
 <summary>Operational Summary</summary>
 
@@ -62,7 +63,7 @@ Operational description
 
 # auth
 #### 로그인
-> <img src="https://img.shields.io/static/v1?label=&message=POST&color=orange" height=30> <br>
+> <img src="https://img.shields.io/static/v1?label=&message=POST&color=orange" height=20> <br>
 > code.seholee.com:8082/**auth/login**
 <details markdown="1">
 <summary>detail</summary>
@@ -95,7 +96,7 @@ Operational description
 
 
 ### 로그아웃
-> <img src="https://img.shields.io/static/v1?label=&message=GET&color=green" height=30> <br>
+> <img src="https://img.shields.io/static/v1?label=&message=GET&color=green" height=20> <br>
 > code.seholee.com:8082/**auth/logout**
 <details markdown="1">
 <summary>detail</summary>
@@ -120,7 +121,7 @@ Operational description
 
 # messages
 ### 읽지 않은 메시지 조회
-> <img src="https://img.shields.io/static/v1?label=&message=GET&color=green" height=30> <br>
+> <img src="https://img.shields.io/static/v1?label=&message=GET&color=green" height=20> <br>
 > code.seholee.com:8082/**message/{id}**
 <details markdown="1">
 <summary>detail</summary>
@@ -157,7 +158,7 @@ Operational description
 <br>
 
 ### 최근 읽은 메시지 갱신
-> <img src="https://img.shields.io/static/v1?label=&message=POST&color=orange" height=30> <br>
+> <img src="https://img.shields.io/static/v1?label=&message=POST&color=orange" height=20> <br>
 > code.seholee.com:8082/**message/setRecentRead**
 <details markdown="1">
 <summary>detail</summary>
@@ -186,7 +187,7 @@ Operational description
 <br>
 
 ### 읽지 않은 사용자 조회
-> <img src="https://img.shields.io/static/v1?label=&message=GET&color=green" height=30> <br>
+> <img src="https://img.shields.io/static/v1?label=&message=GET&color=green" height=20> <br>
 > code.seholee.com:8082/**message/unread**
 <details markdown="1">
 <summary>detail</summary>
@@ -217,7 +218,7 @@ Operational description
 
 
 ### 읽은 사용자 조회
-> <img src="https://img.shields.io/static/v1?label=&message=GET&color=green" height=30> <br>
+> <img src="https://img.shields.io/static/v1?label=&message=GET&color=green" height=20> <br>
 > code.seholee.com:8082/**read**
 <details markdown="1">
 <summary>detail</summary>
@@ -250,7 +251,7 @@ Operational description
 
 # users
 ### 사용자 생성
-> <img src="https://img.shields.io/static/v1?label=&message=POST&color=orange" height=30> <br>
+> <img src="https://img.shields.io/static/v1?label=&message=POST&color=orange" height=20> <br>
 > code.seholee.com:8082/**users**
 <details markdown="1">
 <summary>detail</summary>
@@ -309,7 +310,7 @@ Operational description
 <br>
 
 ### 사용자 검색
-> <img src="https://img.shields.io/static/v1?label=&message=POST&color=orange" height=30> <br>
+> <img src="https://img.shields.io/static/v1?label=&message=POST&color=orange" height=20> <br>
 > code.seholee.com:8082/**users**/**friends**
 <details markdown="1">
 <summary>detail</summary>
@@ -352,7 +353,7 @@ Operational description
 
 
 ### 사용자 조회 by Id
-> <img src="https://img.shields.io/static/v1?label=&message=GET&color=green" height=30> <br>
+> <img src="https://img.shields.io/static/v1?label=&message=GET&color=green" height=20> <br>
 > code.seholee.com:8082/**users/{id}**
 <details markdown="1">
 <summary>detail</summary>
@@ -436,7 +437,7 @@ Operational description
 <br>
 
 ### 내 정보 조회 
-> <img src="https://img.shields.io/static/v1?label=&message=GET&color=green" height=30> <br>
+> <img src="https://img.shields.io/static/v1?label=&message=GET&color=green" height=20> <br>
 > code.seholee.com:8082/**users/me**
 <details markdown="1">
 <summary>detail</summary>
@@ -514,7 +515,7 @@ Operational description
 <br>
 
 ### 사용자 정보 수정 
-> <img src="https://img.shields.io/static/v1?label=&message=PUT&color=blue" height=30> <br>
+> <img src="https://img.shields.io/static/v1?label=&message=PUT&color=blue" height=20> <br>
 > code.seholee.com:8082/**users/updateUserInfo**
 <details markdown="1">
 <summary>detail</summary>
@@ -593,7 +594,7 @@ Operational description
 <br>
 
 ### 사용자 비밀번호 수정 
-> <img src="https://img.shields.io/static/v1?label=&message=PUT&color=blue" height=30> <br>
+> <img src="https://img.shields.io/static/v1?label=&message=PUT&color=blue" height=20> <br>
 >  code.seholee.com:8082/**users/updateUserPw**
 <details markdown="1">
 <summary>detail</summary>
@@ -667,7 +668,7 @@ Operational description
 
 
 ### 사용자 삭제
-> <img src="https://img.shields.io/static/v1?label=&message=DELETE&color=red" height=30> <br>
+> <img src="https://img.shields.io/static/v1?label=&message=DELETE&color=red" height=20> <br>
 > code.seholee.com:8082/**users/{id}**
 <details markdown="1">
 <summary>detail</summary>
@@ -745,7 +746,7 @@ Operational description
 <br>
 
 ### 퍼블릭 키 업데이트
-> <img src="https://img.shields.io/static/v1?label=&message=POST&color=orange" height=30> <br>
+> <img src="https://img.shields.io/static/v1?label=&message=POST&color=orange" height=20> <br>
 >  code.seholee.com:8082/**users**/**publicKey**
 <details markdown="1">
 <summary>detail</summary>
@@ -796,7 +797,7 @@ Operational description
   
 
 ### 퍼블릭키 조회
-> <img src="https://img.shields.io/static/v1?label=&message=GET&color=green" height=30> <br>
+> <img src="https://img.shields.io/static/v1?label=&message=GET&color=green" height=20> <br>
 >  code.seholee.com:8082/**publicKey**
 <details markdown="1">
 <summary>detail</summary>
@@ -875,7 +876,7 @@ Operational description
 
 # friends
 ### 친구 추가
-> <img src="https://img.shields.io/static/v1?label=&message=POST&color=orange" height=30> <br>
+> <img src="https://img.shields.io/static/v1?label=&message=POST&color=orange" height=20> <br>
 > code.seholee.com:8082/**friends**
 <details markdown="1">
 <summary>detail</summary>
@@ -964,7 +965,7 @@ Operational description
 
 
 ### 친구 조회
-> <img src="https://img.shields.io/static/v1?label=&message=GET&color=green" height=30> <br>
+> <img src="https://img.shields.io/static/v1?label=&message=GET&color=green" height=20> <br>
 > code.seholee.com:8082/**friends**
 <details markdown="1">
 <summary>detail</summary>
@@ -1052,7 +1053,7 @@ Operational description
 
 
 ### 친구 삭제
-> <img src="https://img.shields.io/static/v1?label=&message=DELETE&color=red" height=30> <br>
+> <img src="https://img.shields.io/static/v1?label=&message=DELETE&color=red" height=20> <br>
 >  code.seholee.com:8082/**friends**
 <details markdown="1">
 <summary>detail</summary>
@@ -1141,7 +1142,7 @@ token 문제로 연결되지 않는 경우, connect_error에 invalid라면 Wrong
 
 # allclear (이상무)
 ### allclear 생성
-> <img src="https://img.shields.io/static/v1?label=&message=POST&color=orange" height=30> <br>
+> <img src="https://img.shields.io/static/v1?label=&message=POST&color=orange" height=20> <br>
 >  code.seholee.com:8082/**allclear/create**
 <details markdown="1">
 <summary>detail</summary>
@@ -1188,7 +1189,7 @@ parameter로 받은 메시지를 [이상무 보고allclear]로 만들어줌.
 
 
 ### allclear 응답 전체 조회
-> <img src="https://img.shields.io/static/v1?label=&message=GET&color=green" height=30> <br>
+> <img src="https://img.shields.io/static/v1?label=&message=GET&color=green" height=20> <br>
 >  code.seholee.com:8082/**allclear/response/all/{messageId}**
 <details markdown="1">
 <summary>detail</summary>
@@ -1281,7 +1282,7 @@ path parameter로 받은 메시지 id에 해당하는 allclear 응답 전체를 
 
 
 ### 작성한 allclear 응답 조회
-> <img src="https://img.shields.io/static/v1?label=&message=GET&color=green" height=30> <br>
+> <img src="https://img.shields.io/static/v1?label=&message=GET&color=green" height=20> <br>
 >  code.seholee.com:8082/**allclear/response/{messageId}**
 <details markdown="1">
 <summary>detail</summary>
@@ -1335,7 +1336,7 @@ user가 path parameter로 받은 메시지 id에 해당하는 allclear에 작성
 
 
 ### allclear 응답 작성
-> <img src="https://img.shields.io/static/v1?label=&message=POST&color=orange" height=30> <br>
+> <img src="https://img.shields.io/static/v1?label=&message=POST&color=orange" height=20> <br>
 > code.seholee.com:8082/**allclear/response/create**
 <details markdown="1">
 <summary>detail</summary>
@@ -1383,7 +1384,7 @@ parameter로 받은 message id의 allclear에 내용을 작성함.
 
 # chatRoom
 #### 소속 채팅방 정보 목록 조회
-> <img src="https://img.shields.io/static/v1?label=&message=GET&color=green" height=30> <br>
+> <img src="https://img.shields.io/static/v1?label=&message=GET&color=green" height=20> <br>
 > code.seholee.com:8082/**chatroom/my**
 <details markdown="1">
 <summary>detail</summary>
@@ -1417,7 +1418,7 @@ parameter로 받은 message id의 allclear에 내용을 작성함.
 
 
 #### 소속 채팅방 정보 목록 및 읽지 않은 메시지 개수 조회
-> <img src="https://img.shields.io/static/v1?label=&message=GET&color=green" height=30> <br>
+> <img src="https://img.shields.io/static/v1?label=&message=GET&color=green" height=20> <br>
 > code.seholee.com:8082/**chatroom/myUnreads**
 <details markdown="1">
 <summary>detail</summary>
@@ -1450,7 +1451,7 @@ parameter로 받은 message id의 allclear에 내용을 작성함.
 
 
 #### 채팅방 정보 조회 by id
-> <img src="https://img.shields.io/static/v1?label=&message=GET&color=green" height=30> <br>
+> <img src="https://img.shields.io/static/v1?label=&message=GET&color=green" height=20> <br>
 > code.seholee.com:8082/**chatroom/{id}**
 <details markdown="1">
 <summary>detail</summary>
@@ -1482,7 +1483,7 @@ parameter로 받은 message id의 allclear에 내용을 작성함.
 <br>
 
 #### 채팅방 사용자 조회 by id
-> <img src="https://img.shields.io/static/v1?label=&message=GET&color=green" height=30> <br>
+> <img src="https://img.shields.io/static/v1?label=&message=GET&color=green" height=20> <br>
 > code.seholee.com:8082/**chatroom/getAllUsersInfo/{id}**
 <details markdown="1">
 <summary>detail</summary>
@@ -1514,7 +1515,7 @@ parameter로 받은 message id의 allclear에 내용을 작성함.
 <br>
 
 #### 채팅방 사용자 추가
-> <img src="https://img.shields.io/static/v1?label=&message=POST&color=orange" height=30> <br>
+> <img src="https://img.shields.io/static/v1?label=&message=POST&color=orange" height=20> <br>
 > code.seholee.com:8082/**chatroom/invite**
 <details markdown="1">
 <summary>detail</summary>
@@ -1546,7 +1547,7 @@ parameter로 받은 message id의 allclear에 내용을 작성함.
 <br>
 
 #### 모든 친구 호출
-> <img src="https://img.shields.io/static/v1?label=&message=GET&color=green" height=30> <br>
+> <img src="https://img.shields.io/static/v1?label=&message=GET&color=green" height=20> <br>
 > code.seholee.com:8082/**chatroom/getAllFriends**
 <details markdown="1">
 <summary>detail</summary>
@@ -1578,7 +1579,7 @@ parameter로 받은 message id의 allclear에 내용을 작성함.
 <br>
 
 #### 채팅방 생성
-> <img src="https://img.shields.io/static/v1?label=&message=POST&color=orange" height=30> <br>
+> <img src="https://img.shields.io/static/v1?label=&message=POST&color=orange" height=20> <br>
 > code.seholee.com:8082/**chatroom/create**
 <details markdown="1">
 <summary>detail</summary>
@@ -1610,7 +1611,7 @@ parameter로 받은 message id의 allclear에 내용을 작성함.
 <br>
 
 #### 채팅방 정보 수정
-> <img src="https://img.shields.io/static/v1?label=&message=PUT&color=blue" height=30> <br>
+> <img src="https://img.shields.io/static/v1?label=&message=PUT&color=blue" height=20> <br>
 > code.seholee.com:8082/**chatroom/modify**
 <details markdown="1">
 <summary>detail</summary>
@@ -1642,7 +1643,7 @@ parameter로 받은 message id의 allclear에 내용을 작성함.
 <br>
 
 #### 암호화 된 채팅방 키 저장
-> <img src="https://img.shields.io/static/v1?label=&message=GET&color=green" height=30> <br>
+> <img src="https://img.shields.io/static/v1?label=&message=GET&color=green" height=20> <br>
 > code.seholee.com:8082/**chatroom/chatroomKey**
 <details markdown="1">
 <summary>detail</summary>
@@ -1674,7 +1675,7 @@ parameter로 받은 message id의 allclear에 내용을 작성함.
 <br>
 
 #### 채팅방 키 조회
-> <img src="https://img.shields.io/static/v1?label=&message=GET&color=green" height=30> <br>
+> <img src="https://img.shields.io/static/v1?label=&message=GET&color=green" height=20> <br>
 > code.seholee.com:8082/**chatroom/getChatroomKey/{id}**
 <details markdown="1">
 <summary>detail</summary>
@@ -1706,7 +1707,7 @@ parameter로 받은 message id의 allclear에 내용을 작성함.
 <br>
 
 #### 최상급자 ID 조회
-> <img src="https://img.shields.io/static/v1?label=&message=GET&color=green" height=30> <br>
+> <img src="https://img.shields.io/static/v1?label=&message=GET&color=green" height=20> <br>
 > code.seholee.com:8082/**chatroom/{id}**
 <details markdown="1">
 <summary>detail</summary>
@@ -1738,7 +1739,7 @@ parameter로 받은 message id의 allclear에 내용을 작성함.
 <br>
 
 #### 채팅방 삭제
-> <img src="https://img.shields.io/static/v1?label=&message=DELETE&color=red" height=30> <br>
+> <img src="https://img.shields.io/static/v1?label=&message=DELETE&color=red" height=20> <br>
 > code.seholee.com:8082/**chatroom/{id}**
 <details markdown="1">
 <summary>detail</summary>
