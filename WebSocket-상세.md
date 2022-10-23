@@ -20,8 +20,8 @@ io.on("connection", (socket) => {
   socket.emit("ping");
 
   // 클라이언트로 부터 pong 이벤트를 받으면
-  socket.on("hello from client", (msg) => {
-    console.log(msg) // "hello" 출력
+  socket.on("pong", (msg) => {
+    console.log(msg) // 아래의 클라이언트가 보낸 "hello" 출력
   });
 });
 
