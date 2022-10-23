@@ -33,9 +33,9 @@ import { io } from "socket.io-client";
 
 const socket = io("ws://localhost:3000"); // local server에 3000번 포트로 접속
 
-// 서버로 부터 ping 이벤트를 받으면 pong이벤트를 발생
+// 서버로 부터 ping 이벤트를 받으면 pong 이벤트를 발생
 socket.on("ping", () => {
-  // pong이벤트에 data로 문자열 "hello"로 하여 메시지를 보냄
+  // pong 이벤트에 data로 문자열 "hello" 를 보냄
   socket.emit("pong", "hello"); 
 });
 ```
