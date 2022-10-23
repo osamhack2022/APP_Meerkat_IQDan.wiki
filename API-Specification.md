@@ -5,8 +5,7 @@
 <img src="https://img.shields.io/static/v1?label=&message=DELETE&color=red">
 
 # template
-> <img src="https://img.shields.io/static/v1?label=&message=GET&color=green" height=20> <br>
-> code.seholee.com:8082/**example**
+> <img src="https://img.shields.io/static/v1?label=&message=GET&color=green" height=20> code.seholee.com:8082/**example**
 <details markdown="1">
 <summary>Operational Summary</summary>
 
