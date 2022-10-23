@@ -1,6 +1,8 @@
 ## Production용 빌드하는 법
+1. main에서 new branch
+2. .gitignore의 env.json 주석처리해서 build에 포함되도록 변경.
+3. commit해야 현재 사항이 build에 적용됨. build는 가장 최근 commit기준으로 만들어짐.
 ```
-# 먼저 .gitignore을 삭제 or env내용들을 string으로 채워주기.
 eas build --local --profile preview
 ```
 
