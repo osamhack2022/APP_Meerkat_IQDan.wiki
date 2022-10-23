@@ -3,7 +3,8 @@
 2. .gitignore의 env.json 주석처리해서 build에 포함되도록 변경.
 3. commit해야 현재 사항이 build에 적용됨. build는 가장 최근 commit기준으로 만들어짐.
 ```
-eas build --local --profile preview
+eas build --local --profile preview # 로컬에서 빌드 (비추천)
+eas build --profile preview # expo에서 클라우드 빌드
 ```
 
 ## Dev용 expo go 빌드하는 법
