@@ -1,4 +1,4 @@
-<span style="color: red">red</span>
+
 # template
 > **GET**  code.seholee.com:8082/**example**
 <details markdown="1">
