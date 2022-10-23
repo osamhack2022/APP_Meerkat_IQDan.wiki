@@ -1,3 +1,4 @@
+
 # template
 > **GET**  code.seholee.com:8082/**example**
 <details markdown="1">
@@ -89,7 +90,7 @@ Operational description
 <br>
 
 
-## 로그아웃
+### 로그아웃
 > **GET**  code.seholee.com:8082/**auth/logout**
 <details markdown="1">
 <summary>detail</summary>
@@ -115,7 +116,7 @@ Operational description
 <br>
 
 # messages
-## 읽지 않은 메시지 조회
+### 읽지 않은 메시지 조회
 > **GET**  code.seholee.com:8082/**message/{id}**
 <details markdown="1">
 <summary>detail</summary>
@@ -152,7 +153,8 @@ Operational description
 
 </details>
 <br>
-## 최근 읽은 메시지 갱신
+
+### 최근 읽은 메시지 갱신
 > **POST**  code.seholee.com:8082/**message/setRecentRead**
 <details markdown="1">
 <summary>detail</summary>
@@ -179,12 +181,12 @@ Operational description
 
 </details>
 <br>
-## 읽지 않은 사용자 조회
+
+### 읽지 않은 사용자 조회
 > **GET**  code.seholee.com:8082/**message/unread**
 <details markdown="1">
 <summary>detail</summary>
 
-로그인 기능
 
 ### Parameters
 #### Body
@@ -210,7 +212,7 @@ Operational description
 <br>
 
 
-## 읽은 사용자 조회
+### 읽은 사용자 조회
 > **GET**  code.seholee.com:8082/**read**
 <details markdown="1">
 <summary>detail</summary>
@@ -242,7 +244,7 @@ Operational description
 
 
 # users
-## 사용자 생성
+### 사용자 생성
 > **POST**  code.seholee.com:8082/**users**
 <details markdown="1">
 <summary>detail</summary>
@@ -300,7 +302,7 @@ Operational description
 </details>
 <br>
 
-## 사용자 검색
+### 사용자 검색
 > **POST**  code.seholee.com:8082/**users**/**friends**
 <details markdown="1">
 <summary>detail</summary>
@@ -342,7 +344,7 @@ Operational description
 
 
 
-## 사용자 조회 by Id
+### 사용자 조회 by Id
 > **GET**  code.seholee.com:8082/**users/{id}**
 <details markdown="1">
 <summary>detail</summary>
@@ -425,7 +427,7 @@ Operational description
 </details>
 <br>
 
-## 내 정보 조회 
+### 내 정보 조회 
 > **GET**  code.seholee.com:8082/**users/me**
 <details markdown="1">
 <summary>detail</summary>
@@ -502,7 +504,7 @@ Operational description
 </details>
 <br>
 
-## 사용자 정보 수정 
+### 사용자 정보 수정 
 > **PUT**  code.seholee.com:8082/**users/updateUserInfo**
 <details markdown="1">
 <summary>detail</summary>
@@ -580,7 +582,7 @@ Operational description
 </details>
 <br>
 
-## 사용자 비밀번호 수정 
+### 사용자 비밀번호 수정 
 > **PUT**  code.seholee.com:8082/**users/updateUserPw**
 <details markdown="1">
 <summary>detail</summary>
@@ -653,7 +655,7 @@ Operational description
 <br>
 
 
-## 사용자 삭제
+### 사용자 삭제
 > **DELETE**  code.seholee.com:8082/**users/{id}**
 <details markdown="1">
 <summary>detail</summary>
@@ -730,7 +732,7 @@ Operational description
 </details>
 <br>
 
-## 퍼블릭 키 업데이트
+### 퍼블릭 키 업데이트
 > **POST**  code.seholee.com:8082/**users**/**publicKey**
 <details markdown="1">
 <summary>detail</summary>
@@ -780,7 +782,7 @@ Operational description
 <br>
   
 
-## 퍼블릭키 조회
+### 퍼블릭키 조회
 > **GET**  code.seholee.com:8082/**publicKey**
 <details markdown="1">
 <summary>detail</summary>
@@ -858,7 +860,7 @@ Operational description
 
 
 # friends
-## 친구 추가
+### 친구 추가
 > **POST**  code.seholee.com:8082/**friends**
 <details markdown="1">
 <summary>detail</summary>
@@ -946,7 +948,7 @@ Operational description
 
 
 
-## 친구 조회
+### 친구 조회
 > **GET**  code.seholee.com:8082/**friends**
 <details markdown="1">
 <summary>detail</summary>
@@ -1033,7 +1035,7 @@ Operational description
 
 
 
-## 친구 삭제
+### 친구 삭제
 > **DELETE**  code.seholee.com:8082/**friends**
 <details markdown="1">
 <summary>detail</summary>
@@ -1121,7 +1123,7 @@ token 문제로 연결되지 않는 경우, connect_error에 invalid라면 Wrong
 
 
 # allclear (이상무)
-## allclear 생성
+### allclear 생성
 > **POST**  code.seholee.com:8082/**allclear/create**
 <details markdown="1">
 <summary>detail</summary>
@@ -1167,7 +1169,7 @@ parameter로 받은 메시지를 [이상무 보고allclear]로 만들어줌.
 
 
 
-## allclear 응답 전체 조회
+### allclear 응답 전체 조회
 > **GET**  code.seholee.com:8082/**allclear/response/all/{messageId}**
 <details markdown="1">
 <summary>detail</summary>
@@ -1259,7 +1261,7 @@ path parameter로 받은 메시지 id에 해당하는 allclear 응답 전체를 
 
 
 
-## 작성한 allclear 응답 조회
+### 작성한 allclear 응답 조회
 > **GET**  code.seholee.com:8082/**allclear/response/{messageId}**
 <details markdown="1">
 <summary>detail</summary>
@@ -1312,7 +1314,7 @@ user가 path parameter로 받은 메시지 id에 해당하는 allclear에 작성
 
 
 
-## allclear 응답 작성
+### allclear 응답 작성
 > **POST**  code.seholee.com:8082/**allclear/response/create**
 <details markdown="1">
 <summary>detail</summary>
