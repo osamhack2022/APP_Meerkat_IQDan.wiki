@@ -4,5 +4,6 @@
 
 ## 개발 문서
 - [개발 규칙](https://github.com/osamhack2022/APP_Meerkat_IQDan/wiki/%EA%B0%9C%EB%B0%9C-%EA%B7%9C%EC%B9%99)
+- [기술 스택](https://github.com/osamhack2022/APP_Meerkat_IQDan/wiki/%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D)
 - [Server API](https://github.com/osamhack2022/APP_Meerkat_IQDan/wiki/API-Specification)
 - [ERD](https://github.com/osamhack2022/APP_Meerkat_IQDan/wiki/ERD)
