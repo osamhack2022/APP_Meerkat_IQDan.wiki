@@ -4,8 +4,20 @@
 
 ```mermaid
 erDiagram  
+    User ||--o{ UsersOnChatrooms : "joins"
+    UsersOnChatrooms }o--|| Chatroom : "has"
     
-    
+    Chatroom ||--o| ChatroomCommanders : "has"
+    Chatroom ||--|| ChatroomKey : "has"
+    Chatroom ||--o{ Message : "has"
+
+    AllClear ||--o{ AllClearResponse : "has"
+    AllClear |o--|| Message : "has"
+    AllClearResponse }o--|| User : "replies"
+
+    User }o--o{ Friend : "has"
+    User ||--|| PublicKey : "has"
+    User ||--o{ Message : "sends"
     AllClear{
         int allClearId PK
         int messageId FK "이상무 보고가 있는 메시지 ID"
@@ -73,21 +85,6 @@ erDiagram
         int chatroomId FK "사용자가 속해있는 chatroomId"
         int recentReadMessageId FK "해당 채팅방에 있는 해당 사용자가 최근에 읽은 messageId"
     }
-
-User ||--o{ UsersOnChatrooms : "joins"
-    UsersOnChatrooms }o--|| Chatroom : "has"
-    
-    Chatroom ||--o| ChatroomCommanders : "has"
-    Chatroom ||--|| ChatroomKey : "has"
-    Chatroom ||--o{ Message : "has"
-
-    AllClear ||--o{ AllClearResponse : "has"
-    AllClear |o--|| Message : "has"
-    AllClearResponse }o--|| User : "replies"
-
-    User }o--o{ Friend : "has"
-    User ||--|| PublicKey : "has"
-    User ||--o{ Message : "sends"
 ```
 
 작성 시에는 우선 순위가 높은 relation을 위쪽으로 올려 주시기 바랍니다.
