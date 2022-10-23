@@ -121,8 +121,6 @@ Operational description
 <details markdown="1">
 <summary>detail</summary>
 
-로그인 기능
-
 ### Parameters
 #### Path
 |name|type|description|required|
