@@ -1,20 +1,23 @@
-## Production용 빌드하는 법
-1. main에서 new branch
-2. .gitignore의 env.json 주석처리해서 build에 포함되도록 변경.
-3. commit해야 현재 사항이 build에 적용됨. build는 가장 최근 commit기준으로 만들어짐.
+## Production용 .apk 파일 빌드하는 법
+1. main에서 new branch를 생성합니다.
+2. .gitignore의 env.json 파일을 주석처리해서 build에 포함되도록 변경합니다.
+3. commit해야 현재 사항이 build에 적용됩니다. build는 가장 최근 commit기준으로 만들어집니다.
+
+아래 명령어로 .apk 파일을 빌드할 수 있습니다. [https://expo.dev](https://expo.dev)에서 빌드 현황과 결과를 확인할 수 있습니다.
 ```
 eas build --local --profile preview # 로컬에서 빌드 (비추천)
 eas build --profile preview # expo에서 클라우드 빌드
 ```
 
 ## Dev용 expo go 빌드하는 법
+APP(Android)/meerkat 경로에서 아래 명령어를 실행합니다.
 ```
 npm i 
 npx expo start --tunnel
 ```
-위 커맨드 입력후 url을 Expo Go앱에 입력.
+명령어 입력 후 나오는 url을 Expo Go앱에 입력합니다.
 
-SDK 깔라고 나오면
+SDK가 설치되어 있지 않다고 나오면 아래의 명령어를 실행하면 됩니다.
 ```
 sudo apt update && sudo apt install android-sdk
 # 아래 두 줄 .bashrc에 추가 후 터미널 재시작.
@@ -22,11 +25,13 @@ export ANDROID_HOME=/lib/android-sdk # 자신의 설치 경로 맞는지 확인�
 export PATH=$PATH:$ANDROID_HOME/tools/:$ANDROID_HOME/platform-tools/
 ```
 
-이후 VS Code의 ngrok extension을 추가하고, 'npx expo start --tunnel'을 이용해 실행했다면 ngrok을 이용해 배포해서 웹으로 접속 가능하다.
+이후 VS Code의 ngrok extension을 추가하고, 'npx expo start --tunnel'을 이용해 실행했다면 ngrok을 이용해 배포해서 웹으로 접속 가능합니다.
 
-참고로 `sample.env.json`과 같은 형식으로 `env.json`을 만들어주어야 실행이 가능함.
+참고로 `sample.env.json`과 같은 형식으로 `env.json`을 만들어주어야 실행이 가능합니다.
 
-## Dev용 expo-dev-client 빌드하는 법 (현재 미사용중)
+<br>
+<br>
+## ~~Dev용 expo-dev-client 빌드하는 법 (Deprecated)~~
 
 #### Android SDK와 JDK 인스톨
 ```
