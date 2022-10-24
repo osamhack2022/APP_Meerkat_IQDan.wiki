@@ -2,6 +2,10 @@
 
 비대칭키 암호화(public, private key), 대칭키 암호화(shared key)에 대해 알고 있어야 합니다.
 
+![](https://github.com/osamhack2022/APP_Meerkat_IQDan/blob/main/.images/encrypt1.png?raw=true)
+![](https://github.com/osamhack2022/APP_Meerkat_IQDan/blob/main/.images/encrypt2.png?raw=true)
+![](https://github.com/osamhack2022/APP_Meerkat_IQDan/blob/main/.images/encrypt3.png?raw=true)
+
 ## 1:1의 경우
 
 1:1 e2ee의 경우 비대칭키 암호화를 사용합니다.
