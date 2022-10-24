@@ -1,6 +1,8 @@
 ```
 Table of Contents입니다. Home과 동일한 내용을 유지해야 하기 때문에, 모든 문서 작성 후에는 해당 문서를 수정해 주시기 바랍니다. 번거롭다면, sidebar만 그때 그떄 수정 후 최종적으로 Home의 내용을 수정해 주세요.
 
+파일 이름 변경 시 이 페이지에 반영되어야 합니다.
+
 최종 수정 후에는 이 내용을 삭제해 주세요.
 ```
 
@@ -12,11 +14,11 @@ Table of Contents입니다. Home과 동일한 내용을 유지해야 하기 때�
 - [개발 규칙](https://github.com/osamhack2022/APP_Meerkat_IQDan/wiki/%EA%B0%9C%EB%B0%9C-%EA%B7%9C%EC%B9%99)
 - [기술 스택](https://github.com/osamhack2022/APP_Meerkat_IQDan/wiki/%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D)
 - [API 명세](https://github.com/osamhack2022/APP_Meerkat_IQDan/wiki/API-Specification)
-- [데이터베이스 ERD](https://github.com/osamhack2022/APP_Meerkat_IQDan/wiki/ERD)
+- [데이터베이스 ERD](https://github.com/osamhack2022/APP_Meerkat_IQDan/wiki/Database-ERD)
 
 ## 미어캣 로직
 - [메시지 삭제 로직](https://github.com/osamhack2022/APP_Meerkat_IQDan/wiki/%EB%A9%94%EC%8B%9C%EC%A7%80-%EC%82%AD%EC%A0%9C-%EB%A1%9C%EC%A7%81)
 
 ## 기술 상세
-- [WebSocket & Socket.io](https://github.com/osamhack2022/APP_Meerkat_IQDan/wiki/WebSocket-%EC%83%81%EC%84%B8)
+- [WebSocket & Socket.io](https://github.com/osamhack2022/APP_Meerkat_IQDan/wiki/WebSocket-&-Socket.io)
 - [종단간 암호화](https://github.com/osamhack2022/APP_Meerkat_IQDan/wiki/%EC%A2%85%EB%8B%A8%EA%B0%84-%EC%95%94%ED%98%B8%ED%99%94-(End-to-end-Encryption)-%EC%83%81%EC%84%B8)
