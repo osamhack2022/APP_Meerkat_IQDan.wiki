@@ -148,21 +148,3 @@ npx prisma studio -p 8092
 npm run dev                      # node로 dev 환경 실행
 npm run deploy:dev               # pm2로 dev 환경 실행
 ```
-
-## 동작 방식
-### 로그인 동작
-login 시 cookie에 authorization token이 저장됩니다.
-
-이 토큰 값을 가진 상태로 서버에 request를 보내거나, 또는
-
-이 토큰 값을 Authorization header에 'Bearer [TOKEN]' 형식으로 보내면 응답합니다.
-
-### socket.io 동작 및 설치
-client에서 .emit('EVENTNAME')으로 보내면 서버에서 .on('EVENTNAME')으로 받습니다.
-
-[공식 문서](https://socket.io/docs/v3/server-initialization/)
-
-아래 명령어로 typescript socketio를 설치 할 수 있습니다.
-```
-npm install @types/socket.io
-```
