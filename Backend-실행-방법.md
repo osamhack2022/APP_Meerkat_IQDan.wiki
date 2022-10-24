@@ -1,14 +1,6 @@
 # Meerkat backend
 해당 프로젝트는 [typescript-express-starter](https://www.npmjs.com/package/typescript-express-starter)로 구성되었으며, template는 prisma를 선택했습니다. [git 링크](https://github.com/ljlm0402/typescript-express-starter)
 
-### 서버 실행
-해당 폴더에서 아래 명령어로 서버를 실행시킬 수 있습니다. 좀 더 자세한 명령어는 package.json의 scripts를 확인하면 됩니다.
-```
-npm run prisma:migrate:dev       # schema.prisma 변경 사항 반영
-npm run dev                      # node로 dev 환경 실행
-npm run deploy:dev               # pm2로 dev 환경 실행
-```
-
 ## 초기 환경 구성
 ### NVM
 #### NVM 설치
@@ -80,7 +72,7 @@ docker-compose를 이용해 MariaDB를 올릴 것입니다.
 
 EnvSetting/docker-compose.yml 파일이 개발용 local MariaDB를 올리기 위한 파일입니다. 해당 파일을 실행시킬 경우 EnvSetting/mariadb 폴더에 MariaDB의 database, table, row들이 저장되며, 해당 컨테이너의 DB 접속 계정 정보는 환경 설정 파일인 EnvSetting/.env.development.local에 있습니다.
 
-아래 명령어로 개발용 local MariaDB을 실행시킵니다.
+APP(BE) 폴더에서 아래 명령어로 개발용 local MariaDB을 실행시킵니다.
 ```
 # local 개발용 MariaDB 환경 설정
 sudo chmod 755 ./EnvSetting/mariadb/conf.d/my.cnf
@@ -122,29 +114,29 @@ docker exec -it mariadb mysql -u root -p
 Enter password: password
 ```
 
-### prisma 실행
-prisma를 실행시킵니다. 해당 명령어를 실행시키기 위해서는 package.json의 script에 있는 .env 파일이 존재해야 하며, .env.development 파일만 remote 서버에 올려두었습니다.
+### schema.prisma 파일 반영
+schema.prisma를 DB에 반영합니다. 해당 명령어를 실행시키기 위해서는 package.json의 script에 있는 .env 파일이 존재해야 하며, .env.development.local 파일만 remote 서버에 올려두었습니다.
 ```
 npm run prisma:migrate:dev       # mariadb dev schema에 반영
 npm run prisma:migrate:prod      # mariadb prod schema에 반영
 npm run prisma:migrate:test      # mariadb test schema에 반영
 ```
 ### prisma client 적용
-prisma 스키마 변경사항을 클라이언트에 적용하여 코드단에서 접근할 수 있도록 합니다. prisma generate 명령어를 통해 실행합니다
+prisma 스키마 변경사항을 클라이언트에 적용하여 코드단에서 접근할 수 있도록 합니다. 아래 명령어를 통해 실행합니다
 ```
 npx prisma generate
 ```
 
 ### prisma studio 실행
-prisma studio를 통해 데이터베이스에 접속하여 데이터를 조회하거나 수정할 수 있습니다. 
-code.seholee.com:8092으로 접속하거나 아래의 명령어를 통해 실행시킬 수 있습니다.
+prisma studio를 통해 GUI 기반으로 데이터베이스에 접속하여 데이터를 조회하거나 수정할 수 있습니다. 아래의 명령어를 통해 실행시킬 수 있습니다.
 ```
 npx prisma studio -p 8092
 ```
 
-### 서버 실행
-해당 폴더에서 아래 명령어로 서버를 실행시킬 수 있습니다. 좀 더 자세한 명령어는 package.json의 scripts를 확인하면 됩니다.
+## 서버 실행
+지금까지의 모든 설정을 끝마쳤다면, APP(BE) 폴더에서 아래 명령어로 서버를 실행시킬 수 있습니다. 좀 더 자세한 명령어는 package.json의 scripts를 확인하면 됩니다.
 ```
-npm run dev                      # node로 dev 환경 실행
+npm run prisma:migrate:dev       # schema.prisma 변경 사항 반영
+npm run dev                      # nodemon으로 dev 환경 실행
 npm run deploy:dev               # pm2로 dev 환경 실행
 ```
