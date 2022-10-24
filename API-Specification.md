@@ -1396,23 +1396,14 @@ parameter로 받은 message id의 allclear에 내용을 작성함.
 |-|-|-|-|
 |Authorization|Bearer [TOKEN] 형식의 string|사용자 인증 정보가 들어있는 토큰|**Required**|
 
-###### Body
-|name|type|description|required|
-|-|-|-|-|
-|uid|string|로그인 할 사용자의 아이디|**Required**|
-|password|string|로그인 할 사용자의 비밀번호|**Required**|
-
 #### Response
   <details markdown="1">
   <summary>200 Ok : 성공적으로 로그인 된 경우</summary>
 
   ```
   {
-      "data" : {
-          "expiresIn": 3600,
-          "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MTEsIm5hbWUiOiLsnbTshLjtmLjrobHsnbQiLCJzZXJ2aWNlTnVtYmVyIjoiMjItNzYwMDEwMTEiLCJpYXQiOjE2NjQ5NTUxNDgsImV4cCI6MTY2NDk1ODc0OH0.Ay5K2VE7Fu2okskO-9UCBatZcrZjS3f1FFBFgQwpXGY"
-      },
-      "message" : "login"
+      "data" : <chatRoomData>,
+      "message" : "found all matching chatrooms"
   }
   ```
   </details>
@@ -1435,11 +1426,6 @@ parameter로 받은 message id의 allclear에 내용을 작성함.
 |-|-|-|-|
 |Authorization|Bearer [TOKEN] 형식의 string|사용자 인증 정보가 들어있는 토큰|**Required**|
 
-###### Body
-|name|type|description|required|
-|-|-|-|-|
-|uid|string|로그인 할 사용자의 아이디|**Required**|
-|password|string|로그인 할 사용자의 비밀번호|**Required**|
 
 #### Response
   <details markdown="1">
@@ -1447,11 +1433,8 @@ parameter로 받은 message id의 allclear에 내용을 작성함.
 
   ```
   {
-      "data" : {
-          "expiresIn": 3600,
-          "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MTEsIm5hbWUiOiLsnbTshLjtmLjrobHsnbQiLCJzZXJ2aWNlTnVtYmVyIjoiMjItNzYwMDEwMTEiLCJpYXQiOjE2NjQ5NTUxNDgsImV4cCI6MTY2NDk1ODc0OH0.Ay5K2VE7Fu2okskO-9UCBatZcrZjS3f1FFBFgQwpXGY"
-      },
-      "message" : "login"
+      "data" : {<ChatroomAndNumOfUnreadMessages>...},
+      "message" : "found all matching chatrooms and unread messages number"
   }
   ```
   </details>
@@ -1473,11 +1456,10 @@ parameter로 받은 message id의 allclear에 내용을 작성함.
 |-|-|-|-|
 |Authorization|Bearer [TOKEN] 형식의 string|사용자 인증 정보가 들어있는 토큰|**Required**|
 
-###### Body
+###### Path
 |name|type|description|required|
 |-|-|-|-|
-|uid|string|로그인 할 사용자의 아이디|**Required**|
-|password|string|로그인 할 사용자의 비밀번호|**Required**|
+|id|integer|채팅방 아이디|**Required**|
 
 #### Response
   <details markdown="1">
@@ -1486,10 +1468,8 @@ parameter로 받은 message id의 allclear에 내용을 작성함.
   ```
   {
       "data" : {
-          "expiresIn": 3600,
-          "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MTEsIm5hbWUiOiLsnbTshLjtmLjrobHsnbQiLCJzZXJ2aWNlTnVtYmVyIjoiMjItNzYwMDEwMTEiLCJpYXQiOjE2NjQ5NTUxNDgsImV4cCI6MTY2NDk1ODc0OH0.Ay5K2VE7Fu2okskO-9UCBatZcrZjS3f1FFBFgQwpXGY"
-      },
-      "message" : "login"
+          <chatroomWithKey>},
+      "message" : "found the matching chatroom"
   }
   ```
   </details>
@@ -1498,7 +1478,7 @@ parameter로 받은 message id의 allclear에 내용을 작성함.
 </details>
 <br>
 
-#### 채팅방 사용자 조회 by id
+#### 채팅방 참여자 조회 by id
 > <img src="https://img.shields.io/static/v1?label=&message=GET&color=green" height=20> <br>
 > code.seholee.com:8082/**chatroom/getAllUsersInfo/{id}**
 <details markdown="1">
@@ -1511,11 +1491,10 @@ parameter로 받은 message id의 allclear에 내용을 작성함.
 |-|-|-|-|
 |Authorization|Bearer [TOKEN] 형식의 string|사용자 인증 정보가 들어있는 토큰|**Required**|
 
-###### Body
+###### Path
 |name|type|description|required|
 |-|-|-|-|
-|uid|string|로그인 할 사용자의 아이디|**Required**|
-|password|string|로그인 할 사용자의 비밀번호|**Required**|
+|id|integer|채팅방 아이디|**Required**|
 
 #### Response
   <details markdown="1">
@@ -1524,12 +1503,11 @@ parameter로 받은 message id의 allclear에 내용을 작성함.
   ```
   {
       "data" : {
-          "expiresIn": 3600,
-          "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MTEsIm5hbWUiOiLsnbTshLjtmLjrobHsnbQiLCJzZXJ2aWNlTnVtYmVyIjoiMjItNzYwMDEwMTEiLCJpYXQiOjE2NjQ5NTUxNDgsImV4cCI6MTY2NDk1ODc0OH0.Ay5K2VE7Fu2okskO-9UCBatZcrZjS3f1FFBFgQwpXGY"
-      },
-      "message" : "login"
+        <User>... },
+      "message" : "success"
   }
   ```
+
   </details>
   이외의 에러코드 작성 바람
 
@@ -1552,8 +1530,8 @@ parameter로 받은 message id의 allclear에 내용을 작성함.
 ###### Body
 |name|type|description|required|
 |-|-|-|-|
-|uid|string|로그인 할 사용자의 아이디|**Required**|
-|password|string|로그인 할 사용자의 비밀번호|**Required**|
+|chatroomId|int|채팅방 아이디|**Required**|
+|targetUserIds|int|초대할 사용자 아이디|**Required**|
 
 #### Response
   <details markdown="1">
@@ -1561,11 +1539,7 @@ parameter로 받은 message id의 allclear에 내용을 작성함.
 
   ```
   {
-      "data" : {
-          "expiresIn": 3600,
-          "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MTEsIm5hbWUiOiLsnbTshLjtmLjrobHsnbQiLCJzZXJ2aWNlTnVtYmVyIjoiMjItNzYwMDEwMTEiLCJpYXQiOjE2NjQ5NTUxNDgsImV4cCI6MTY2NDk1ODc0OH0.Ay5K2VE7Fu2okskO-9UCBatZcrZjS3f1FFBFgQwpXGY"
-      },
-      "message" : "login"
+      "message" : "success"
   }
   ```
   </details>
@@ -1574,7 +1548,7 @@ parameter로 받은 message id의 allclear에 내용을 작성함.
 </details>
 <br>
 
-#### 모든 친구 호출
+#### 모든 친구 리스트 조회
 > <img src="https://img.shields.io/static/v1?label=&message=GET&color=green" height=20> <br>
 > code.seholee.com:8082/**chatroom/getAllFriends**
 <details markdown="1">
@@ -1586,11 +1560,6 @@ parameter로 받은 message id의 allclear에 내용을 작성함.
 |-|-|-|-|
 |Authorization|Bearer [TOKEN] 형식의 string|사용자 인증 정보가 들어있는 토큰|**Required**|
 
-###### Body
-|name|type|description|required|
-|-|-|-|-|
-|uid|string|로그인 할 사용자의 아이디|**Required**|
-|password|string|로그인 할 사용자의 비밀번호|**Required**|
 
 #### Response
   <details markdown="1">
@@ -1599,10 +1568,8 @@ parameter로 받은 message id의 allclear에 내용을 작성함.
   ```
   {
       "data" : {
-          "expiresIn": 3600,
-          "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MTEsIm5hbWUiOiLsnbTshLjtmLjrobHsnbQiLCJzZXJ2aWNlTnVtYmVyIjoiMjItNzYwMDEwMTEiLCJpYXQiOjE2NjQ5NTUxNDgsImV4cCI6MTY2NDk1ODc0OH0.Ay5K2VE7Fu2okskO-9UCBatZcrZjS3f1FFBFgQwpXGY"
-      },
-      "message" : "login"
+         <User>...},
+      "message" : "found all friends for the user"
   }
   ```
   </details>
@@ -1626,8 +1593,12 @@ parameter로 받은 message id의 allclear에 내용을 작성함.
 ###### Body
 |name|type|description|required|
 |-|-|-|-|
-|uid|string|로그인 할 사용자의 아이디|**Required**|
-|password|string|로그인 할 사용자의 비밀번호|**Required**|
+|name|string|채팅방 이름|**Required**|
+|targetUserIds|number[]|초대할 사용자 리스트|**Required**|
+|msgExpTime|number|메시지 보관 기간|**Required**|
+|commanderUserIds|number[]|상급자 사용자 아이디|**Required**|
+|removeAfterRead|boolean|읽은 후 삭제 설정|**Required**|
+|removeType |ChatRemoveType|삭제 설정|**Required**|
 
 #### Response
   <details markdown="1">
@@ -1636,10 +1607,8 @@ parameter로 받은 message id의 allclear에 내용을 작성함.
   ```
   {
       "data" : {
-          "expiresIn": 3600,
-          "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MTEsIm5hbWUiOiLsnbTshLjtmLjrobHsnbQiLCJzZXJ2aWNlTnVtYmVyIjoiMjItNzYwMDEwMTEiLCJpYXQiOjE2NjQ5NTUxNDgsImV4cCI6MTY2NDk1ODc0OH0.Ay5K2VE7Fu2okskO-9UCBatZcrZjS3f1FFBFgQwpXGY"
-      },
-      "message" : "login"
+          <chatroomInfo>},
+      "message" : "success"
   }
   ```
   </details>
@@ -1663,8 +1632,11 @@ parameter로 받은 message id의 allclear에 내용을 작성함.
 ###### Body
 |name|type|description|required|
 |-|-|-|-|
-|uid|string|로그인 할 사용자의 아이디|**Required**|
-|password|string|로그인 할 사용자의 비밀번호|**Required**|
+|name|string|채팅방 이름|**Required**|
+|targetUserIds|number[]|초대할 사용자 리스트|**Required**|
+|msgExpTime|number|메시지 보관 기간|**Required**|
+|removeAfterRead|boolean|읽은 후 삭제 설정|**Required**|
+
 
 #### Response
   <details markdown="1">
@@ -1672,11 +1644,7 @@ parameter로 받은 message id의 allclear에 내용을 작성함.
 
   ```
   {
-      "data" : {
-          "expiresIn": 3600,
-          "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MTEsIm5hbWUiOiLsnbTshLjtmLjrobHsnbQiLCJzZXJ2aWNlTnVtYmVyIjoiMjItNzYwMDEwMTEiLCJpYXQiOjE2NjQ5NTUxNDgsImV4cCI6MTY2NDk1ODc0OH0.Ay5K2VE7Fu2okskO-9UCBatZcrZjS3f1FFBFgQwpXGY"
-      },
-      "message" : "login"
+      "message" : "success"
   }
   ```
   </details>
@@ -1701,20 +1669,18 @@ parameter로 받은 message id의 allclear에 내용을 작성함.
 ###### Body
 |name|type|description|required|
 |-|-|-|-|
-|uid|string|로그인 할 사용자의 아이디|**Required**|
-|password|string|로그인 할 사용자의 비밀번호|**Required**|
+|forChatroomId|string|채팅방 아이디|**Required**|
+|forUserId|string|사용자 아이디|**Required**|
+|encryptedKey |string|암호화 키|**Required**|
+
 
 #### Response
   <details markdown="1">
-  <summary>200 Ok : 성공적으로 로그인 된 경우</summary>
+  <summary>200 Ok : 성공적으로 요청된 경우</summary>
 
   ```
   {
-      "data" : {
-          "expiresIn": 3600,
-          "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MTEsIm5hbWUiOiLsnbTshLjtmLjrobHsnbQiLCJzZXJ2aWNlTnVtYmVyIjoiMjItNzYwMDEwMTEiLCJpYXQiOjE2NjQ5NTUxNDgsImV4cCI6MTY2NDk1ODc0OH0.Ay5K2VE7Fu2okskO-9UCBatZcrZjS3f1FFBFgQwpXGY"
-      },
-      "message" : "login"
+      "message" : "success"
   }
   ```
   </details>
@@ -1736,23 +1702,22 @@ parameter로 받은 message id의 allclear에 내용을 작성함.
 |-|-|-|-|
 |Authorization|Bearer [TOKEN] 형식의 string|사용자 인증 정보가 들어있는 토큰|**Required**|
 
-###### Body
+###### Path
 |name|type|description|required|
 |-|-|-|-|
-|uid|string|로그인 할 사용자의 아이디|**Required**|
-|password|string|로그인 할 사용자의 비밀번호|**Required**|
+|id|string|채팅방 아이디|**Required**|
+
 
 #### Response
   <details markdown="1">
-  <summary>200 Ok : 성공적으로 로그인 된 경우</summary>
+  <summary>200 Ok : 성공적으로 요청된 경우</summary>
 
   ```
   {
       "data" : {
-          "expiresIn": 3600,
-          "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MTEsIm5hbWUiOiLsnbTshLjtmLjrobHsnbQiLCJzZXJ2aWNlTnVtYmVyIjoiMjItNzYwMDEwMTEiLCJpYXQiOjE2NjQ5NTUxNDgsImV4cCI6MTY2NDk1ODc0OH0.Ay5K2VE7Fu2okskO-9UCBatZcrZjS3f1FFBFgQwpXGY"
-      },
-      "message" : "login"
+          "encryptedKey": <encryptedKey>,
+        },
+      "message" : "success"
   }
   ```
   </details>
@@ -1773,11 +1738,10 @@ parameter로 받은 message id의 allclear에 내용을 작성함.
 |-|-|-|-|
 |Authorization|Bearer [TOKEN] 형식의 string|사용자 인증 정보가 들어있는 토큰|**Required**|
 
-###### Body
+###### Path
 |name|type|description|required|
 |-|-|-|-|
-|uid|string|로그인 할 사용자의 아이디|**Required**|
-|password|string|로그인 할 사용자의 비밀번호|**Required**|
+|id|string|채팅방 아이디|**Required**|
 
 #### Response
   <details markdown="1">
@@ -1786,10 +1750,9 @@ parameter로 받은 message id의 allclear에 내용을 작성함.
   ```
   {
       "data" : {
-          "expiresIn": 3600,
-          "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MTEsIm5hbWUiOiLsnbTshLjtmLjrobHsnbQiLCJzZXJ2aWNlTnVtYmVyIjoiMjItNzYwMDEwMTEiLCJpYXQiOjE2NjQ5NTUxNDgsImV4cCI6MTY2NDk1ODc0OH0.Ay5K2VE7Fu2okskO-9UCBatZcrZjS3f1FFBFgQwpXGY"
-      },
-      "message" : "login"
+      "userId":<userId>    
+},
+      "message" : "success"
   }
   ```
   </details>
@@ -1810,11 +1773,10 @@ parameter로 받은 message id의 allclear에 내용을 작성함.
 |-|-|-|-|
 |Authorization|Bearer [TOKEN] 형식의 string|사용자 인증 정보가 들어있는 토큰|**Required**|
 
-###### Body
+###### Path
 |name|type|description|required|
 |-|-|-|-|
-|uid|string|로그인 할 사용자의 아이디|**Required**|
-|password|string|로그인 할 사용자의 비밀번호|**Required**|
+|id|string|채팅방 아이디|**Required**|
 
 #### Response
   <details markdown="1">
@@ -1822,11 +1784,7 @@ parameter로 받은 message id의 allclear에 내용을 작성함.
 
   ```
   {
-      "data" : {
-          "expiresIn": 3600,
-          "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MTEsIm5hbWUiOiLsnbTshLjtmLjrobHsnbQiLCJzZXJ2aWNlTnVtYmVyIjoiMjItNzYwMDEwMTEiLCJpYXQiOjE2NjQ5NTUxNDgsImV4cCI6MTY2NDk1ODc0OH0.Ay5K2VE7Fu2okskO-9UCBatZcrZjS3f1FFBFgQwpXGY"
-      },
-      "message" : "login"
+      "message" : "success"
   }
   ```
   </details>
