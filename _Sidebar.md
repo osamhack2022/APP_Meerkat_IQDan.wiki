@@ -1,3 +1,9 @@
+```
+Table of Contents입니다. Home과 동일한 내용을 유지해야 하기 때문에, 모든 문서 작성 후에는 해당 문서를 수정해 주시기 바랍니다. 번거롭다면, sidebar만 그때 그떄 수정 후 최종적으로 Home의 내용을 수정해 주세요.
+
+최종 수정 후에는 이 내용을 삭제해 주세요.
+```
+
 ## 개발 환경 설정
 - [Backend](https://github.com/osamhack2022/APP_Meerkat_IQDan/wiki/Backend-%EC%8B%A4%ED%96%89-%EB%B0%A9%EB%B2%95)
 - [Frontend](https://github.com/osamhack2022/APP_Meerkat_IQDan/wiki/Frontend-%EC%8B%A4%ED%96%89-%EB%B0%A9%EB%B2%95)
