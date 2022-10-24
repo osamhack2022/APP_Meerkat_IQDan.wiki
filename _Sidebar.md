@@ -12,5 +12,5 @@
 - [메시지 삭제 로직](https://github.com/osamhack2022/APP_Meerkat_IQDan/wiki/%EB%A9%94%EC%8B%9C%EC%A7%80-%EC%82%AD%EC%A0%9C-%EB%A1%9C%EC%A7%81)
 
 ## 기술 상세
-- [Socket.io](https://github.com/osamhack2022/APP_Meerkat_IQDan/wiki/WebSocket-%EC%83%81%EC%84%B8)
+- [WebSocket & Socket.io](https://github.com/osamhack2022/APP_Meerkat_IQDan/wiki/WebSocket-%EC%83%81%EC%84%B8)
 - [종단간 암호화](https://github.com/osamhack2022/APP_Meerkat_IQDan/wiki/%EC%A2%85%EB%8B%A8%EA%B0%84-%EC%95%94%ED%98%B8%ED%99%94-(End-to-end-Encryption)-%EC%83%81%EC%84%B8)
