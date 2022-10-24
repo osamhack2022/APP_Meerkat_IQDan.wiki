@@ -15,9 +15,12 @@ Table of Contents입니다. Home과 동일한 내용을 유지해야 하기 때�
 - [기술 스택](https://github.com/osamhack2022/APP_Meerkat_IQDan/wiki/%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D)
 - [API 명세](https://github.com/osamhack2022/APP_Meerkat_IQDan/wiki/API-Specification)
 - [데이터베이스 ERD](https://github.com/osamhack2022/APP_Meerkat_IQDan/wiki/Database-ERD)
+- [ ] 기능별 UIUX 페이지
 
 ## 미어캣 로직
 - [메시지 삭제 로직](https://github.com/osamhack2022/APP_Meerkat_IQDan/wiki/%EB%A9%94%EC%8B%9C%EC%A7%80-%EC%82%AD%EC%A0%9C-%EB%A1%9C%EC%A7%81)
+- [ ] 실시간 채팅 로직
+- [ ] 이상무 로직
 
 ## 기술 상세
 - [WebSocket & Socket.io](https://github.com/osamhack2022/APP_Meerkat_IQDan/wiki/WebSocket-&-Socket.io)
