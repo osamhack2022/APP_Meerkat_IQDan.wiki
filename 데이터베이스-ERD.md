@@ -1,7 +1,3 @@
-해당 문서는 mermaid.js를 이용해 작성되었습니다.
-
-[공식 문서](https://mermaid-js.github.io/mermaid/#/entityRelationshipDiagram)에서 mermaid.js 문법을 확인할 수 있으며, [Live Editor](https://mermaid-js.github.io/mermaid-live-editor) 또는 [VS Code의 extension](https://github.com/mjbvz/vscode-markdown-mermaid)를 이용해 VS Code에서 렌더링을 할 수도 있습니다.
-
 ```mermaid
 erDiagram  
     User ||--o{ UsersOnChatrooms : "joins"
@@ -86,5 +82,9 @@ erDiagram
         int recentReadMessageId FK "해당 채팅방에 있는 해당 사용자가 최근에 읽은 messageId"
     }
 ```
+
+해당 문서는 mermaid.js를 이용해 작성되었습니다.
+
+[공식 문서](https://mermaid-js.github.io/mermaid/#/entityRelationshipDiagram)에서 mermaid.js 문법을 확인할 수 있으며, [Live Editor](https://mermaid-js.github.io/mermaid-live-editor) 또는 [VS Code의 extension](https://github.com/mjbvz/vscode-markdown-mermaid)를 이용해 VS Code에서 렌더링을 할 수도 있습니다.
 
 작성 시에는 우선 순위가 높은 relation을 위쪽으로 올려 주시기 바랍니다.
