@@ -1382,6 +1382,7 @@ parameter로 받은 message id의 allclear에 내용을 작성함.
 <br>
 
 
+
 # chatRoom
 #### 소속 채팅방 정보 목록 조회
 > <img src="https://img.shields.io/static/v1?label=&message=GET&color=green" height=20> <br>
@@ -1390,6 +1391,11 @@ parameter로 받은 message id의 allclear에 내용을 작성함.
 <summary>detail</summary>
 
 #### Parameters
+###### Headers
+|name|type|description|required|
+|-|-|-|-|
+|Authorization|Bearer [TOKEN] 형식의 string|사용자 인증 정보가 들어있는 토큰|**Required**|
+
 ###### Body
 |name|type|description|required|
 |-|-|-|-|
@@ -1424,6 +1430,11 @@ parameter로 받은 message id의 allclear에 내용을 작성함.
 <summary>detail</summary>
 
 #### Parameters
+###### Headers
+|name|type|description|required|
+|-|-|-|-|
+|Authorization|Bearer [TOKEN] 형식의 string|사용자 인증 정보가 들어있는 토큰|**Required**|
+
 ###### Body
 |name|type|description|required|
 |-|-|-|-|
@@ -1457,6 +1468,11 @@ parameter로 받은 message id의 allclear에 내용을 작성함.
 <summary>detail</summary>
 
 #### Parameters
+###### Headers
+|name|type|description|required|
+|-|-|-|-|
+|Authorization|Bearer [TOKEN] 형식의 string|사용자 인증 정보가 들어있는 토큰|**Required**|
+
 ###### Body
 |name|type|description|required|
 |-|-|-|-|
@@ -1489,6 +1505,12 @@ parameter로 받은 message id의 allclear에 내용을 작성함.
 <summary>detail</summary>
 
 #### Parameters
+
+###### Headers
+|name|type|description|required|
+|-|-|-|-|
+|Authorization|Bearer [TOKEN] 형식의 string|사용자 인증 정보가 들어있는 토큰|**Required**|
+
 ###### Body
 |name|type|description|required|
 |-|-|-|-|
@@ -1521,6 +1543,12 @@ parameter로 받은 message id의 allclear에 내용을 작성함.
 <summary>detail</summary>
 
 #### Parameters
+
+###### Headers
+|name|type|description|required|
+|-|-|-|-|
+|Authorization|Bearer [TOKEN] 형식의 string|사용자 인증 정보가 들어있는 토큰|**Required**|
+
 ###### Body
 |name|type|description|required|
 |-|-|-|-|
@@ -1553,6 +1581,11 @@ parameter로 받은 message id의 allclear에 내용을 작성함.
 <summary>detail</summary>
 
 #### Parameters
+###### Headers
+|name|type|description|required|
+|-|-|-|-|
+|Authorization|Bearer [TOKEN] 형식의 string|사용자 인증 정보가 들어있는 토큰|**Required**|
+
 ###### Body
 |name|type|description|required|
 |-|-|-|-|
@@ -1585,6 +1618,11 @@ parameter로 받은 message id의 allclear에 내용을 작성함.
 <summary>detail</summary>
 
 #### Parameters
+###### Headers
+|name|type|description|required|
+|-|-|-|-|
+|Authorization|Bearer [TOKEN] 형식의 string|사용자 인증 정보가 들어있는 토큰|**Required**|
+
 ###### Body
 |name|type|description|required|
 |-|-|-|-|
@@ -1617,6 +1655,11 @@ parameter로 받은 message id의 allclear에 내용을 작성함.
 <summary>detail</summary>
 
 #### Parameters
+###### Headers
+|name|type|description|required|
+|-|-|-|-|
+|Authorization|Bearer [TOKEN] 형식의 string|사용자 인증 정보가 들어있는 토큰|**Required**|
+
 ###### Body
 |name|type|description|required|
 |-|-|-|-|
@@ -1649,6 +1692,12 @@ parameter로 받은 message id의 allclear에 내용을 작성함.
 <summary>detail</summary>
 
 #### Parameters
+
+###### Headers
+|name|type|description|required|
+|-|-|-|-|
+|Authorization|Bearer [TOKEN] 형식의 string|사용자 인증 정보가 들어있는 토큰|**Required**|
+
 ###### Body
 |name|type|description|required|
 |-|-|-|-|
@@ -1681,6 +1730,12 @@ parameter로 받은 message id의 allclear에 내용을 작성함.
 <summary>detail</summary>
 
 #### Parameters
+
+###### Headers
+|name|type|description|required|
+|-|-|-|-|
+|Authorization|Bearer [TOKEN] 형식의 string|사용자 인증 정보가 들어있는 토큰|**Required**|
+
 ###### Body
 |name|type|description|required|
 |-|-|-|-|
@@ -1713,6 +1768,11 @@ parameter로 받은 message id의 allclear에 내용을 작성함.
 <summary>detail</summary>
 
 #### Parameters
+###### Headers
+|name|type|description|required|
+|-|-|-|-|
+|Authorization|Bearer [TOKEN] 형식의 string|사용자 인증 정보가 들어있는 토큰|**Required**|
+
 ###### Body
 |name|type|description|required|
 |-|-|-|-|
@@ -1745,6 +1805,11 @@ parameter로 받은 message id의 allclear에 내용을 작성함.
 <summary>detail</summary>
 
 #### Parameters
+###### Headers
+|name|type|description|required|
+|-|-|-|-|
+|Authorization|Bearer [TOKEN] 형식의 string|사용자 인증 정보가 들어있는 토큰|**Required**|
+
 ###### Body
 |name|type|description|required|
 |-|-|-|-|
