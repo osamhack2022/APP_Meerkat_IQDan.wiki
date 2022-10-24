@@ -5,12 +5,12 @@
 ## 개발 문서
 - [개발 규칙](https://github.com/osamhack2022/APP_Meerkat_IQDan/wiki/%EA%B0%9C%EB%B0%9C-%EA%B7%9C%EC%B9%99)
 - [기술 스택](https://github.com/osamhack2022/APP_Meerkat_IQDan/wiki/%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D)
-- [Server API](https://github.com/osamhack2022/APP_Meerkat_IQDan/wiki/API-Specification)
-- [Database ERD](https://github.com/osamhack2022/APP_Meerkat_IQDan/wiki/ERD)
+- [API 명세](https://github.com/osamhack2022/APP_Meerkat_IQDan/wiki/API-Specification)
+- [데이터베이스 ERD](https://github.com/osamhack2022/APP_Meerkat_IQDan/wiki/ERD)
 
 ## 미어캣 로직
 - [메시지 삭제 로직](https://github.com/osamhack2022/APP_Meerkat_IQDan/wiki/%EB%A9%94%EC%8B%9C%EC%A7%80-%EC%82%AD%EC%A0%9C-%EB%A1%9C%EC%A7%81)
 
 ## 기술 상세
-- [WebSocket](https://github.com/osamhack2022/APP_Meerkat_IQDan/wiki/WebSocket-%EC%83%81%EC%84%B8)
+- [Socket.io](https://github.com/osamhack2022/APP_Meerkat_IQDan/wiki/WebSocket-%EC%83%81%EC%84%B8)
 - [종단간 암호화](https://github.com/osamhack2022/APP_Meerkat_IQDan/wiki/%EC%A2%85%EB%8B%A8%EA%B0%84-%EC%95%94%ED%98%B8%ED%99%94-(End-to-end-Encryption)-%EC%83%81%EC%84%B8)
