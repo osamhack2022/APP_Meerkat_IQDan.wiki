@@ -31,7 +31,8 @@ export PATH=$PATH:$ANDROID_HOME/tools/:$ANDROID_HOME/platform-tools/
 
 <br>
 <br>
-## ~Dev용 expo-dev-client 빌드하는 법 (Deprecated)~
+
+## ~~Dev용 expo-dev-client 빌드하는 법 (Deprecated)~~
 
 #### Android SDK와 JDK 인스톨
 ```
