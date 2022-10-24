@@ -8,7 +8,7 @@
 - [Server API](https://github.com/osamhack2022/APP_Meerkat_IQDan/wiki/API-Specification)
 - [Database ERD](https://github.com/osamhack2022/APP_Meerkat_IQDan/wiki/ERD)
 
-## 미어캣 구현 설명
+## 미어캣 로직
 - [메시지 삭제 로직](https://github.com/osamhack2022/APP_Meerkat_IQDan/wiki/%EB%A9%94%EC%8B%9C%EC%A7%80-%EC%82%AD%EC%A0%9C-%EB%A1%9C%EC%A7%81)
 
 ## 기술 상세
