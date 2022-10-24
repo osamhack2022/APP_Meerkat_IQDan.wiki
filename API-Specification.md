@@ -1383,7 +1383,7 @@ parameter로 받은 message id의 allclear에 내용을 작성함.
 
 
 
-# chatRoom
+# chatroom
 #### 소속 채팅방 정보 목록 조회
 > <img src="https://img.shields.io/static/v1?label=&message=GET&color=green" height=20> <br>
 > code.seholee.com:8082/**chatroom/my**
