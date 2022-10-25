@@ -1132,13 +1132,6 @@ Operational description
 </details>
 <br>
 
-# socketio
-token 문제로 연결되지 않는 경우, connect_error에 invalid라면 Wrong authentication token, 없다면 Authentication token missing를 리턴.
-
-
-
-
-
 # allclear (이상무)
 ### allclear 생성
 > <img src="https://img.shields.io/static/v1?label=&message=POST&color=brightgreen" height=20> <br>
@@ -1791,3 +1784,6 @@ parameter로 받은 message id의 allclear에 내용을 작성함.
 
 </details>
 <br>
+
+# socketio
+token 문제로 연결되지 않는 경우, connect_error에 invalid라면 Wrong authentication token, 없다면 Authentication token missing를 리턴.
