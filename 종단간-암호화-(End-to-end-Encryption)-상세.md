@@ -20,11 +20,9 @@ Alice가 Bob에게 메시지를 보낸다고 가정했을 때 프로토콜은 �
 3. 해당 암호문을 Bob에게 전달합니다.
 4. Bob은 전달받은 암호문을 자신의 private key로 해독합니다.
 
-![](https://t1.daumcdn.net/cfile/tistory/99EBDE365A686B0220)
-
-![](https://postfiles.pstatic.net/MjAxOTA2MDRfMjMx/MDAxNTU5NjQ1NzI5MDIx.mVXyRNgrT1rYywa1m-bKY3lPCqCvigf7OfPH4Hsu2_Eg.DU57DGgttQYJ1Jsg1anrm6GDrzlQsCwNRXwqZ4kaL-gg.PNG.errorsoft666/image.png?type=w966)
-
 ![](https://user-images.githubusercontent.com/16536810/59083870-fb105600-8933-11e9-85e7-e4b1c925f245.jpg)
+
+![](https://mblogthumb-phinf.pstatic.net/MjAxODA3MDlfMTE4/MDAxNTMxMTQ2MTYzNzIz._uwDoXGBqYm8gCGbnv6PuiLaHdJRZ7QYW47J0Mu0B_og.JcYxPOmKA3L4efj4LTduFfZjgdta7QeyG2qOF4f8dW8g.PNG.yeopil-yoon/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7_2018-07-09_%EC%98%A4%ED%9B%84_11.12.33.png?type=w800)
 
 ## 미어캣의 종단간 암호화
 ### 일반 채팅의 메시지 전송
