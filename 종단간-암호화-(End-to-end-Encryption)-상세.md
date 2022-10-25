@@ -5,7 +5,7 @@
 ### 대칭키 암호화
 암호화와 복호화를 할 때 같은 키를 사용하는 암호화 방식입니다.
 
-![](https://github.com/osamhack2022/APP_Meerkat_IQDan/blob/main/.images/AES.png)
+![](https://github.com/osamhack2022/APP_Meerkat_IQDan/blob/main/.images/AES_protocol.png)
 Alice가 Bob에게 메시지를 보낸다고 가정했을 때 프로토콜은 아래와 같습니다.
 1. Alice와 Bob이 shared key를 공유합니다.
 2. Alice는 shared key로 메시지를 암호화합니다.
@@ -15,7 +15,7 @@ Alice가 Bob에게 메시지를 보낸다고 가정했을 때 프로토콜은 �
 ### 비대칭키 암호화
 암호화와 복호화를 할 때 다른 키를 사용하는 암호화 방식입니다. 공개키-개인키가 한 쌍을 이루며, 공개키로 암호화한 암호문은 개인키로만, 개인키로 암호화한 암호문은 공개키로만 복호화할 수 있다는 특징이 있습니다.
 
-![](https://github.com/osamhack2022/APP_Meerkat_IQDan/blob/main/.images/RSA.png)
+![](https://github.com/osamhack2022/APP_Meerkat_IQDan/blob/main/.images/RSA_protocol.png)
 Alice가 Bob에게 메시지를 보낸다고 가정했을 때 프로토콜은 아래와 같습니다.
 1. Bob이 자신의 public key를 공개합니다.
 2. Alice는 Bob의 public key로 메시지를 암호화합니다.
