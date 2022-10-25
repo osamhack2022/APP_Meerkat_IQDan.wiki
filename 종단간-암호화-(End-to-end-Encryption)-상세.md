@@ -52,6 +52,7 @@ Alice가 Bob에게 메시지를 보낸다고 가정했을 때 프로토콜은 �
 
 ### 미어캣의 메시지 전송
 채팅방에 참가하는 사용자들이 비대칭키 암호화로 공개키를 교환한 이후에 메시지 전송이 시작됩니다. 그 과정은 대칭키 암호화 방식과 동일합니다.
+
 ![](https://github.com/osamhack2022/APP_Meerkat_IQDan/blob/main/.images/encrypt3.png?raw=true)
 
 ## 참고자료
