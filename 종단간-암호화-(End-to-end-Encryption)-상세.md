@@ -24,7 +24,7 @@ Alice가 Bob에게 메시지를 보낸다고 가정했을 때 프로토콜은 �
 
 ![](https://postfiles.pstatic.net/MjAxOTA2MDRfMjMx/MDAxNTU5NjQ1NzI5MDIx.mVXyRNgrT1rYywa1m-bKY3lPCqCvigf7OfPH4Hsu2_Eg.DU57DGgttQYJ1Jsg1anrm6GDrzlQsCwNRXwqZ4kaL-gg.PNG.errorsoft666/image.png?type=w966)
 
-![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fthisblogfor.me%2Fweb%2F%25EC%2595%2594%25ED%2598%25B8%25ED%2599%2594%2F&psig=AOvVaw3D8BbK1w4eUendnZWWeh48&ust=1666764888095000&source=images&cd=vfe&ved=0CAoQjRxqFwoTCKjnqJnd-voCFQAAAAAdAAAAABAD)
+![](https://user-images.githubusercontent.com/16536810/59083870-fb105600-8933-11e9-85e7-e4b1c925f245.jpg)
 
 ## 미어캣의 종단간 암호화
 ### 일반 채팅의 메시지 전송 과정
