@@ -100,7 +100,7 @@ Operational description
 <details markdown="1">
 <summary>detail</summary>
 
-### Response
+#### Response
   <details markdown="1">
   <summary>200 Ok : 성공적으로 로그아웃된 경우</summary>
 
