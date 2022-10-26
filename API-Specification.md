@@ -60,7 +60,7 @@ Operational description
 
 
 
-## auth
+# auth
 ### 로그인
 > <img src="https://img.shields.io/static/v1?label=&message=POST&color=brightgreen" height=20> <br>
 > code.seholee.com:8082/**auth/login**
@@ -248,7 +248,7 @@ Operational description
 <br>
 
 
-## users
+# users
 ### 사용자 생성
 > <img src="https://img.shields.io/static/v1?label=&message=POST&color=brightgreen" height=20> <br>
 > code.seholee.com:8082/**users**
@@ -872,7 +872,7 @@ Operational description
 
 
 
-## friends
+# friends
 ### 친구 추가
 > <img src="https://img.shields.io/static/v1?label=&message=POST&color=brightgreen" height=20> <br>
 > code.seholee.com:8082/**friends**
@@ -1131,7 +1131,7 @@ Operational description
 </details>
 <br>
 
-## allclear (이상무)
+# allclear (이상무)
 ### allclear 생성
 > <img src="https://img.shields.io/static/v1?label=&message=POST&color=brightgreen" height=20> <br>
 >  code.seholee.com:8082/**allclear/create**
@@ -1374,7 +1374,7 @@ parameter로 받은 message id의 allclear에 내용을 작성함.
 
 
 
-## chatroom
+# chatroom
 ### 소속 채팅방 정보 목록 조회
 > <img src="https://img.shields.io/static/v1?label=&message=GET&color=blue" height=20> <br>
 > code.seholee.com:8082/**chatroom/my**
@@ -1791,7 +1791,7 @@ parameter로 받은 message id의 allclear에 내용을 작성함.
 
 
 
-## socket event
+# socket event
 token 문제로 연결되지 않는 경우 connect_error를 전송.
  - invalid token인 경우 Wrong authentication token
  - token이 없는 경우 Authentication token missing
