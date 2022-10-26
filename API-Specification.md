@@ -118,7 +118,7 @@ Operational description
 </details>
 <br>
 
-## messages
+# messages
 ### 읽지 않은 메시지 조회
 > <img src="https://img.shields.io/static/v1?label=&message=GET&color=blue" height=20> <br>
 > code.seholee.com:8082/**message/{id}**
