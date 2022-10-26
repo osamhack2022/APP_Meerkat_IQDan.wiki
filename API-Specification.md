@@ -3,6 +3,9 @@
 <img src="https://img.shields.io/static/v1?label=&message=PUT&color=orange">
 <img src="https://img.shields.io/static/v1?label=&message=DELETE&color=red">
 
+<img src="https://img.shields.io/static/v1?label=&message=EMIT&color=brightgreen">
+<img src="https://img.shields.io/static/v1?label=&message=ON&color=blue">
+
 ### template
 > <img src="https://img.shields.io/static/v1?label=&message=GET&color=blue" height=20> <br>
 > code.seholee.com:8082/**example**
