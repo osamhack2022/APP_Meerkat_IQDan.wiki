@@ -15,7 +15,7 @@ Table of Contents입니다. Home과 동일한 내용을 유지해야 하기 때�
 - [기술 스택](https://github.com/osamhack2022/APP_Meerkat_IQDan/wiki/%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D)
 - [API 명세](https://github.com/osamhack2022/APP_Meerkat_IQDan/wiki/API-Specification)
 - [데이터베이스 ERD](https://github.com/osamhack2022/APP_Meerkat_IQDan/wiki/Database-ERD)
-- [ ] 기능별 UIUX 페이지
+- [기능별 UI/UX](https://github.com/osamhack2022/APP_Meerkat_IQDan/wiki/%EA%B8%B0%EB%8A%A5%EB%B3%84-UI-UX)
 
 ## 미어캣 로직
 - [종단간 암호화](https://github.com/osamhack2022/APP_Meerkat_IQDan/wiki/%EC%A2%85%EB%8B%A8%EA%B0%84-%EC%95%94%ED%98%B8%ED%99%94-(End-to-end-Encryption)-%EC%83%81%EC%84%B8)
