@@ -1886,7 +1886,7 @@ socket event는 [발송자]:[이벤트 명] 형식으로 만듭니다.
 
 ### 채팅 전송 요청
 > <img src="https://img.shields.io/static/v1?label=&message=EMIT&color=brightgreen"> <br>
-> client:joinChatroom
+> client:speakMessage
 <details markdown="1">
 <summary>detail</summary>
 
