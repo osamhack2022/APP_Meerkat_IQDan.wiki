@@ -1785,5 +1785,337 @@ parameter로 받은 message id의 allclear에 내용을 작성함.
 </details>
 <br>
 
-# socketio
-token 문제로 연결되지 않는 경우, connect_error에 invalid라면 Wrong authentication token, 없다면 Authentication token missing를 리턴.
+
+
+
+
+
+
+# socket event
+token 문제로 연결되지 않는 경우 connect_error를 전송.
+ - invalid token인 경우 Wrong authentication token
+ - token이 없는 경우 Authentication token missing
+
+socket event는 [발송자]:[이벤트 명] 형식으로 만듭니다.
+
+## Client-side
+### 소켓 초기 연결
+<details markdown="1">
+<summary>detail</summary>
+
+소켓 초기 연결. auth에 넣는 [사용자 토큰]으로 사용자를 식별함.
+#### Connect Option
+|namespace|path|transports|reconnectionAttempts|auth|
+|-|-|-|-|-|
+|/chat|/socket.io|['websocket']|2|{token: [사용자 토큰]}|
+
+  <details markdown="1">
+  <summary>example</summary>
+
+  ```
+  io(env.prod.apiBaseUrl + '/chat', {
+    path: '/socket.io',
+    transports: ['websocket'],
+    reconnectionAttempts: 2,
+    auth: { token: userToken },
+  });
+  ```
+  </details>
+</details>
+
+  
+<br>
+
+
+
+
+### 속해있는 모든 채팅방 소켓 room들에 접속 요청
+> <img src="https://img.shields.io/static/v1?label=&message=EMIT&color=brightgreen"> <br>
+> client:joinAllChatrooms
+<details markdown="1">
+<summary>detail</summary>
+
+해당 사용자가 속해있는 모든 room에 접속 요청을 보냄.
+#### Message Object
+|name|type|description|required|
+|-|-|-|-|
+|chatroomIds|integer[]|사용자가 속해있는 room id 리스트|Required|
+
+  <details markdown="1">
+  <summary>example</summary>
+
+  ```
+  socket.emit("client:joinAllChatrooms", [1, 2]);
+  ```
+  </details>
+</details>
+<br>
+
+
+
+
+
+### 채팅방 소켓 room에 접속 요청
+> <img src="https://img.shields.io/static/v1?label=&message=EMIT&color=brightgreen"> <br>
+> client:joinChatroom
+<details markdown="1">
+<summary>detail</summary>
+
+해당 사용자가 접속하고자 하는 room에 접속 요청을 보냄.
+#### Message Object
+|name|type|description|required|
+|-|-|-|-|
+|chatroomId|integer|접속하고자 하는 room id|Required|
+
+  <details markdown="1">
+  <summary>example</summary>
+
+  ```
+  socket.emit("client:joinChatroom", 1);
+  ```
+  </details>
+</details>
+<br>
+
+
+
+
+
+### 채팅 전송 요청
+> <img src="https://img.shields.io/static/v1?label=&message=EMIT&color=brightgreen"> <br>
+> client:joinChatroom
+<details markdown="1">
+<summary>detail</summary>
+
+해당 사용자가 접속하고자 하는 room에 접속 요청을 보냄.
+#### Message Object
+|name|type|description|required|
+|-|-|-|-|
+|message|IMessageSendDto|보내고자 하는 메시지 Object|Required|
+
+  <details markdown="1">
+  <summary>example</summary>
+
+  ```
+  const message: IMessageSendDto = {
+    text: [메시지 내용],
+    belongChatroomId: [채팅방 ID],
+    deleteTime: [삭제 시간],
+    sendTime: [보내는 시간],
+    hasQuickReplies: [AllClear 여부],
+  };
+
+  socket.emit('client:speakMessage', message);
+  ```
+  </details>
+</details>
+<br>
+
+
+
+
+
+### 채팅 수신
+> <img src="https://img.shields.io/static/v1?label=&message=ON&color=blue"> <br>
+> server:hearMessage
+<details markdown="1">
+<summary>detail</summary>
+
+해당 사용자에게 메시지가 발송되었을 때, 실시간으로 메시지를 띄워 줌.
+#### Message Object
+|name|type|description|required|
+|-|-|-|-|
+|messageDto|IMessageDto|수신받은 메시지 Object|Required|
+
+  <details markdown="1">
+  <summary>example</summary>
+
+  ```
+  socket.on('server:hearMessage', (messageDto: IMessageDto) => {
+    console.log("메시지를 수신했습니다.");
+    ...
+  }
+  ```
+  </details>
+</details>
+<br>
+
+
+
+
+
+### 채팅 알림
+> <img src="https://img.shields.io/static/v1?label=&message=ON&color=blue"> <br>
+> server:notificateMessage
+<details markdown="1">
+<summary>detail</summary>
+
+해당 사용자에게 메시지가 발송되었을 때, 메시지가 왔다는 알림을 띄워 줌.
+#### Message Object
+|name|type|description|required|
+|-|-|-|-|
+|content|string|수신받은 메시지 내용|Required|
+
+  <details markdown="1">
+  <summary>example</summary>
+
+  ```
+  socket.on('server:notificateMessage', (content: string) => {
+    console.log("메시지 수신, 내용: " + content);
+    ...
+  });
+  ```
+  </details>
+</details>
+<br>
+
+
+
+
+
+## Server-side
+### 채팅방 전체 접속 요청 처리
+> <img src="https://img.shields.io/static/v1?label=&message=ON&color=blue"> <br>
+> client:joinAllChatrooms
+<details markdown="1">
+<summary>detail</summary>
+
+사용자가 요청한 속한 채팅방 전체 접속 요청을 처리함.
+#### Message Object
+|name|type|description|required|
+|-|-|-|-|
+|chatroomIds|integer[]|사용자가 접속하고자 하는 room id 리스트|Required|
+
+  <details markdown="1">
+  <summary>example</summary>
+
+  ```
+  socket.on("client:joinAllChatrooms", (chatroomIds: number[]) =>{
+    console.log("client의 socket room 전체 접속 요청: " + chatroomIds);
+    ...
+  });
+  ```
+  </details>
+</details>
+<br>
+
+
+
+
+
+### 채팅방 접속 요청 처리
+> <img src="https://img.shields.io/static/v1?label=&message=ON&color=blue"> <br>
+> client:joinChatroom
+<details markdown="1">
+<summary>detail</summary>
+
+사용자가 요청한 채팅방 접속 요청을 처리함.
+#### Message Object
+|name|type|description|required|
+|-|-|-|-|
+|chatroomId|integer|사용자가 접속하고자 하는 room id|Required|
+
+  <details markdown="1">
+  <summary>example</summary>
+
+  ```
+  socket.on("client:joinChatroom", (chatroomId: number) =>{
+    console.log("client의 socket room 접속 요청: " + chatroomId);
+    ...
+  });
+  ```
+  </details>
+</details>
+<br>
+
+
+
+
+
+### 채팅 전송 요청 처리
+> <img src="https://img.shields.io/static/v1?label=&message=ON&color=blue"> <br>
+> client:speakMessage
+<details markdown="1">
+<summary>detail</summary>
+
+사용자가 요청한 메시지 전송 요청을 처리함.
+#### Message Object
+|name|type|description|required|
+|-|-|-|-|
+|message|IMessageDto|보내고자 하는 메시지 Object|Required|
+
+  <details markdown="1">
+  <summary>example</summary>
+
+  ```
+  socket.on("client:speakMessage", (iMessageDto: IMessageDto) =>{
+    console.log("client가 메시지 전송: " + iMessageDto);
+    ...
+  });
+  ```
+  </details>
+</details>
+<br>
+
+
+
+
+
+### 해당 채팅방에 메시지 전송
+> <img src="https://img.shields.io/static/v1?label=&message=EMIT&color=brightgreen"> <br>
+> server:hearMessage
+<details markdown="1">
+<summary>detail</summary>
+
+사용자가 채팅 전송 요청을 했을 때 해당 room에 메시지를 전송함.
+#### Message Object
+|name|type|description|required|
+|-|-|-|-|
+|iMessageDto|IMessageDto|전송할 메시지 Object|Required|
+
+  <details markdown="1">
+  <summary>example</summary>
+
+  ```
+  // 해당 room에 속해있는 모든 client에게 뿌립니다.
+  const iMessageDto: IMessageDto = {
+    _id: [메시지 ID],
+    text: [메시지 내용],
+    senderId: [보낸 사람],
+    belongChatroomId: [채팅방 ID],
+    deleteTime: [삭제 시간],
+    sendTime: [보내는 시간],
+    hasQuickReplies: [AllClear 여부],
+  };
+  io.in([채팅방 ID]).emit("server:hearMessage", iMessageDto);
+  ```
+  </details>
+</details>
+<br>
+
+
+
+
+
+### 채팅 알림 전송
+> <img src="https://img.shields.io/static/v1?label=&message=EMIT&color=brightgreen"> <br>
+> server:notificateMessage
+<details markdown="1">
+<summary>detail</summary>
+
+사용자가 채팅 전송 요청을 했을 때 해당 room에 속한 사용자들에게 메시지가 왔다는 알림을 전송함.
+#### Message Object
+|name|type|description|required|
+|-|-|-|-|
+|content|string|수신받은 메시지 내용|Required|
+
+  <details markdown="1">
+  <summary>example</summary>
+
+  ```
+  let content = "메시지 알림";
+  io.in([채팅방 ID]).emit("server:notificateMessage", content);
+  ```
+  </details>
+</details>
+<br>
