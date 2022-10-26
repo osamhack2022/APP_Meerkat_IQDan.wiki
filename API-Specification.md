@@ -3,7 +3,7 @@
 <img src="https://img.shields.io/static/v1?label=&message=PUT&color=orange">
 <img src="https://img.shields.io/static/v1?label=&message=DELETE&color=red">
 
-# template
+### template
 > <img src="https://img.shields.io/static/v1?label=&message=GET&color=blue" height=20> <br>
 > code.seholee.com:8082/**example**
 <details markdown="1">
@@ -11,28 +11,28 @@
 
 Operational description
 
-### Parameters
-#### Path
+#### Parameters
+##### Path
 |name|type|description|required|
 |-|-|-|-|
 |id|type|parameter description(optional)|Optional or Required|
 
-#### Headers
+##### Headers
 |name|type|description|required|
 |-|-|-|-|
 |id|type|parameter description(optional)|Optional or Required|
 
-#### Cookies
+##### Cookies
 |name|type|description|required|
 |-|-|-|-|
 |id|type|parameter description(optional)|Optional or Required|
 
-#### Body
+##### Body
 |name|type|description|required|
 |-|-|-|-|
 |id|type|parameter description(optional)|Optional or Required|
 
-### Response
+#### Response
   <details markdown="1">
   <summary>200 OK : description</summary>
 
@@ -61,14 +61,14 @@ Operational description
 
 
 # auth
-#### 로그인
+### 로그인
 > <img src="https://img.shields.io/static/v1?label=&message=POST&color=brightgreen" height=20> <br>
 > code.seholee.com:8082/**auth/login**
 <details markdown="1">
 <summary>detail</summary>
 
 #### Parameters
-###### Body
+##### Body
 |name|type|description|required|
 |-|-|-|-|
 |uid|string|로그인 할 사용자의 아이디|**Required**|
@@ -125,13 +125,13 @@ Operational description
 <details markdown="1">
 <summary>detail</summary>
 
-### Parameters
-#### Path
+#### Parameters
+##### Path
 |name|type|description|required|
 |-|-|-|-|
 |id|integer|채팅방 아이디|**Required**|
 
-### Response
+#### Response
   <details markdown="1">
   <summary>200 Ok : 성공적으로 조회된 경우</summary>
 
@@ -163,14 +163,14 @@ Operational description
 <summary>detail</summary>
 
 
-### Parameters
-#### Body
+#### Parameters
+##### Body
 |name|type|description|required|
 |-|-|-|-|
 |chatroomId|integer|채팅방 아이디|**Required**|
 |recentMessageId|integer|최근 메시지 아이디|**Required**|
 
-### Response
+#### Response
   <details markdown="1">
   <summary>200 Ok : 성공적으로 조회된 경우</summary>
 
@@ -192,14 +192,14 @@ Operational description
 <summary>detail</summary>
 
 
-### Parameters
-#### Body
+#### Parameters
+##### Body
 |name|type|description|required|
 |-|-|-|-|
 |chatroomId|integer|채팅방 아이디|**Required**|
 |recentMessageId|integer|최근 메시지 아이디|**Required**|
 
-### Response
+#### Response
   <details markdown="1">
   <summary>200 Ok : 성공적으로 조회된 경우</summary>
 
@@ -222,14 +222,14 @@ Operational description
 <details markdown="1">
 <summary>detail</summary>
 
-### Parameters
-#### Path
+#### Parameters
+##### Path
 |name|type|description|required|
 |-|-|-|-|
 |chatroomId|integer|채팅방 아이디|**Required**|
 |recentMessageId|integer|최근 메시지 아이디|**Required**|
 
-### Response
+#### Response
   <details markdown="1">
   <summary>200 Ok : 성공적으로 조회된 경우</summary>
 
@@ -257,9 +257,9 @@ Operational description
 
 사용자 생성 api
 
-### Parameters
+#### Parameters
 
-#### Body
+##### Body
 |name|type|description|required|
 |-|-|-|-|
 |uid|String|아이디|**Required**|
@@ -271,7 +271,7 @@ Operational description
 |militaryRank|String|계급|**Required**|
 |image|String|프로필 이미지 URL|**Not Required**|
 
-### Response
+#### Response
   <details markdown="1">
   <summary>201 Created : 성공적으로 친구 추가 된 경우</summary>
 
@@ -314,15 +314,15 @@ Operational description
 <details markdown="1">
 <summary>detail</summary>
 
-### Parameters
+#### Parameters
 
-#### Body
+##### Body
 |name|type|description|required|
 |-|-|-|-|
 |name|String|성명|**Required**|
 |serviceNumber|String|군번|**Required**|
 
-### Response
+#### Response
   <details markdown="1">
   <summary>200 OK : 성공적으로 친구 추가 된 경우</summary>
 
@@ -357,18 +357,18 @@ Operational description
 <details markdown="1">
 <summary>detail</summary>
 
-### Parameters
-#### Headers
+#### Parameters
+##### Headers
 |name|type|description|required|
 |-|-|-|-|
 |Authorization|Bearer [TOKEN] 형식의 string|사용자 인증 정보가 들어있는 토큰|**Required**|
 
-#### Path
+##### Path
 |name|type|description|required|
 |-|-|-|-|
 |id|integer|조회할 사용자의 id|**Required**|
 
-### Response
+#### Response
   <details markdown="1">
   <summary>200 Ok : 성공적으로 사용자를 조회한 경우</summary>
 
@@ -441,13 +441,13 @@ Operational description
 <details markdown="1">
 <summary>detail</summary>
 
-### Parameters
-#### Headers
+#### Parameters
+##### Headers
 |name|type|description|required|
 |-|-|-|-|
 |Authorization|Bearer [TOKEN] 형식의 string|사용자 인증 정보가 들어있는 토큰|**Required**|
 
-### Response
+#### Response
   <details markdown="1">
   <summary>200 Ok : 성공적으로 친구를 조회한 경우</summary>
   ```
@@ -519,13 +519,13 @@ Operational description
 <details markdown="1">
 <summary>detail</summary>
 
-### Parameters
-#### Headers
+#### Parameters
+##### Headers
 |name|type|description|required|
 |-|-|-|-|
 |Authorization|Bearer [TOKEN] 형식의 string|사용자 인증 정보가 들어있는 토큰|**Required**|
 
-#### Body
+##### Body
 |name|type|description|required|
 |-|-|-|-|
 |userId|String|사용자 식별자|**Required**|
@@ -538,7 +538,7 @@ Operational description
 |militaryRank|String|계급|**Not Required**|
 |image|String|프로필 이미지 URL|**Not Required**|
 
-### Response
+#### Response
   <details markdown="1">
   <summary>200 Ok : 성공적으로 업데이트한 경우</summary>
   ```
@@ -598,20 +598,20 @@ Operational description
 <details markdown="1">
 <summary>detail</summary>
 
-### Parameters
-#### Headers
+#### Parameters
+##### Headers
 |name|type|description|required|
 |-|-|-|-|
 |Authorization|Bearer [TOKEN] 형식의 string|사용자 인증 정보가 들어있는 토큰|**Required**|
 
-#### Body
+##### Body
 |name|type|description|required|
 |-|-|-|-|
 |currentPassword|String|현재 비밀번호|**Required**|
 |password|String|수정된 비밀번호|**Required**|
 
 
-### Response
+#### Response
   <details markdown="1">
   <summary>200 Ok : 성공적으로 업데이트한 경우</summary>
   ```
@@ -672,19 +672,18 @@ Operational description
 <details markdown="1">
 <summary>detail</summary>
 
-
-### Parameters
-#### Headers
+#### Parameters
+##### Headers
 |name|type|description|required|
 |-|-|-|-|
 |Authorization|Bearer [TOKEN] 형식의 string|사용자 인증 정보가 들어있는 토큰|**Required**|
 
-#### Path
+##### Path
 |name|type|description|required|
 |-|-|-|-|
 |id|integer|삭제할 사용자의 id|**Required**|
 
-### Response
+#### Response
   <details markdown="1">
   <summary>200 Ok : 성공적으로 친구를 삭제한 경우</summary>
 
@@ -750,15 +749,15 @@ Operational description
 <details markdown="1">
 <summary>detail</summary>
 
-### Parameters
+#### Parameters
 
-#### Body
+##### Body
 |name|type|description|required|
 |-|-|-|-|
 |publicKey|String|퍼블릭키|**Required**|
 
 
-### Response
+#### Response
   <details markdown="1">
   <summary>200 OK : 성공적으로 퍼블릭키 추가 된 경우</summary>
 
@@ -801,18 +800,18 @@ Operational description
 <details markdown="1">
 <summary>detail</summary>
 
-### Parameters
-#### Headers
+#### Parameters
+##### Headers
 |name|type|description|required|
 |-|-|-|-|
 |Authorization|Bearer [TOKEN] 형식의 string|사용자 인증 정보가 들어있는 토큰|**Required**|
 
-#### Path
+##### Path
 |name|type|description|required|
 |-|-|-|-|
 |id|integer|조회할 사용자의 id|**Required**|
 
-### Response
+#### Response
   <details markdown="1">
   <summary>200 Ok : 성공적으로 퍼블릭키를 조회한 경우</summary>
 
@@ -882,18 +881,18 @@ Operational description
 
 현 사용자의 친구를 추가하는 기능
 
-### Parameters
-#### Headers
+#### Parameters
+##### Headers
 |name|type|description|required|
 |-|-|-|-|
 |Authorization|Bearer [TOKEN] 형식의 string|사용자 인증 정보가 들어있는 토큰|**Required**|
 
-#### Body
+##### Body
 |name|type|description|required|
 |-|-|-|-|
 |followingId|integer|친구 추가 할 사용자의 userId|**Required**|
 
-### Response
+#### Response
   <details markdown="1">
   <summary>201 Created : 성공적으로 친구 추가 된 경우</summary>
 
@@ -971,13 +970,13 @@ Operational description
 
 현 사용자의 친구를 조회하는 기능
 
-### Parameters
-#### Headers
+#### Parameters
+##### Headers
 |name|type|description|required|
 |-|-|-|-|
 |Authorization|Bearer [TOKEN] 형식의 string|사용자 인증 정보가 들어있는 토큰|**Required**|
 
-### Response
+#### Response
   <details markdown="1">
   <summary>200 Ok : 성공적으로 친구를 조회한 경우</summary>
 
@@ -1059,18 +1058,18 @@ Operational description
 
 현 사용자의 친구를 삭제하는 기능
 
-### Parameters
-#### Headers
+#### Parameters
+##### Headers
 |name|type|description|required|
 |-|-|-|-|
 |Authorization|Bearer [TOKEN] 형식의 string|사용자 인증 정보가 들어있는 토큰|**Required**|
 
-#### Body
+##### Body
 |name|type|description|required|
 |-|-|-|-|
 |followingId|integer|친구 추가 할 사용자의 userId|**Required**|
 
-### Response
+#### Response
   <details markdown="1">
   <summary>200 Ok : 성공적으로 친구를 삭제한 경우</summary>
 
@@ -1141,18 +1140,18 @@ Operational description
 
 parameter로 받은 메시지를 [이상무 보고allclear]로 만들어줌.
 
-### Parameters
-#### Headers
+#### Parameters
+##### Headers
 |name|type|description|required|
 |-|-|-|-|
 |Authorization|Bearer [TOKEN] 형식의 string|사용자 인증 정보가 들어있는 토큰|**Required**|
 
-#### Body
+##### Body
 |name|type|description|required|
 |-|-|-|-|
 |messageId|integer|allclear로 만들 message id|**Required**|
 
-### Response
+#### Response
   <details markdown="1">
   <summary>201 Created: message를 allclear로 만드는 데 성공한 경우</summary>
 
@@ -1188,18 +1187,18 @@ parameter로 받은 메시지를 [이상무 보고allclear]로 만들어줌.
 
 path parameter로 받은 메시지 id에 해당하는 allclear 응답 전체를 사용자와 함께 리턴함.
 
-### Parameters
-#### Headers
+#### Parameters
+##### Headers
 |name|type|description|required|
 |-|-|-|-|
 |Authorization|Bearer [TOKEN] 형식의 string|사용자 인증 정보가 들어있는 토큰|**Required**|
 
-#### Path
+##### Path
 |name|type|description|required|
 |-|-|-|-|
 |messageId|integer|allclear를 조회할 message id|**Required**|
 
-### Response
+#### Response
   <details markdown="1">
   <summary>200 Ok: message id에 해당하는 allclear를 조회하는 데 성공한 경우</summary>
 
@@ -1281,18 +1280,18 @@ path parameter로 받은 메시지 id에 해당하는 allclear 응답 전체를 
 
 user가 path parameter로 받은 메시지 id에 해당하는 allclear에 작성한 내용을 리턴함.
 
-### Parameters
-#### Headers
+#### Parameters
+##### Headers
 |name|type|description|required|
 |-|-|-|-|
 |Authorization|Bearer [TOKEN] 형식의 string|사용자 인증 정보가 들어있는 토큰|**Required**|
 
-#### Path
+##### Path
 |name|type|description|required|
 |-|-|-|-|
 |messageId|integer|allclear를 조회할 message id|**Required**|
 
-### Response
+#### Response
   <details markdown="1">
   <summary>200 Ok: user가 작성한 message id에 해당하는 allclear를 조회하는 데 성공한 경우</summary>
 
@@ -1335,13 +1334,13 @@ user가 path parameter로 받은 메시지 id에 해당하는 allclear에 작성
 
 parameter로 받은 message id의 allclear에 내용을 작성함.
 
-### Parameters
-#### Headers
+#### Parameters
+##### Headers
 |name|type|description|required|
 |-|-|-|-|
 |Authorization|Bearer [TOKEN] 형식의 string|사용자 인증 정보가 들어있는 토큰|**Required**|
 
-#### Body
+##### Body
 |name|type|description|required|
 |-|-|-|-|
 |messageId|integer|[작성할 allclear에 해당하는 message id|**Required**|
@@ -1349,7 +1348,7 @@ parameter로 받은 message id의 allclear에 내용을 작성함.
 |content|string|응답 내용|**Required**|
 
 
-### Response
+#### Response
   <details markdown="1">
   <summary>200 Ok: user가 작성한 message id에 해당하는 allclear를 조회하는 데 성공한 경우</summary>
 
@@ -1376,7 +1375,7 @@ parameter로 받은 message id의 allclear에 내용을 작성함.
 
 
 # chatroom
-#### 소속 채팅방 정보 목록 조회
+### 소속 채팅방 정보 목록 조회
 > <img src="https://img.shields.io/static/v1?label=&message=GET&color=blue" height=20> <br>
 > code.seholee.com:8082/**chatroom/my**
 <details markdown="1">
@@ -1406,7 +1405,7 @@ parameter로 받은 message id의 allclear에 내용을 작성함.
 
 
 
-#### 소속 채팅방 정보 목록 및 읽지 않은 메시지 개수 조회
+### 소속 채팅방 정보 목록 및 읽지 않은 메시지 개수 조회
 > <img src="https://img.shields.io/static/v1?label=&message=GET&color=blue" height=20> <br>
 > code.seholee.com:8082/**chatroom/myUnreads**
 <details markdown="1">
@@ -1436,19 +1435,19 @@ parameter로 받은 message id의 allclear에 내용을 작성함.
 <br>
 
 
-#### 채팅방 정보 조회 by id
+### 채팅방 정보 조회 by id
 > <img src="https://img.shields.io/static/v1?label=&message=GET&color=blue" height=20> <br>
 > code.seholee.com:8082/**chatroom/{id}**
 <details markdown="1">
 <summary>detail</summary>
 
 #### Parameters
-###### Headers
+##### Headers
 |name|type|description|required|
 |-|-|-|-|
 |Authorization|Bearer [TOKEN] 형식의 string|사용자 인증 정보가 들어있는 토큰|**Required**|
 
-###### Path
+##### Path
 |name|type|description|required|
 |-|-|-|-|
 |id|integer|채팅방 아이디|**Required**|
@@ -1470,20 +1469,19 @@ parameter로 받은 message id의 allclear에 내용을 작성함.
 </details>
 <br>
 
-#### 채팅방 참여자 조회 by id
+### 채팅방 참여자 조회 by id
 > <img src="https://img.shields.io/static/v1?label=&message=GET&color=blue" height=20> <br>
 > code.seholee.com:8082/**chatroom/getAllUsersInfo/{id}**
 <details markdown="1">
 <summary>detail</summary>
 
 #### Parameters
-
-###### Headers
+##### Headers
 |name|type|description|required|
 |-|-|-|-|
 |Authorization|Bearer [TOKEN] 형식의 string|사용자 인증 정보가 들어있는 토큰|**Required**|
 
-###### Path
+##### Path
 |name|type|description|required|
 |-|-|-|-|
 |id|integer|채팅방 아이디|**Required**|
@@ -1506,20 +1504,19 @@ parameter로 받은 message id의 allclear에 내용을 작성함.
 </details>
 <br>
 
-#### 채팅방 사용자 추가
+### 채팅방 사용자 추가
 > <img src="https://img.shields.io/static/v1?label=&message=POST&color=brightgreen" height=20> <br>
 > code.seholee.com:8082/**chatroom/invite**
 <details markdown="1">
 <summary>detail</summary>
 
 #### Parameters
-
-###### Headers
+##### Headers
 |name|type|description|required|
 |-|-|-|-|
 |Authorization|Bearer [TOKEN] 형식의 string|사용자 인증 정보가 들어있는 토큰|**Required**|
 
-###### Body
+##### Body
 |name|type|description|required|
 |-|-|-|-|
 |chatroomId|int|채팅방 아이디|**Required**|
@@ -1540,18 +1537,17 @@ parameter로 받은 message id의 allclear에 내용을 작성함.
 </details>
 <br>
 
-#### 모든 친구 리스트 조회
+### 모든 친구 리스트 조회
 > <img src="https://img.shields.io/static/v1?label=&message=GET&color=blue" height=20> <br>
 > code.seholee.com:8082/**chatroom/getAllFriends**
 <details markdown="1">
 <summary>detail</summary>
 
 #### Parameters
-###### Headers
+##### Headers
 |name|type|description|required|
 |-|-|-|-|
 |Authorization|Bearer [TOKEN] 형식의 string|사용자 인증 정보가 들어있는 토큰|**Required**|
-
 
 #### Response
   <details markdown="1">
@@ -1570,19 +1566,19 @@ parameter로 받은 message id의 allclear에 내용을 작성함.
 </details>
 <br>
 
-#### 채팅방 생성
+### 채팅방 생성
 > <img src="https://img.shields.io/static/v1?label=&message=POST&color=brightgreen" height=20> <br>
 > code.seholee.com:8082/**chatroom/create**
 <details markdown="1">
 <summary>detail</summary>
 
 #### Parameters
-###### Headers
+##### Headers
 |name|type|description|required|
 |-|-|-|-|
 |Authorization|Bearer [TOKEN] 형식의 string|사용자 인증 정보가 들어있는 토큰|**Required**|
 
-###### Body
+##### Body
 |name|type|description|required|
 |-|-|-|-|
 |name|string|채팅방 이름|**Required**|
@@ -1609,26 +1605,25 @@ parameter로 받은 message id의 allclear에 내용을 작성함.
 </details>
 <br>
 
-#### 채팅방 정보 수정
+### 채팅방 정보 수정
 > <img src="https://img.shields.io/static/v1?label=&message=PUT&color=orange" height=20> <br>
 > code.seholee.com:8082/**chatroom/modify**
 <details markdown="1">
 <summary>detail</summary>
 
 #### Parameters
-###### Headers
+##### Headers
 |name|type|description|required|
 |-|-|-|-|
 |Authorization|Bearer [TOKEN] 형식의 string|사용자 인증 정보가 들어있는 토큰|**Required**|
 
-###### Body
+##### Body
 |name|type|description|required|
 |-|-|-|-|
 |name|string|채팅방 이름|**Required**|
 |targetUserIds|number[]|초대할 사용자 리스트|**Required**|
 |msgExpTime|number|메시지 보관 기간|**Required**|
 |removeAfterRead|boolean|읽은 후 삭제 설정|**Required**|
-
 
 #### Response
   <details markdown="1">
@@ -1645,26 +1640,24 @@ parameter로 받은 message id의 allclear에 내용을 작성함.
 </details>
 <br>
 
-#### 암호화 된 채팅방 키 저장
+### 암호화 된 채팅방 키 저장
 > <img src="https://img.shields.io/static/v1?label=&message=GET&color=blue" height=20> <br>
 > code.seholee.com:8082/**chatroom/chatroomKey**
 <details markdown="1">
 <summary>detail</summary>
 
 #### Parameters
-
-###### Headers
+##### Headers
 |name|type|description|required|
 |-|-|-|-|
 |Authorization|Bearer [TOKEN] 형식의 string|사용자 인증 정보가 들어있는 토큰|**Required**|
 
-###### Body
+##### Body
 |name|type|description|required|
 |-|-|-|-|
 |forChatroomId|string|채팅방 아이디|**Required**|
 |forUserId|string|사용자 아이디|**Required**|
 |encryptedKey |string|암호화 키|**Required**|
-
 
 #### Response
   <details markdown="1">
@@ -1681,24 +1674,22 @@ parameter로 받은 message id의 allclear에 내용을 작성함.
 </details>
 <br>
 
-#### 채팅방 키 조회
+### 채팅방 키 조회
 > <img src="https://img.shields.io/static/v1?label=&message=GET&color=blue" height=20> <br>
 > code.seholee.com:8082/**chatroom/getChatroomKey/{id}**
 <details markdown="1">
 <summary>detail</summary>
 
 #### Parameters
-
-###### Headers
+##### Headers
 |name|type|description|required|
 |-|-|-|-|
 |Authorization|Bearer [TOKEN] 형식의 string|사용자 인증 정보가 들어있는 토큰|**Required**|
 
-###### Path
+##### Path
 |name|type|description|required|
 |-|-|-|-|
 |id|string|채팅방 아이디|**Required**|
-
 
 #### Response
   <details markdown="1">
@@ -1718,19 +1709,24 @@ parameter로 받은 message id의 allclear에 내용을 작성함.
 </details>
 <br>
 
-#### 최상급자 ID 조회
+
+
+
+
+
+### 최상급자 ID 조회
 > <img src="https://img.shields.io/static/v1?label=&message=GET&color=blue" height=20> <br>
 > code.seholee.com:8082/**chatroom/{id}**
 <details markdown="1">
 <summary>detail</summary>
 
 #### Parameters
-###### Headers
+##### Headers
 |name|type|description|required|
 |-|-|-|-|
 |Authorization|Bearer [TOKEN] 형식의 string|사용자 인증 정보가 들어있는 토큰|**Required**|
 
-###### Path
+##### Path
 |name|type|description|required|
 |-|-|-|-|
 |id|string|채팅방 아이디|**Required**|
@@ -1753,19 +1749,23 @@ parameter로 받은 message id의 allclear에 내용을 작성함.
 </details>
 <br>
 
-#### 채팅방 삭제
+
+
+
+
+### 채팅방 삭제
 > <img src="https://img.shields.io/static/v1?label=&message=DELETE&color=red" height=20> <br>
 > code.seholee.com:8082/**chatroom/{id}**
 <details markdown="1">
 <summary>detail</summary>
 
 #### Parameters
-###### Headers
+##### Headers
 |name|type|description|required|
 |-|-|-|-|
 |Authorization|Bearer [TOKEN] 형식의 string|사용자 인증 정보가 들어있는 토큰|**Required**|
 
-###### Path
+##### Path
 |name|type|description|required|
 |-|-|-|-|
 |id|string|채팅방 아이디|**Required**|
