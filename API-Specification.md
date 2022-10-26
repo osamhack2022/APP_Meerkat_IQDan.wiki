@@ -1382,7 +1382,7 @@ parameter로 받은 message id의 allclear에 내용을 작성함.
 <summary>detail</summary>
 
 #### Parameters
-###### Headers
+##### Headers
 |name|type|description|required|
 |-|-|-|-|
 |Authorization|Bearer [TOKEN] 형식의 string|사용자 인증 정보가 들어있는 토큰|**Required**|
@@ -1412,7 +1412,7 @@ parameter로 받은 message id의 allclear에 내용을 작성함.
 <summary>detail</summary>
 
 #### Parameters
-###### Headers
+##### Headers
 |name|type|description|required|
 |-|-|-|-|
 |Authorization|Bearer [TOKEN] 형식의 string|사용자 인증 정보가 들어있는 토큰|**Required**|
