@@ -75,3 +75,16 @@
 |<img src="https://github.com/osamhack2022/APP_Meerkat_IQDan/blob/main/.images/wiki/ui/0-logo/0-logo.png?raw=true" width="20%">|
 |:-|
 |로딩 화면|
+
+<table border="1">
+	<th align="center">테이블</th>
+	<th align="center">만들기</th>
+	<tr>
+	    <td>첫번째 칸</td>
+	    <td>두번째 칸</td>
+	</tr>
+	<tr>
+	    <td>첫번째 칸</td>
+	    <td>두번째 칸</td>
+	</tr>
+    </table>
