@@ -1,3 +1,23 @@
+<table align="center">
+  <tr align="center">
+    <td rowspan="1"><b>보안기능</b></td>
+    <td align="left">
+        * 종단간 암호화 <br/>
+        * 2차 비밀번호 <br/>
+        * 메시지 유통기한
+    </td>
+  </tr>
+  <tr align="center">
+    <td rowspan="1"><b>편의기능</b></td>
+    <td align="left">
+        * 충성 템플릿 <br/>
+        * 명령요약 <br/>
+        * 이상무 <br/>
+        * 전우 목록
+    </td>
+  </tr>
+</table>
+
 ## :bow_and_arrow: 기능설명 (Features)
 ### :lock: 1. 보안 기능 
 
