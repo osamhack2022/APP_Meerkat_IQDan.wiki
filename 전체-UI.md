@@ -1,7 +1,5 @@
-
-
-
-# 이미지 크기 동일하게 수정해서 git에 올리고, 반영하기 
+# TODO:이미지 크기 동일하게 수정해서 git에 올리고, 반영하기 
+# TODO:wiki에 있는 사진 전부 ppt에 있는 것으로 최신화하기
 
 <table align="center">
   <tr align="center">
