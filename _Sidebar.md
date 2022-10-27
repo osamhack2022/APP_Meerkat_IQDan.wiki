@@ -26,4 +26,4 @@ Table of Contents입니다. Home과 동일한 내용을 유지해야 하기 때�
 
 ## 기술 상세
 - [WebSocket & Socket.io](https://github.com/osamhack2022/APP_Meerkat_IQDan/wiki/WebSocket-&-Socket.io)
-- [Redis Pub/Sub를 이용한 scale out](https://github.com/osamhack2022/APP_Meerkat_IQDan/wiki/Scale-out-with-redis-pub/sub)
+- [Redis Pub/Sub를 이용한 scale out](Redis-Pub-Sub를-이용한-Scale-Out)
