@@ -64,7 +64,7 @@
             </td>
         </tr>
         <tr>
-            <td align="center">실시간 메시지 삭제</td>
+            <td align="center">메시지 유통기한</td>
             <td align="left">
                 * 실시간 메시지 삭제
             </td>
@@ -130,9 +130,9 @@
 |대화방 목록 페이지|대화방이 하나도 없는 경우|
 
 ### 대화방 생성
-대화방 생성 페이지입니다. 이름, 메시지 삭제 타입 및 시간, 그리고 해당 채팅방에 들어올 전우를 선택합니다. 만약 전우 중 누군가가 보안키를 생성하지 않았다면 오류 메시지를 팝업으로 출력합니다.
+대화방 생성 페이지입니다. 이름, 메시지 삭제 타입 및 유통기한, 그리고 해당 채팅방에 들어올 전우를 선택합니다. 만약 전우 중 누군가가 보안키를 생성하지 않았다면 오류 메시지를 팝업으로 출력합니다.
 
-'서버에서 삭제' 옵션을 선택할 시 서버에서만 메시지를 삭제하고, 메시지를 수신한 기기에는 정보를 남깁니다. '지구상에서 삭제'옵션을 선택할 시 서버와 메시지를 수신한 모든 기기에서도 메시지를 삭제합니다.
+유통기한이 지난 메시지들은 삭제 옵션에 따라 삭제됩니다. '서버에서 삭제' 옵션을 선택할 시 서버에서만 메시지를 삭제하고, 메시지를 수신한 기기에는 정보를 남깁니다. '지구상에서 삭제'옵션을 선택할 시 서버와 메시지를 수신한 모든 기기에서도 메시지를 삭제합니다.
 
 |<img src="https://github.com/osamhack2022/APP_Meerkat_IQDan/blob/main/.images/wiki/ui/3-chatroom-list/3-create-chatroom.jpg?raw=true" width=200>|<img src="https://github.com/osamhack2022/APP_Meerkat_IQDan/blob/main/.images/wiki/ui/3-chatroom-list/4-create-chatroom-select.png?raw=true" width=200>|<img src="https://github.com/osamhack2022/APP_Meerkat_IQDan/blob/main/.images/wiki/ui/3-chatroom-list/5-create-chatroom-fail.jpg?raw=true" width=200>|
 |:-:|:-:|:-:|
@@ -213,8 +213,8 @@
 |:-:|
 |명령 요약 동작 화면|
 
-### 실시간 메시지 삭제
-채팅방 개설 시 메시지 삭제 옵션을 활성화했다면, 설정한 값에 따라 메시지가 실시간으로 삭제됩니다.
+### 메시지 유통기한
+채팅방 개설 시 메시지 삭제 옵션을 활성화했다면, 설정한 값에 따라 유통기한이 지난 메시지가 실시간으로 삭제됩니다.
 |<img src="https://github.com/osamhack2022/APP_Meerkat_IQDan/blob/main/.images/wiki/ui/4-chat/5-realtime-message-deletion/1-realtime-message-deletetion.gif?raw=true">|
 |:-:|
 |실시간 메시지 삭제 동작 화면|
