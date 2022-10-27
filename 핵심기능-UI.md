@@ -8,7 +8,7 @@
     </td>
   </tr>
   <tr align="center">
-    <td rowspan="1"><b>편의기능</b></td>
+    <td rowspan="1"><b>군용 편의기능</b></td>
     <td align="left">
         * 충성 템플릿 <br/>
         * 명령요약 <br/>
@@ -20,10 +20,10 @@
 
 ## :bow_and_arrow: 기능설명 (Features)
 ### :lock: 1. 보안 기능 
-
-|![](https://github.com/osamhack2022/APP_Meerkat_IQDan/blob/main/.images/wiki/e2ee/e2ee1.png?raw=true)|
+|![](https://github.com/osamhack2022/APP_Meerkat_IQDan/blob/main/.images/wiki/ui/4-chat/1-chat/1-realtime-chat.gif?raw=true)|
 |:---:|
-| :link: **종단간 암호화 (End-to-end Encryption)** |
+|:link: **실시간 채팅 동작**|
+|| :link: **종단간 암호화 (End-to-end Encryption)** |
 | 종단간 암호화를 통해 서버에 남기는 기록들을 암호화합니다. <br> 서버에서도 암호화 된 내용을 알 수 없고 오로지 채팅하는 유저들끼리만 내용을 알 수 있습니다. | 
 
 |![](https://github.com/osamhack2022/APP_Meerkat_IQDan/blob/main/.images/ui-2ndpassword.png?raw=true)|
@@ -36,13 +36,7 @@
 |:angel:**메세지 유통기한**:| 
 |군의 메시지들은 유출되면 안되기에 최대한 빠르게 메시지를 삭제하도록 채팅방마다 자동 삭제 시간을 설정할 수 있습니다.|
 
-### :speech_balloon: 2. 군용 채팅 기능
-
-|![](https://github.com/osamhack2022/APP_Meerkat_IQDan/blob/main/.images/wiki/ui/4-chat/1-chat/1-realtime-chat.gif?raw=true)|
-|:---:|
-|:zap: **충성템플릿**|
-|실시간|
-
+### :speech_balloon: 2. 군용 편의기능
 |![](https://github.com/osamhack2022/APP_Meerkat_IQDan/blob/main/.images/ui-template.png?raw=true)|
 |:---:|
 |:zap: **충성템플릿**|
