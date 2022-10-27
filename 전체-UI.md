@@ -1,12 +1,3 @@
-## 1. 로그인 및 회원가입
-### 로그인 페이지
-<table border="1" width=400>
-	<td align="center" width=200>
-        <img src="https://github.com/osamhack2022/APP_Meerkat_IQDan/blob/main/.images/wiki/ui/1-login%26registration/1-init.jpg?raw=true"> <br/>
-        로그인 페이지
-    </td>
-    <td align="center" width=200>
-        <img src="https://github.com/osamhack2022/APP_Meerkat_IQDan/blob/main/.images/wiki/ui/1-login%26registration/2-wrongIDPW.jpg?raw=true"> <br/>
-        로그인 실패 시
-    </td>
-</table>
+|<img src="https://github.com/osamhack2022/APP_Meerkat_IQDan/blob/main/.images/wiki/ui/0-logo/0-logo.png?raw=true" width=200>|
+|-|
+|로딩 페이지|
