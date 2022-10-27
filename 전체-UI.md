@@ -1,27 +1,27 @@
 <table align="center">
   <tr align="center">
     <td rowspan="1"><b>로딩 화면</b></td>
-    <td align="left">
+    <td colspan="2" align="left">
         * 앱 부팅 시 로딩 화면
     </td>
   </tr>
   <tr align="center">
     <td rowspan="1"><b>로그인/회원가입</b></td>
-    <td align="left">
+    <td colspan="2" align="left">
         * 로그인 <br/>
         * 회원가입
     </td>
   </tr>
   <tr align="center">
     <td colspan="1"><b>전우 목록</b></td>
-    <td align="left">
+    <td colspan="2" align="left">
         * 전우 목록 <br/>
         * 전우 추가
     </td>
   </tr>
   <tr align="center">
     <td rowspan="1"><b>대화방 목록</b></td>
-    <td align="left">
+    <td colspan="2" align="left">
         * 대화방 목록 <br/>
         * 대화방 추가 <br/>
         * 2차 비밀번호 <br/>
