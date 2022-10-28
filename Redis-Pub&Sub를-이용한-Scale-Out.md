@@ -1,1 +1,1 @@
-ㄴㅇ
+![](https://github.com/osamhack2022/APP_Meerkat_IQDan/blob/main/.images/wiki/redis-scalability/redis-scalability-architecture.png?raw=true)
