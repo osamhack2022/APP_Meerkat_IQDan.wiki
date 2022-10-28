@@ -81,7 +81,7 @@
 ## 0. 로딩 화면
 부팅 시 나타나는 화면입니다.
 
-|<img src="https://github.com/osamhack2022/APP_Meerkat_IQDan/blob/main/.images/wiki/ui/0-logo/0-logo.png?raw=true" width=200>|
+|<img src="https://github.com/osamhack2022/APP_Meerkat_IQDan/blob/main/.images/wiki/ui/0-logo/0-logo.jpg?raw=true" width=200>|
 |:-:|
 |로딩 페이지|
 
@@ -96,7 +96,7 @@
 
 ### 회원가입 페이지
 회원가입 페이지입니다. 입력한 아이디 또는 군번으로 가입한 사용자가 이미 있는 경우 회원가입에 실패합니다.
-|<img src="https://github.com/osamhack2022/APP_Meerkat_IQDan/blob/main/.images/wiki/ui/1-login%26registration/3-registration.jpg?raw=true" width=200>|<img src="https://github.com/osamhack2022/APP_Meerkat_IQDan/blob/main/.images/wiki/ui/1-login%26registration/4-registration-success.jpg?raw=true" width=200>|<img src="https://github.com/osamhack2022/APP_Meerkat_IQDan/blob/main/.images/wiki/ui/1-login%26registration/5-registration-fail.png?raw=true" width=200>|
+|<img src="https://github.com/osamhack2022/APP_Meerkat_IQDan/blob/main/.images/wiki/ui/1-login%26registration/3-registration.jpg?raw=true" width=200>|<img src="https://github.com/osamhack2022/APP_Meerkat_IQDan/blob/main/.images/wiki/ui/1-login%26registration/4-registration-success.jpg?raw=true" width=200>|<img src="https://github.com/osamhack2022/APP_Meerkat_IQDan/blob/main/.images/wiki/ui/1-login%26registration/5-registration-fail.jpg?raw=true" width=200>|
 |:-:|:-:|:-:|
 |회원가입 페이지|회원가입 성공 시|회원가입 실패 시|
 
@@ -115,7 +115,7 @@
 전우 추가 페이지입니다. 보안을 위해 군번과 이름으로 검색하며, 둘 다 올바르게 입력되어야만 검색 결과가 나옵니다.
 
 전우를 성공적으로 검색했다면 친구로 추가할 수 있습니다. 이미 친구인 전우라면 팝업으로 오류 메시지를 출력합니다.
-|<img src="https://github.com/osamhack2022/APP_Meerkat_IQDan/blob/main/.images/wiki/ui/2-friend-list/5-friend-search.png?raw=true" width=200>|<img src="https://github.com/osamhack2022/APP_Meerkat_IQDan/blob/main/.images/wiki/ui/2-friend-list/6-friend-search-success.jpg?raw=true" width=200>|<img src="https://github.com/osamhack2022/APP_Meerkat_IQDan/blob/main/.images/wiki/ui/2-friend-list/7-friend-seach-fail.jpg?raw=true" width=200>|<img src="https://github.com/osamhack2022/APP_Meerkat_IQDan/blob/main/.images/wiki/ui/2-friend-list/8-friend-add-success.jpg?raw=true" width=200>|<img src="https://github.com/osamhack2022/APP_Meerkat_IQDan/blob/main/.images/wiki/ui/2-friend-list/9-friend-add-fail.jpg?raw=true" width=200>|
+|<img src="https://github.com/osamhack2022/APP_Meerkat_IQDan/blob/main/.images/wiki/ui/2-friend-list/5-friend-search.jpg?raw=true" width=200>|<img src="https://github.com/osamhack2022/APP_Meerkat_IQDan/blob/main/.images/wiki/ui/2-friend-list/6-friend-search-success.jpg?raw=true" width=200>|<img src="https://github.com/osamhack2022/APP_Meerkat_IQDan/blob/main/.images/wiki/ui/2-friend-list/7-friend-seach-fail.jpg?raw=true" width=200>|<img src="https://github.com/osamhack2022/APP_Meerkat_IQDan/blob/main/.images/wiki/ui/2-friend-list/8-friend-add-success.jpg?raw=true" width=200>|<img src="https://github.com/osamhack2022/APP_Meerkat_IQDan/blob/main/.images/wiki/ui/2-friend-list/9-friend-add-fail.jpg?raw=true" width=200>|
 |:-:|:-:|:-:|:-:|:-:|
 |전우 검색|전우 검색 성공 시|전우 검색 실패 시|친구추가 성공 시|친구추가 실패 시|
 
@@ -133,7 +133,7 @@
 
 유통기한이 지난 메시지들은 삭제 옵션에 따라 삭제됩니다. '서버에서 삭제' 옵션을 선택할 시 서버에서만 메시지를 삭제하고, 메시지를 수신한 기기에는 정보를 남깁니다. '지구상에서 삭제'옵션을 선택할 시 서버와 메시지를 수신한 모든 기기에서도 메시지를 삭제합니다.
 
-|<img src="https://github.com/osamhack2022/APP_Meerkat_IQDan/blob/main/.images/wiki/ui/3-chatroom-list/3-create-chatroom.jpg?raw=true" width=200>|<img src="https://github.com/osamhack2022/APP_Meerkat_IQDan/blob/main/.images/wiki/ui/3-chatroom-list/4-create-chatroom-select.png?raw=true" width=200>|<img src="https://github.com/osamhack2022/APP_Meerkat_IQDan/blob/main/.images/wiki/ui/3-chatroom-list/5-create-chatroom-fail.jpg?raw=true" width=200>|
+|<img src="https://github.com/osamhack2022/APP_Meerkat_IQDan/blob/main/.images/wiki/ui/3-chatroom-list/3-create-chatroom.jpg?raw=true" width=200>|<img src="https://github.com/osamhack2022/APP_Meerkat_IQDan/blob/main/.images/wiki/ui/3-chatroom-list/4-create-chatroom-select.jpg?raw=true" width=200>|<img src="https://github.com/osamhack2022/APP_Meerkat_IQDan/blob/main/.images/wiki/ui/3-chatroom-list/5-create-chatroom-fail.jpg?raw=true" width=200>|
 |:-:|:-:|:-:|
 |대화방 생성 페이지|대화방 생성 옵션|피초대자의 보안키가 없는 경우|
 
