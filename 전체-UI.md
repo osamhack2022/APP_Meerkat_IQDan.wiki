@@ -204,13 +204,11 @@
 
 보고자는 보고의 종류를 선택할 수 있으며, 보고를 제출하지 않았을 경우에는 아래의 버튼이 '제출하기'로 출력됩니다.
 
-보고가 정상적으로 제출되었을 경우 팝업으로 성공 메시지를 출력합니다.
-
 보고를 이미 제출했던 경우에는 직전 제출한 보고내용이 렌더링되며, 아래의 버튼이 '수정하기'로 바뀝니다.
 
-|<img src="https://github.com/osamhack2022/APP_Meerkat_IQDan/blob/main/.images/wiki/ui/4-chat/3-allclear/6-first-allclear-report-clear.jpg?raw=true" width=200>|<img src="https://github.com/osamhack2022/APP_Meerkat_IQDan/blob/main/.images/wiki/ui/4-chat/3-allclear/7-first-allclear-report-problem.jpg?raw=true" width=200>|<img src="https://github.com/osamhack2022/APP_Meerkat_IQDan/blob/main/.images/wiki/ui/4-chat/3-allclear/8-allclear-report-success.jpg?raw=true" width=200>|<img src="https://github.com/osamhack2022/APP_Meerkat_IQDan/blob/main/.images/wiki/ui/4-chat/3-allclear/9-second-allclear-report.jpg?raw=true" width=200>|
-|:-:|:-:|:-:|:-:|
-|이상없음 보고|특이사항 보고|제출 결과 팝업|보고 재제출 시|
+|<img src="https://github.com/osamhack2022/APP_Meerkat_IQDan/blob/main/.images/wiki/ui/4-chat/3-allclear/6-first-allclear-report-clear.jpg?raw=true" width=200>|<img src="https://github.com/osamhack2022/APP_Meerkat_IQDan/blob/main/.images/wiki/ui/4-chat/3-allclear/7-first-allclear-report-problem.jpg?raw=true" width=200>|<img src="https://github.com/osamhack2022/APP_Meerkat_IQDan/blob/main/.images/wiki/ui/4-chat/3-allclear/8-second-allclear-report.jpg?raw=true" width=200>|
+|:-:|:-:|:-:|
+|이상없음 보고|특이사항 보고|보고 재제출 시|
 
 ### 명령 요약
 채팅 페이지에서 핀 아이콘을 클릭해 최상급자의 메시지만 필터링할 수 있습니다.
