@@ -25,6 +25,8 @@ Socket.IO는 Pub/Sub 구조를 구현하기 위해 Redis adapter를 사용합니
 
 이 상태에서 메시지를 발송했을 때 프로토콜을 아래 그림을 예시로 들어 설명하겠습니다.
 
+<br>
+
 ![](https://github.com/osamhack2022/APP_Meerkat_IQDan/blob/main/.images/wiki/redis-scalability/redis-scalability-architecture.png?raw=true)
 
 > load balancer가 사용자 A가 2번 Worker에 할당되었다고 가정하겠습니다.
