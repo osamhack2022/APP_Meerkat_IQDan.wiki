@@ -5,7 +5,7 @@
 ### 대칭키 암호화
 암호화와 복호화를 할 때 같은 키를 사용하는 암호화 방식입니다.
 
-![](https://github.com/osamhack2022/APP_Meerkat_IQDan/blob/main/.images/wiki/e2ee/AES_protocol.png)
+![](https://github.com/osamhack2022/APP_Meerkat_IQDan/blob/main/.images/wiki/e2ee/symmetric-key-protocol.png)
 Alice가 Bob에게 메시지를 보낸다고 가정했을 때 프로토콜은 아래와 같습니다.
 1. Alice와 Bob이 shared key를 공유합니다.
 2. Alice는 shared key로 메시지를 암호화합니다.
@@ -15,7 +15,7 @@ Alice가 Bob에게 메시지를 보낸다고 가정했을 때 프로토콜은 �
 ### 비대칭키 암호화
 암호화와 복호화를 할 때 다른 키를 사용하는 암호화 방식입니다. 공개키-개인키가 한 쌍을 이루며, 공개키로 암호화한 암호문은 개인키로만, 개인키로 암호화한 암호문은 공개키로만 복호화할 수 있다는 특징이 있습니다.
 
-![](https://github.com/osamhack2022/APP_Meerkat_IQDan/blob/main/.images/wiki/e2ee/RSA_protocol.png)
+![](https://github.com/osamhack2022/APP_Meerkat_IQDan/blob/main/.images/wiki/e2ee/asymmetric-key-protocol.png)
 Alice가 Bob에게 메시지를 보낸다고 가정했을 때 프로토콜은 아래와 같습니다.
 1. Bob이 자신의 public key를 공개합니다.
 2. Alice는 Bob의 public key로 메시지를 암호화합니다.
@@ -26,7 +26,7 @@ Alice가 Bob에게 메시지를 보낸다고 가정했을 때 프로토콜은 �
 ### 일반 채팅의 메시지 전송
 일반 채팅 어플리케이션들은 전송 중에만 메시지가 암호화됩니다. 아래 예시로 그 과정을 살펴보겠습니다.
 
-![](https://github.com/osamhack2022/APP_Meerkat_IQDan/blob/main/.images/wiki/e2ee/encrypt1.png?raw=true)
+![](https://github.com/osamhack2022/APP_Meerkat_IQDan/blob/main/.images/wiki/e2ee/normal-chat.png?raw=true)
 
 Alice가 Bob에게 메시지를 보낸다고 가정했을 때 프로토콜은 아래와 같습니다.
 1. Alice가 "충성!"이라는 메시지를 보내면 SSL로 암호화되어 서버로 전달됩니다.
@@ -41,7 +41,7 @@ Alice가 Bob에게 메시지를 보낸다고 가정했을 때 프로토콜은 �
 ### 미어캣의 공개키 교환
 미어캣은 대화방 생성 및 초대 시 비대칭키 암호화 방식을 통해 안전하게 대칭키를 교환합니다.
 
-![](https://github.com/osamhack2022/APP_Meerkat_IQDan/blob/main/.images/wiki/e2ee/encrypt2.png?raw=true)
+![](https://github.com/osamhack2022/APP_Meerkat_IQDan/blob/main/.images/wiki/e2ee/public-key-exchange.png?raw=true)
 
 그 과정은 다음과 같습니다.
 1. 채팅방을 생성하는 사용자의 기기에서 공개키를 생성합니다.
@@ -53,7 +53,7 @@ Alice가 Bob에게 메시지를 보낸다고 가정했을 때 프로토콜은 �
 ### 미어캣의 메시지 전송
 채팅방에 참가하는 사용자들이 비대칭키 암호화로 공개키를 교환한 이후에 메시지 전송이 시작됩니다. 그 과정은 대칭키 암호화 방식과 동일합니다.
 
-![](https://github.com/osamhack2022/APP_Meerkat_IQDan/blob/main/.images/wiki/e2ee/encrypt3.png?raw=true)
+![](https://github.com/osamhack2022/APP_Meerkat_IQDan/blob/main/.images/wiki/e2ee/message-send.png?raw=true)
 
 ## 참고자료
 [ios-security](http://css.csail.mit.edu/6.858/2022/readings/ios-security-may19.pdf) 60p, IOS에서 E2EE는 같은 방식으로 구현됩니다. public key를 서버에 올리고, 메시지를 보낼 때 보낼 대상의 public key로 암호화해서 전송합니다.
