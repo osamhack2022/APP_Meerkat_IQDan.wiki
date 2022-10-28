@@ -1,4 +1,5 @@
-# TODO : 다이어그램 container 대신 Worker로, server는 socket으로 바꾸기
+# TODO : 다이어그램 container 대신 Worker로, 바꾸기
+# TODO: readme installation으로 바꾸기, 핵심기능 설명 바꾸기, 팀 소개 작성하기, 등등 다 손대기
 
 ## 읽기 전에
 Redis Pub/Sub 구조에 대해 이해하고 있어야 합니다. [Redis 공식 문서](https://redis.io/topics/pubsub/), [Socket.IO](https://socket.io/docs/v4/redis-adapter/)
