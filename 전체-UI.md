@@ -1,7 +1,3 @@
-# TODO:wiki에 있는 사진 전부 ppt에 있는 것으로 최신화하기 - 핵심기능 소개에 있는 2차 비밀번호 exqt에세 부탁하기
-# TODO:redis scale out 방식 쓰기
-# TODO: readme installation으로 바꾸기, 핵심기능 설명 바꾸기, 팀 소개 작성하기, 등등 다 손대기
-
 <table align="center">
   <tr align="center">
     <td rowspan="1"><b>로딩 화면</b></td>
