@@ -172,7 +172,7 @@
 사이드바를 이용해 해당 채팅방에 대한 정보과 채팅에 참여하고 있는 전우 목록을 볼 수 있습니다.
 
 각 채팅에 있는 눈모양 아이콘을 클릭해 해당 메시지를 읽은 전우, 읽지 않은 전우 목록을 볼 수 있습니다.
-|<img src="https://github.com/osamhack2022/APP_Meerkat_IQDan/blob/main/.images/wiki/ui/4-chat/1-chat/2-sidebar.jpg?raw=true" width=200>|<img src="https://github.com/osamhack2022/APP_Meerkat_IQDan/blob/main/.images/wiki/ui/4-chat/1-chat/3-unreads.jpg?raw=true" width=200>|
+|<img src="https://github.com/osamhack2022/APP_Meerkat_IQDan/blob/main/.images/wiki/ui/4-chat/1-chat/2-sidebar.jpg?raw=true" width=200>|<img src="https://github.com/osamhack2022/APP_Meerkat_IQDan/blob/main/.images/wiki/ui/4-chat/1-chat/3-unread-people.jpg?raw=true" width=200>|
 |:-:|:-:|
 |채팅 사이드바|읽지 않은 전우 목록|
 
@@ -206,7 +206,7 @@
 
 보고를 이미 제출했던 경우에는 직전 제출한 보고내용이 렌더링되며, 아래의 버튼이 '수정하기'로 바뀝니다.
 
-|<img src="https://github.com/osamhack2022/APP_Meerkat_IQDan/blob/main/.images/wiki/ui/4-chat/3-allclear/6-first-allclear-report-clear.jpg?raw=true" width=200>|<img src="https://github.com/osamhack2022/APP_Meerkat_IQDan/blob/main/.images/wiki/ui/4-chat/3-allclear/7-first-allclear-report-problem.jpg?raw=true" width=200>|<img src="https://github.com/osamhack2022/APP_Meerkat_IQDan/blob/main/.images/wiki/ui/4-chat/3-allclear/8-second-allclear-report.jpg?raw=true" width=200>|
+|<img src="https://github.com/osamhack2022/APP_Meerkat_IQDan/blob/main/.images/wiki/ui/4-chat/3-allclear/6-first-allclear-report-clear.jpg?raw=true" width=200>|<img src="https://github.com/osamhack2022/APP_Meerkat_IQDan/blob/main/.images/wiki/ui/4-chat/3-allclear/7-first-allclear-report-problem.jpg?raw=true" width=200>|<img src="https://github.com/osamhack2022/APP_Meerkat_IQDan/blob/main/.images/wiki/ui/4-chat/3-allclear/8-secondary-allclear-report.jpg?raw=true" width=200>|
 |:-:|:-:|:-:|
 |이상없음 보고|특이사항 보고|보고 재제출 시|
 
