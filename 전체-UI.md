@@ -189,7 +189,7 @@
 이상무 보고에서 '통계 확인'을 눌렀을 때 보이는 페이지입니다. 해당 채팅방 인원들의 보고 내용을 볼 수 있습니다.
 
 보고의 종류는 `이상없음`, `특이사항 있음` 2종류가 있습니다. 추가적으로 해당 메시지를 읽지 않은 전우 목록도 확인할 수 있습니다.
-|<img src="https://github.com/osamhack2022/APP_Meerkat_IQDan/blob/main/.images/wiki/ui/4-chat/3-allclear/3-allclear-statistics-clear.jpg?raw=true" width=200>|<img src="https://github.com/osamhack2022/APP_Meerkat_IQDan/blob/main/.images/wiki/ui/4-chat/3-allclear/4-allclear-statistics-problem.jpg?raw=true" width=200>|<img src="https://github.com/osamhack2022/APP_Meerkat_IQDan/blob/main/.images/wiki/ui/4-chat/3-allclear/5-allclear-statistics-unread-people.jpg?raw=true" width=200>|
+|<img src="https://github.com/osamhack2022/APP_Meerkat_IQDan/blob/main/.images/wiki/ui/4-chat/3-allclear/3-allclear-statistics-clear.jpg?raw=true" width=200>|<img src="https://github.com/osamhack2022/APP_Meerkat_IQDan/blob/main/.images/wiki/ui/4-chat/3-allclear/4-allclear-statistics-problem.jpg?raw=true" width=200>|<img src="https://github.com/osamhack2022/APP_Meerkat_IQDan/blob/main/.images/wiki/ui/4-chat/3-allclear/5-allclear-statistics-unreads.jpg?raw=true" width=200>|
 |:-:|:-:|:-:|
 |이상없음 응답 확인|특이사항 응답 확인|읽지 않은 전우 목록|
 
