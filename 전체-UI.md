@@ -113,7 +113,7 @@
 전우 목록 페이지입니다. 진급이나 전역을 앞두고 있는 전우 목록을 확인할 수 있습니다.
 
 로딩 시에는 skeleton component를 출력하며, 전우를 클릭할 시 해당 전우의 상세 정보를 출력합니다. 상세 정보에서 전우 삭제를 클릭하면 해당 전우를 친구에서 삭제합니다.
-|<img src="https://github.com/osamhack2022/APP_Meerkat_IQDan/blob/main/.images/wiki/ui/2-friend-list/2-friend-list.jpg?raw=true" width=200>|<img src="https://github.com/osamhack2022/APP_Meerkat_IQDan/blob/main/.images/wiki/ui/2-friend-list/1-loading.jpg?raw=true" width=200>|<img src="https://github.com/osamhack2022/APP_Meerkat_IQDan/blob/main/.images/wiki/ui/2-friend-list/3-friend-detail.png?raw=true" width=200>|<img src="https://github.com/osamhack2022/APP_Meerkat_IQDan/blob/main/.images/wiki/ui/2-friend-list/4-friend-delete.jpg?raw=true" width=200>|
+|<img src="https://github.com/osamhack2022/APP_Meerkat_IQDan/blob/main/.images/wiki/ui/2-friend-list/2-friend-list.jpg?raw=true" width=200>|<img src="https://github.com/osamhack2022/APP_Meerkat_IQDan/blob/main/.images/wiki/ui/2-friend-list/1-loading.jpg?raw=true" width=200>|<img src="https://github.com/osamhack2022/APP_Meerkat_IQDan/blob/main/.images/wiki/ui/2-friend-list/3-friend-detail.png?raw=true" width=216>|<img src="https://github.com/osamhack2022/APP_Meerkat_IQDan/blob/main/.images/wiki/ui/2-friend-list/4-friend-delete.jpg?raw=true" width=200>|
 |:-:|:-:|:-:|:-:|
 |전우 목록 페이지|로딩 시|전우 상세|전우 삭제|
 
