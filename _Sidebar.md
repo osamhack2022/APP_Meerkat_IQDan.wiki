@@ -10,7 +10,7 @@
 - [기술 스택](https://github.com/osamhack2022/APP_Meerkat_IQDan/wiki/%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D)
 - [API 명세](https://github.com/osamhack2022/APP_Meerkat_IQDan/wiki/API-Specification)
 - [데이터베이스 ERD](https://github.com/osamhack2022/APP_Meerkat_IQDan/wiki/Database-ERD)
-- [전체 UI](https://github.com/osamhack2022/APP_Meerkat_IQDan/wiki/%EC%A0%84%EC%B2%B4-UI)
+- [전체 UI 및 기능상세](https://github.com/osamhack2022/APP_Meerkat_IQDan/wiki/%EC%A0%84%EC%B2%B4-UI-%EB%B0%8F-%EA%B8%B0%EB%8A%A5-%EC%83%81%EC%84%B8)
 
 ## 미어캣 로직
 - [핵심기능 소개](https://github.com/osamhack2022/APP_Meerkat_IQDan/wiki/%ED%95%B5%EC%8B%AC%EA%B8%B0%EB%8A%A5-%EC%86%8C%EA%B0%9C)
