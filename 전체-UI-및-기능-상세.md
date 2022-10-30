@@ -207,7 +207,7 @@
 |명령 요약 동작 화면|
 
 ### 메시지 유통기한
-채팅방 개설 시 메시지 삭제 옵션을 활성화했다면, 설정한 값에 따라 유통기한이 지난 메시지가 실시간으로 삭제됩니다.
+채팅방 개설 시 지구상에서 메시지 삭제 옵션을 활성화했다면, 설정한 값에 따라 유통기한이 지난 메시지가 실시간으로 삭제됩니다.
 |<img src="https://github.com/osamhack2022/APP_Meerkat_IQDan/blob/main/.images/wiki/ui/4-chat/5-realtime-message-deletion/1-realtime-message-deletetion.gif?raw=true">|
 |:-:|
 |실시간 메시지 삭제 동작 화면|
