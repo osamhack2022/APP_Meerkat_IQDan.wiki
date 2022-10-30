@@ -1,5 +1,5 @@
 # 미어캣 데모 사용법
-1. [클릭](https://expo.dev/artifacts/eas/gwj1feicteGA24pGBweb2n.apk)하여 데모 apk를 다운받습니다.
+1. [클릭](https://expo.dev/artifacts/eas/hS6SJp6iuLyafLnvaoCRa6.apk)하여 데모 apk를 다운받습니다.
 2. 앱을 실행하고 회원가입을 합니다.
 3. 전우 목록 페이지에서 친구 추가를 합니다.
 4. 새로운 채팅방을 개설합니다.
