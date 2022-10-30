@@ -1,4 +1,4 @@
-## :brown_heart: Meearkat Brand Identity
+## :brown_heart: Meearkat BI
 - [Meerkat BI](https://github.com/osamhack2022/APP_Meerkat_IQDan/wiki/Meerkat:-Brand-Identity)
 
 ## :label: 미어캣 데모
